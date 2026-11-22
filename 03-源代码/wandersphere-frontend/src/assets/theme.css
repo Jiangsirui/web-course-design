@@ -1,0 +1,354 @@
+:root {
+  --bg-sky-start: #f5f9fd;
+  --bg-sky-mid: #e6eff8;
+  --bg-sky-end: #d6e4f2;
+  --glass-bg: rgba(255, 255, 255, 0.74);
+  --glass-bg-strong: rgba(255, 255, 255, 0.88);
+  --glass-border: rgba(255, 255, 255, 0.85);
+  --glass-outline: rgba(130, 158, 185, 0.18);
+  --text-primary: #1a2430;
+  --text-secondary: #4c5d70;
+  --text-muted: #7e8fa3;
+  --accent-primary: #2d7298;
+  --accent-soft: #e6f2f9;
+  --accent-sage: #4a8f7a;
+  --accent-warm: #c98a5b;
+  --shadow-soft: 0 20px 52px rgba(32, 62, 92, 0.12), 0 4px 14px rgba(32, 62, 92, 0.06);
+  --shadow-pill: 0 8px 24px rgba(32, 62, 92, 0.09);
+  --font-display: 'Noto Serif SC', 'STZhongsong', 'Songti SC', 'Noto Serif', 'Georgia', serif;
+  --font-sans: 'Noto Sans SC', 'PingFang SC', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif-note: 'STKaiti', 'Noto Serif SC', 'STSong', serif;
+  --font-mono: 'Source Code Pro', 'SF Mono', 'Consolas', monospace;
+}
+
+[data-theme='night'] {
+  --bg-sky-start: #122035;
+  --bg-sky-mid: #0c1728;
+  --bg-sky-end: #070e1b;
+  --glass-bg: rgba(20, 32, 52, 0.72);
+  --glass-bg-strong: rgba(24, 38, 60, 0.88);
+  --glass-border: rgba(186, 214, 245, 0.22);
+  --glass-outline: rgba(140, 185, 235, 0.15);
+  --text-primary: #eef4fc;
+  --text-secondary: #bccbe0;
+  --text-muted: #8499b5;
+  --accent-primary: #6cb8e6;
+  --accent-soft: rgba(108, 184, 230, 0.16);
+  --accent-sage: #6ec4a7;
+  --accent-warm: #e6ab7a;
+  --shadow-soft: 0 24px 60px rgba(4, 9, 20, 0.45), 0 4px 16px rgba(4, 9, 20, 0.3);
+  --shadow-pill: 0 8px 24px rgba(4, 9, 20, 0.35);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  font-family: var(--font-sans);
+  color: var(--text-primary);
+  background: radial-gradient(circle at 42% 40%, var(--bg-sky-start) 0%, var(--bg-sky-mid) 52%, var(--bg-sky-end) 100%);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  user-select: none;
+  transition: background 0.6s ease, color 0.4s ease;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  letter-spacing: 0.04em;
+}
+
+.glass-panel {
+  background: var(--glass-bg);
+  backdrop-filter: blur(26px) saturate(165%);
+  -webkit-backdrop-filter: blur(26px) saturate(165%);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--shadow-soft), inset 0 1px 0 rgba(255, 255, 255, 0.55);
+}
+
+.glass-pill {
+  background: var(--glass-bg);
+  backdrop-filter: blur(20px) saturate(155%);
+  -webkit-backdrop-filter: blur(20px) saturate(155%);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--shadow-pill), inset 0 1px 0 rgba(255, 255, 255, 0.5);
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), background 0.25s ease, box-shadow 0.25s ease;
+}
+
+.glass-pill:hover {
+  background: var(--glass-bg-strong);
+  transform: translateY(-1px);
+}
+
+.glass-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border: 1px solid var(--glass-border);
+  background: var(--glass-bg);
+  color: var(--text-primary);
+  border-radius: 999px;
+  padding: 8px 15px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  backdrop-filter: blur(18px) saturate(150%);
+  -webkit-backdrop-filter: blur(18px) saturate(150%);
+  box-shadow: 0 4px 14px rgba(25, 48, 72, 0.08);
+  transition: all 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.glass-btn:hover {
+  background: var(--glass-bg-strong);
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px rgba(25, 48, 72, 0.12);
+}
+
+.glass-btn.active,
+.primary-btn {
+  background: linear-gradient(135deg, #2d7298 0%, #3d8eb3 100%);
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.35);
+  box-shadow: 0 8px 22px rgba(45, 114, 152, 0.28);
+}
+
+.primary-btn:hover {
+  background: linear-gradient(135deg, #276487 0%, #357ea0 100%);
+  color: #ffffff;
+}
+
+/* Custom sleek scrollbar inside glass drawers */
+.soft-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.soft-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.soft-scroll::-webkit-scrollbar-thumb {
+  background: rgba(118, 145, 170, 0.28);
+  border-radius: 999px;
+}
+
+.soft-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(118, 145, 170, 0.45);
+}
+
+/* =====================================================================
+ * Tactile Museum-Grade Holographic Foil Optics (Restrained & Physical)
+ * Driven by SpringGroup (60fps damped harmonic motion, zero washed-out glare)
+ * ===================================================================== */
+.holo-card-scene {
+  perspective: 1400px;
+  --mx: 50%;
+  --my: 50%;
+  --rx: 0deg;
+  --ry: 0deg;
+  --bg-x: 50%;
+  --bg-y: 50%;
+  --light-angle: 118deg;
+  --hyp: 0;
+  --sx: 0px;
+  --sy: 18px;
+}
+
+.holo-card-flipper {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 0.78s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.holo-card-flipper.is-flipped {
+  transform: rotateY(180deg);
+}
+
+.holo-card-tilt {
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transform: rotateX(var(--rx)) rotateY(var(--ry));
+  will-change: transform;
+}
+
+.holo-face {
+  position: absolute;
+  inset: 0;
+  border-radius: 20px;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  overflow: hidden;
+  box-shadow:
+    var(--sx) var(--sy) 44px rgba(10, 20, 34, 0.34),
+    0 4px 14px rgba(10, 20, 34, 0.18),
+    inset 0 1px 0 rgba(255, 255, 255, 0.35),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.38);
+}
+
+.holo-face-back {
+  transform: rotateY(180deg) translateZ(1px);
+}
+
+/* Micro-etched brushed metallic grain texture (subtle tactile roughness) */
+.holo-micrograin {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  border-radius: inherit;
+  z-index: 3;
+  opacity: 0.24;
+  mix-blend-mode: overlay;
+  background-image:
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.04) 0px,
+      rgba(255, 255, 255, 0.04) 1px,
+      rgba(0, 0, 0, 0.05) 1px,
+      rgba(0, 0, 0, 0.05) 2px
+    ),
+    repeating-linear-gradient(
+      0deg,
+      rgba(255, 255, 255, 0.025) 0px,
+      transparent 1px,
+      transparent 3px
+    );
+}
+
+/* Restrained spectral diffraction foil (never washes out artwork!) */
+.holo-shine {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  border-radius: inherit;
+  z-index: 4;
+  mix-blend-mode: color-dodge;
+  opacity: calc(0.06 + var(--hyp) * 0.28);
+  background-image:
+    repeating-linear-gradient(
+      var(--light-angle),
+      rgba(255, 162, 130, 0.35) 0%,
+      rgba(244, 212, 136, 0.42) 16%,
+      rgba(130, 220, 198, 0.42) 32%,
+      rgba(128, 188, 248, 0.42) 48%,
+      rgba(196, 158, 240, 0.38) 64%,
+      rgba(255, 162, 130, 0.35) 80%
+    ),
+    radial-gradient(
+      ellipse 65% 55% at var(--mx) var(--my),
+      rgba(255, 255, 255, 0.48) 0%,
+      rgba(195, 218, 240, 0.14) 42%,
+      rgba(0, 0, 0, 0.82) 92%
+    );
+  background-size: 280% 280%, 140% 140%;
+  background-position: var(--bg-x) var(--bg-y), var(--mx) var(--my);
+  filter: brightness(0.76) contrast(1.22) saturate(1.12);
+}
+
+.holo-rarity-SSR .holo-shine {
+  opacity: calc(0.11 + var(--hyp) * 0.34);
+  filter: brightness(0.82) contrast(1.28) saturate(1.22);
+}
+
+.holo-rarity-SR .holo-shine {
+  opacity: calc(0.08 + var(--hyp) * 0.28);
+}
+
+.holo-rarity-R .holo-shine {
+  opacity: calc(0.04 + var(--hyp) * 0.2);
+  filter: brightness(0.74) contrast(1.15) saturate(0.95);
+}
+
+/* Fine micro-prism foil dust visible only inside the light catch zone */
+.holo-sparkle {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  border-radius: inherit;
+  z-index: 5;
+  mix-blend-mode: soft-light;
+  opacity: calc(0.05 + var(--hyp) * 0.42);
+  background-image:
+    radial-gradient(rgba(255, 248, 232, 0.9) 0.75px, transparent 1.1px),
+    radial-gradient(rgba(168, 224, 255, 0.8) 0.75px, transparent 1.1px);
+  background-size: 22px 22px, 31px 31px;
+  background-position:
+    calc(var(--bg-x) * 0.35) calc(var(--bg-y) * 0.35),
+    calc(var(--bg-x) * -0.25 + 11px) calc(var(--bg-y) * 0.25 + 9px);
+  mask-image: radial-gradient(circle 48% at var(--mx) var(--my), rgba(0, 0, 0, 0.95) 0%, transparent 100%);
+  -webkit-mask-image: radial-gradient(circle 48% at var(--mx) var(--my), rgba(0, 0, 0, 0.95) 0%, transparent 100%);
+}
+
+/* Narrow anisotropic brushed-metal specular reflection bar (replaces harsh white wash) */
+.holo-glare {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  border-radius: inherit;
+  z-index: 6;
+  mix-blend-mode: soft-light;
+  opacity: calc(0.18 + var(--hyp) * 0.55);
+  background:
+    linear-gradient(
+      var(--light-angle),
+      transparent 28%,
+      rgba(255, 252, 244, 0.08) 42%,
+      rgba(255, 255, 255, 0.38) 49.5%,
+      rgba(255, 252, 244, 0.1) 56%,
+      transparent 70%
+    ),
+    radial-gradient(
+      circle 52% at var(--mx) var(--my),
+      rgba(255, 255, 255, 0.24) 0%,
+      transparent 75%
+    );
+  background-size: 220% 220%, 100% 100%;
+  background-position: var(--bg-x) var(--bg-y), 50% 50%;
+}
+
+/* Brushed satin metallic card rims */
+.holo-border-SSR {
+  background: linear-gradient(140deg, #4b3d28 0%, #c9a86b 24%, #5c4b31 52%, #e0c58c 78%, #3c3120 100%);
+}
+
+.holo-border-SR {
+  background: linear-gradient(140deg, #27384d 0%, #8eb8d9 28%, #394d66 56%, #b0cde6 82%, #223042 100%);
+}
+
+.holo-border-R {
+  background: linear-gradient(140deg, #3b494a 0%, #9bb1b0 32%, #4a595a 60%, #b8cac8 84%, #313d3e 100%);
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+@keyframes shimmerSweep {
+  0% {
+    transform: translateX(-120%) skewX(-18deg);
+  }
+  100% {
+    transform: translateX(220%) skewX(-18deg);
+  }
+}
