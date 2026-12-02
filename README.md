@@ -15,14 +15,14 @@
 | 阶段目录 | 当前状态 | 内容说明与查阅入口 |
 | :--- | :---: | :--- |
 | **`01-选题申报/`** | ✅ 已提交 | 第一阶段选题申报材料 → **[点击查看《课程设计选题设计文档.pdf》](./01-选题申报/课程设计选题设计文档.pdf)** |
-| `02-系统设计/` | ⏳ 待后续上传 | 原型设计稿、系统详细设计及数据库表结构设计文档 |
-| `03-源代码/` | ⏳ 待后续上传 | `wandersphere-frontend`（Vue 3 前端工程）与 `wandersphere-backend`（Spring Boot 3 后端工程） |
+| **`02-系统设计/`** | ✅ 已提交 | 整体架构、前后端工程、数据库与接口设计 → **[点击查看《整体架构与前后端设计方案.md》](./02-系统设计/整体架构与前后端设计方案.md)** |
+| **`03-源代码/`** | 🚧 开发中 | `wandersphere-frontend`（Vue 3 前端工程，原型开发中）与 `wandersphere-backend`（Spring Boot 3 后端工程，待搭建） |
 | `04-测试与总结/` | ⏳ 待后续上传 | 系统测试报告、环境部署指南及课程设计总结报告 |
 
 ---
 
-## 🛠️ 计划核心技术栈
+## 🛠️ 核心技术栈
 
-- **前端与三维交互**：Vue 3 · Vite · Three.js / Globe.gl · MapLibre GL JS · GSAP · Element Plus · Tailwind CSS · ECharts
-- **后端与多模态编排**：Spring Boot 3 (JDK 17) · MyBatis-Plus · Spring Security + JWT · SSE 流式推送 · 文本与文生图大模型 API
-- **数据存储与地理服务**：MySQL 8.0 · Redis 7.2 · Nominatim 逆地理编码 · Open-Meteo 气象高程接口
+- **前端与三维交互**：Vue 3 (`<script setup>`) · Vite 6 · Pinia · Vue Router 4 · Three.js · GSAP 3 · ECharts 5 · Web Audio API · 自定义毛玻璃 CSS 体系（后台按需 Element Plus，微观地图按需 MapLibre GL JS）
+- **后端与多模态编排**：Spring Boot 3.3 (JDK 17) · MyBatis-Plus 3.5 · Spring Security + JWT · SSE 流式推送 · OpenAI 兼容文本/文生图大模型 API
+- **数据存储与地理服务**：MySQL 8.0 · Redis 7.2 · Nominatim 逆地理编码 · Open-Meteo 气象高程接口 · Nginx + Docker Compose
