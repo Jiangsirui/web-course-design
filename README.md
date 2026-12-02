@@ -4,7 +4,7 @@
 
 ## 📌 项目简介
 
-**WanderSphere（漫游星球）** 是一款以柔和治愈系视觉为核心的 3D 全球智能旅行与地理风物探索 Web 平台。用户可轻点柔和微光的 3D 地球任意经纬度坐标，实时解码当地气象海拔与人文风物故事，并借助多模态 AI 生成当地特色地貌与代表建筑的立体微缩景观明信片，同时支持心愿坐标球面顺路串联与个人“足迹星球”点亮收藏。
+**WanderSphere（漫游星球）** 是一款以柔和治愈系视觉为核心的 3D 全球智能旅行与地理风物探索 Web 平台。用户可轻点柔和微光的 3D 地球任意经纬度坐标，实时解码当地气象海拔与人文风物故事，结合预置多风格地貌插画制作带经纬天气邮戳的双面明信片，同时支持心愿坐标球面顺路串联与个人“足迹星球”点亮收藏。
 
 ---
 
@@ -23,6 +23,6 @@
 
 ## 🛠️ 核心技术栈
 
-- **前端与三维交互**：Vue 3 (`<script setup>`) · Vite 6 · Pinia · Vue Router 4 · Three.js · GSAP 3 · ECharts 5 · Web Audio API · 自定义毛玻璃 CSS 体系（后台按需 Element Plus，微观地图按需 MapLibre GL JS）
-- **后端与多模态编排**：Spring Boot 3.3 (JDK 17) · MyBatis-Plus 3.5 · Spring Security + JWT · SSE 流式推送 · OpenAI 兼容文本/文生图大模型 API
+- **前端与三维交互**：Vue 3 (`<script setup>`) · Vite 6 · Pinia · Vue Router 4 · Three.js · GSAP 3 · ECharts 5 · Web Audio API · 自定义毛玻璃 CSS 体系（后台按需 Element Plus）
+- **后端与 AI 编排**：Spring Boot 3.3 (JDK 17) · MyBatis-Plus 3.5 · Spring Security + JWT · SSE 流式推送 · OpenAI 兼容文本大模型 API（已收敛移除运行时 AI 文生图与双地图引擎）
 - **数据存储与地理服务**：MySQL 8.0 · Redis 7.2 · Nominatim 逆地理编码 · Open-Meteo 气象高程接口 · Nginx + Docker Compose
