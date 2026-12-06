@@ -1,0 +1,7720 @@
+[
+  {
+    "id": "guilin",
+    "name": "桂林阳朔漓江",
+    "enName": "Guilin Li River",
+    "country": "中国 · 广西",
+    "continent": "亚洲",
+    "lat": 25.2736,
+    "lng": 110.29,
+    "elevation": 156,
+    "packId": "global",
+    "rarity": "SSR",
+    "biome": "karst",
+    "audioType": "river",
+    "bestMonths": "4月—5月 · 9月—10月",
+    "tags": [
+      "喀斯特峰林",
+      "竹筏烟雨",
+      "青瓦吊脚楼"
+    ],
+    "tagline": "千峰倒影入清江，烟雨青瓦映漓水",
+    "defaultNote": "清晨江面腾起薄雾时，远处的喀斯特峰林像水墨慢慢晕开在宣纸上。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        8,
+        10,
+        14,
+        20,
+        24,
+        27,
+        29,
+        29,
+        26,
+        21,
+        15,
+        10
+      ],
+      "rain": [
+        62,
+        95,
+        130,
+        210,
+        320,
+        340,
+        215,
+        168,
+        92,
+        86,
+        68,
+        48
+      ]
+    },
+    "lore": {
+      "geology": "亿万年前古海洋沉积的厚层石灰岩经地壳抬升与亚热带充沛雨水长期溶蚀，雕琢出全球最典型的峰丛洼地与峰林平原地貌，漓江宛如一条翡翠丝带绕行于孤峰之间。",
+      "architecture": "沿江村镇顺应多雨湿热气候，保留了黑瓦白墙的桂北民居与临水木构吊脚楼；青石板老街、坡屋顶飞檐与江畔竹筏共同构成了极具东方山水诗意的空间尺度。",
+      "travelNote": "最推荐清晨六点半站在兴坪或遇龙河畔，此时江面风平浪静、薄雾尚未散尽，整片山谷会泛起温和的青蓝色微光。"
+    },
+    "artworks": {
+      "diorama": "/artworks/guilin_diorama.webp",
+      "watercolor": "/artworks/guilin_watercolor.webp",
+      "film": "/artworks/guilin_film.webp"
+    },
+    "hasMultiStyle": true,
+    "cardNo": 1,
+    "totalCards": 100
+  },
+  {
+    "id": "iceland",
+    "name": "冰岛维克黑沙滩",
+    "enName": "Vik Reynisfjara",
+    "country": "冰岛 · 南部区",
+    "continent": "欧洲",
+    "lat": 63.4186,
+    "lng": -19.006,
+    "elevation": 18,
+    "packId": "global",
+    "rarity": "SSR",
+    "biome": "polar",
+    "audioType": "ocean",
+    "bestMonths": "6月—8月 · 9月—10月",
+    "tags": [
+      "玄武岩柱",
+      "火山黑沙",
+      "红顶教堂"
+    ],
+    "tagline": "玄武风琴柱耸立，大西洋白浪吻黑沙",
+    "defaultNote": "冷峻的火山黑沙与山坡上那座孤零零的红顶白教堂，构成了世界尽头最温柔的反差色。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        1,
+        1,
+        2,
+        4,
+        7,
+        10,
+        12,
+        11,
+        8,
+        5,
+        2,
+        1
+      ],
+      "rain": [
+        195,
+        180,
+        175,
+        150,
+        130,
+        125,
+        140,
+        165,
+        210,
+        225,
+        200,
+        215
+      ]
+    },
+    "lore": {
+      "geology": "北大西洋中脊火山喷发出的灼热玄武岩熔岩遇冰冷海水骤冷收缩，断裂成宛如管风琴般的规则六边形石柱群；历经北大西洋狂涛长期磨蚀，将熔岩碎成乌黑细腻的黑沙滩。",
+      "architecture": "小镇建筑延续极简北欧功能美学：外墙包覆耐风蚀浅色波纹铁板，配合高坡度红色斜屋顶以迅速排雪；山丘上的白色维克小教堂既是地标，也是风暴时的避险高点。",
+      "travelNote": "北大西洋涌浪虽美却力量惊人，站在干燥黑沙高处聆听海浪与海鹦鸣叫，是最安全也最震撼的打开方式。"
+    },
+    "artworks": {
+      "diorama": "/artworks/iceland_diorama.webp",
+      "watercolor": "/artworks/iceland_watercolor.webp",
+      "film": "/artworks/iceland_film.webp"
+    },
+    "hasMultiStyle": true,
+    "cardNo": 2,
+    "totalCards": 100
+  },
+  {
+    "id": "machupicchu",
+    "name": "秘鲁马丘比丘",
+    "enName": "Machu Picchu",
+    "country": "秘鲁 · 库斯科",
+    "continent": "南美洲",
+    "lat": -13.1631,
+    "lng": -72.545,
+    "elevation": 2430,
+    "packId": "global",
+    "rarity": "SSR",
+    "biome": "forest",
+    "audioType": "wind",
+    "bestMonths": "5月—9月",
+    "tags": [
+      "安第斯云雾",
+      "印加巨石",
+      "高山梯田"
+    ],
+    "tagline": "安第斯山脊云雾散开的一瞬，天空之城静立千年",
+    "defaultNote": "山风掠过层层叠叠的青绿石筑梯田，不用一滴泥浆咬合的巨石仍在回应着云海。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        14,
+        14,
+        14,
+        14,
+        13,
+        12,
+        12,
+        13,
+        14,
+        15,
+        15,
+        14
+      ],
+      "rain": [
+        245,
+        250,
+        230,
+        145,
+        58,
+        35,
+        38,
+        52,
+        92,
+        165,
+        195,
+        235
+      ]
+    },
+    "lore": {
+      "geology": "雄踞于安第斯山脉东坡花岗岩山脊之上，三面环绕深切千米的乌鲁班巴河大峡谷，热带暖湿气流爬升至此凝结为终年缭绕的高山云雾林生态。",
+      "architecture": "15世纪印加帝国工程师采用精密的干砌琢石（Ashlar）工艺，使每块多边形巨石严丝合缝且自带抗震弹性，配合数百级排水石梯田，完美顺应山地水文与天文历法。",
+      "travelNote": "清晨从太阳门方向望去，往往先见云海翻涌，几分钟后第一缕晨光照亮华纳比丘尖峰。"
+    },
+    "artworks": {
+      "diorama": "/artworks/machupicchu_diorama.webp",
+      "watercolor": "/artworks/machupicchu_watercolor.webp",
+      "film": "/artworks/machupicchu_film.webp"
+    },
+    "hasMultiStyle": true,
+    "cardNo": 3,
+    "totalCards": 100
+  },
+  {
+    "id": "uyuni",
+    "name": "玻利维亚乌尤尼盐沼",
+    "enName": "Salar de Uyuni",
+    "country": "玻利维亚 · 波托西",
+    "continent": "南美洲",
+    "lat": -20.1338,
+    "lng": -67.4891,
+    "elevation": 3656,
+    "rarity": "SSR",
+    "biome": "desert",
+    "audioType": "wind",
+    "bestMonths": "1月—3月（镜面）· 5月—10月（旱季）",
+    "tags": [
+      "天空之镜",
+      "六角盐晶",
+      "高原星河"
+    ],
+    "tagline": "天地在此消弭边界，每一步都踏在浮云与星辰之间",
+    "defaultNote": "雨后一厘米薄水铺平无垠盐原，落日霞光与远处火山一并坠入脚下澄澈的镜面。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        14,
+        14,
+        12,
+        10,
+        8,
+        5,
+        4,
+        4,
+        6,
+        8,
+        10,
+        13
+      ],
+      "rain": [
+        52,
+        48,
+        37,
+        22,
+        7,
+        2,
+        2,
+        2,
+        7,
+        22,
+        37,
+        48
+      ]
+    },
+    "lore": {
+      "geology": "安第斯山脉隆起过程中封闭的古湖泊历经数万年蒸发浓缩，形成面积逾一万平方公里的巨型盐壳；雨季薄层积水在无风时刻造就地球最宏阔的光学镜面。",
+      "architecture": "盐原边缘散落着完全以切割盐砖砌筑的盐旅舍（Palacio de Sal），墙面、桌椅乃至拱顶皆取自盐湖本身，与纯白地平线融为一体。",
+      "travelNote": "黄昏与黎明风势最弱，站在微凉的高原空气里静候云层变幻，仿佛置身另一颗星球。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/uyuni_watercolor.webp"
+    },
+    "cardNo": 4,
+    "totalCards": 100
+  },
+  {
+    "id": "mountfuji",
+    "name": "富士山河口湖晨樱",
+    "enName": "Mount Fuji Kawaguchiko",
+    "country": "日本 · 山梨县",
+    "continent": "亚洲",
+    "lat": 35.5171,
+    "lng": 138.7518,
+    "elevation": 830,
+    "rarity": "SSR",
+    "biome": "heritage",
+    "audioType": "windbell",
+    "bestMonths": "4月中旬 · 10月—11月",
+    "tags": [
+      "雪冠圣岳",
+      "绯红五重塔",
+      "春樱倒影"
+    ],
+    "tagline": "晨光染粉富士山雪顶，樱花枝头与朱红塔影相映成诗",
+    "defaultNote": "黎明前湖面静如琉璃，雪峰泛起淡粉朝霞，一阵春风吹落漫天樱瓣掠过塔檐。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        0,
+        0,
+        3,
+        8,
+        14,
+        19,
+        22,
+        22,
+        19,
+        14,
+        8,
+        3
+      ],
+      "rain": [
+        97,
+        74,
+        65,
+        74,
+        98,
+        130,
+        163,
+        186,
+        195,
+        186,
+        163,
+        130
+      ]
+    },
+    "lore": {
+      "geology": "富士五湖由富士山历次玄武岩熔岩流堰塞古河谷而成，河口湖开阔的北岸地形正对富士山完美的对称层状火山锥体，常现清晰的“逆富士”倒影。",
+      "architecture": "山腰新仓山浅间公园的忠灵塔采用传统朱漆五重木构歇山顶，与周边低矮瓦顶木屋共同构成最具辨识度的浮世绘构图层次。",
+      "travelNote": "清晨六点前水汽最清透、微风未起，最容易同时邂逅清晰雪顶与完整湖面镜影。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/mountfuji_watercolor.webp"
+    },
+    "cardNo": 5,
+    "totalCards": 100
+  },
+  {
+    "id": "kyoto",
+    "name": "京都祇园古巷",
+    "enName": "Kyoto Higashiyama",
+    "country": "日本 · 京都",
+    "continent": "亚洲",
+    "lat": 35.0037,
+    "lng": 135.7785,
+    "elevation": 68,
+    "packId": "global",
+    "rarity": "SR",
+    "biome": "heritage",
+    "audioType": "windbell",
+    "bestMonths": "3月—4月 · 11月",
+    "tags": [
+      "木构町屋",
+      "五重塔",
+      "石板坡道"
+    ],
+    "tagline": "八坂塔影落石阶，木格纸灯候微风",
+    "defaultNote": "傍晚薄暮刚落，木窗透出暖黄色灯笼光，连石板路都在轻轻呼吸着古都的慢时光。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        4,
+        5,
+        9,
+        15,
+        20,
+        23,
+        27,
+        29,
+        24,
+        18,
+        12,
+        7
+      ],
+      "rain": [
+        50,
+        68,
+        112,
+        118,
+        146,
+        210,
+        215,
+        142,
+        168,
+        128,
+        76,
+        52
+      ]
+    },
+    "lore": {
+      "geology": "京都坐落于三面环山的冲积盆地之中，东山山麓缓坡由花岗岩风化砂砾堆积而成，丰富的地下山泉滋养了千年古寺苔庭与柔和润泽的微气候。",
+      "architecture": "高密度保存了江户至明治时期的“京町屋”木构联排建筑，细密木格窗（格子户）兼具通风采光与遮蔽隐私功能，与远处的五重木塔形成克制而优雅的天际线。",
+      "travelNote": "避开正午喧嚣，在清晨七点前沿二年坂、三年坂漫步，能听见檐角风铃轻响与清扫石阶的沙沙声。"
+    },
+    "artworks": {
+      "diorama": "/artworks/kyoto_diorama.webp",
+      "watercolor": "/artworks/kyoto_watercolor.webp",
+      "film": "/artworks/kyoto_film.webp"
+    },
+    "hasMultiStyle": true,
+    "cardNo": 6,
+    "totalCards": 100
+  },
+  {
+    "id": "santorini",
+    "name": "圣托里尼伊亚",
+    "enName": "Santorini Oia",
+    "country": "希腊 · 基克拉泽斯",
+    "continent": "欧洲",
+    "lat": 36.4618,
+    "lng": 25.3753,
+    "elevation": 120,
+    "packId": "global",
+    "rarity": "SR",
+    "biome": "coast",
+    "audioType": "ocean",
+    "bestMonths": "5月—6月 · 9月—10月",
+    "tags": [
+      "火山崖壁",
+      "蓝顶白屋",
+      "爱琴海落日"
+    ],
+    "tagline": "月牙火山崖上的白屋蓝穹，盛满爱琴海的风",
+    "defaultNote": "海风把白墙吹得干净明亮，仿佛每扇蓝色小门推开后都能直接接住一整片爱琴海的微光。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        12,
+        12,
+        14,
+        17,
+        21,
+        25,
+        27,
+        27,
+        24,
+        20,
+        17,
+        14
+      ],
+      "rain": [
+        68,
+        52,
+        42,
+        20,
+        12,
+        3,
+        1,
+        1,
+        8,
+        30,
+        58,
+        72
+      ]
+    },
+    "lore": {
+      "geology": "公元前1600年一场剧烈的米诺斯火山爆发使岛屿中心塌陷沉入海底，形成了如今新月状的陡峭火山破口崖壁，岩层剖面呈现出赭红、黑灰与浮石白交织的地质年轮。",
+      "architecture": "基克拉泽斯民居顺着陡坡凿岩而建，形成冬暖夏凉的拱顶洞穴屋（Cave House）；外墙厚涂反射烈日的生石灰白浆，搭配标志性钴蓝圆顶教堂与迎海面风车。",
+      "travelNote": "清晨日出前后伊亚小巷几乎空无一人，阳光柔和倾斜在阶梯和三角梅上，比日落时分更令人心动。"
+    },
+    "artworks": {
+      "diorama": "/artworks/santorini_diorama.webp",
+      "watercolor": "/artworks/santorini_watercolor.webp",
+      "film": "/artworks/santorini_film.webp"
+    },
+    "hasMultiStyle": true,
+    "cardNo": 7,
+    "totalCards": 100
+  },
+  {
+    "id": "lauterbrunnen",
+    "name": "瑞士劳特布龙嫩",
+    "enName": "Lauterbrunnen Valley",
+    "country": "瑞士 · 伯尔尼高地",
+    "continent": "欧洲",
+    "lat": 46.5935,
+    "lng": 7.9091,
+    "elevation": 802,
+    "packId": "global",
+    "rarity": "SR",
+    "biome": "forest",
+    "audioType": "wind",
+    "bestMonths": "6月—9月",
+    "tags": [
+      "U型冰川谷",
+      "悬崖飞瀑",
+      "木质雪山屋"
+    ],
+    "tagline": "七十二道悬崖飞瀑垂落，绿茵尽头是雪山",
+    "defaultNote": "山风裹挟着瀑布细碎的水雾吹过木屋阳台，连牧场上牛铃的声音都像慢了半拍。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        -2,
+        -1,
+        3,
+        7,
+        12,
+        15,
+        17,
+        17,
+        13,
+        9,
+        3,
+        -1
+      ],
+      "rain": [
+        68,
+        62,
+        74,
+        86,
+        118,
+        138,
+        145,
+        142,
+        102,
+        82,
+        78,
+        74
+      ]
+    },
+    "lore": {
+      "geology": "第四纪冰川沿阿尔卑斯断裂带缓慢掘蚀出两壁近乎垂直的典型 U 型冰川槽谷；侧支冰川融水从高悬谷壁一跃而下，造就了谷中多达七十余道如施陶河瀑布般的悬谷飞瀑。",
+      "architecture": "瑞士伯尔尼木屋（Chalet）采用厚实落叶松原木搭建，宽大出挑的缓坡木顶可在冬季承托厚雪以作天然保温层，阳台上终年盛开天竺葵。",
+      "travelNote": "顺着谷底平坦小径徒步穿过草甸与奶牛牧场，每一转弯都能抬头望见雪峰与水雾彩虹。"
+    },
+    "artworks": {
+      "diorama": "/artworks/lauterbrunnen_diorama.webp",
+      "watercolor": "/artworks/lauterbrunnen_watercolor.webp",
+      "film": "/artworks/lauterbrunnen_film.webp"
+    },
+    "hasMultiStyle": true,
+    "cardNo": 8,
+    "totalCards": 100
+  },
+  {
+    "id": "petra",
+    "name": "约旦佩特拉玫瑰城",
+    "enName": "Petra Al-Khazneh",
+    "country": "约旦 · 马安省",
+    "continent": "亚洲",
+    "lat": 30.3285,
+    "lng": 35.4444,
+    "elevation": 810,
+    "rarity": "SR",
+    "biome": "desert",
+    "audioType": "wind",
+    "bestMonths": "3月—5月 · 9月—11月",
+    "tags": [
+      "玫瑰砂岩",
+      "峡谷神殿",
+      "纳巴泰遗迹"
+    ],
+    "tagline": "穿过幽深蛇道裂谷，玫瑰色巨崖骤然绽出千年神殿",
+    "defaultNote": "清晨第一缕斜阳滑入狭窄岩缝，把一整面赤红砂岩雕琢的柱廊点亮成流动的琥珀。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        6,
+        6,
+        9,
+        14,
+        19,
+        23,
+        26,
+        26,
+        23,
+        18,
+        13,
+        9
+      ],
+      "rain": [
+        30,
+        32,
+        30,
+        23,
+        14,
+        5,
+        2,
+        2,
+        2,
+        5,
+        14,
+        23
+      ]
+    },
+    "lore": {
+      "geology": "富含铁矿物的中生代砂岩经地质断层撕裂与洪流长期切蚀，形成蜿蜒曲折的蛇道峡谷，岩壁随日光角度在粉红、赭红与蜜金间流转。",
+      "architecture": "公元前纳巴泰人自上而下直接在整块垂直崖壁上凿刻出融合希腊化科林斯柱式的卡兹尼神殿立面，并修筑了精密的陶管暗渠集水系统。",
+      "travelNote": "清晨七点入谷光线最为柔和，行至峡谷转角豁然开朗的一瞬最令人屏息。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/petra_watercolor.webp"
+    },
+    "cardNo": 9,
+    "totalCards": 100
+  },
+  {
+    "id": "angkorwat",
+    "name": "柬埔寨吴哥窟晨曦",
+    "enName": "Angkor Wat Sunrise",
+    "country": "柬埔寨 · 暹粒",
+    "continent": "亚洲",
+    "lat": 13.4125,
+    "lng": 103.867,
+    "elevation": 65,
+    "rarity": "SR",
+    "biome": "heritage",
+    "audioType": "river",
+    "bestMonths": "11月—2月",
+    "tags": [
+      "莲花塔影",
+      "高棉石雕",
+      "热带晨雾"
+    ],
+    "tagline": "五座莲花石塔浮出雨林晨雾，荷塘倒映千年王朝微光",
+    "defaultNote": "天际刚泛起橘粉与淡紫，莲池水面便稳稳接住了五座高棉石塔庄严而温柔的剪影。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        25,
+        25,
+        26,
+        27,
+        29,
+        30,
+        31,
+        31,
+        30,
+        29,
+        27,
+        26
+      ],
+      "rain": [
+        67,
+        25,
+        10,
+        25,
+        68,
+        125,
+        183,
+        225,
+        240,
+        225,
+        183,
+        125
+      ]
+    },
+    "lore": {
+      "geology": "坐落于洞里萨湖冲积平原北缘，丰沛季风降雨与人工开凿的宏大护城河水系共同维系了低洼热带沙质地基上巨石建筑的千年稳固。",
+      "architecture": "12世纪高棉帝国以砂岩和红土干砌而成的须弥山式圣殿，五座象征神山的玉米穗状莲花宝塔与绵延八百米的浮雕回廊堪称东南亚石构巅峰。",
+      "travelNote": "黎明前坐在西侧荷花池畔静候日出，待晨光升起后再缓步走入回廊细赏仙女浮雕。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/angkorwat_watercolor.webp"
+    },
+    "cardNo": 10,
+    "totalCards": 100
+  },
+  {
+    "id": "tajmahal",
+    "name": "印度泰姬陵倒影",
+    "enName": "Taj Mahal Agra",
+    "country": "印度 · 阿格拉",
+    "continent": "亚洲",
+    "lat": 27.1751,
+    "lng": 78.0421,
+    "elevation": 171,
+    "rarity": "SR",
+    "biome": "heritage",
+    "audioType": "windbell",
+    "bestMonths": "10月—3月",
+    "tags": [
+      "白玉穹顶",
+      "对称水园",
+      "晨霞瑰影"
+    ],
+    "tagline": "大理石穹顶随晨光晕染玫瑰粉，静水长池映出对称诗篇",
+    "defaultNote": "清晨薄雾从亚穆纳河飘来，纯白大理石在微凉天光里浮着一层近似珍珠母贝的暖晕。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        16,
+        16,
+        19,
+        23,
+        27,
+        31,
+        34,
+        34,
+        31,
+        27,
+        23,
+        19
+      ],
+      "rain": [
+        2,
+        2,
+        2,
+        13,
+        60,
+        108,
+        142,
+        155,
+        142,
+        108,
+        60,
+        13
+      ]
+    },
+    "lore": {
+      "geology": "选址于亚穆纳河南岸冲积阶地之上，工匠沿河床深掘砖石井筒基础以抵御季节性洪水冲刷，并精选拉贾斯坦半透明马克拉纳白大理石砌筑。",
+      "architecture": "莫卧儿帝国波斯—印度建筑美学的集大成之作：饱满洋葱形双层穹顶、微向外倾的四座宣礼塔与彩石嵌花（Pietra Dura）共同勾勒完美轴线对称。",
+      "travelNote": "日出时从南门红砂岩拱门步入的瞬间，白色主殿仿佛悬浮在柔和晨雾中央。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/tajmahal_watercolor.webp"
+    },
+    "cardNo": 11,
+    "totalCards": 100
+  },
+  {
+    "id": "cappadocia",
+    "name": "卡帕多奇亚热气球",
+    "enName": "Cappadocia Balloons",
+    "country": "土耳其 · 内夫谢希尔",
+    "continent": "亚洲",
+    "lat": 38.6431,
+    "lng": 34.8289,
+    "elevation": 1120,
+    "rarity": "SR",
+    "biome": "desert",
+    "audioType": "wind",
+    "bestMonths": "4月—6月 · 9月—10月",
+    "tags": [
+      "精灵烟囱",
+      "晨光气球",
+      "火山岩居"
+    ],
+    "tagline": "百枚热气球乘晨风缓缓升空，俯瞰火山凝灰岩雕琢的奇谷",
+    "defaultNote": "微凉的高原拂晓里，燃烧器一声轻响，漫山蜜色岩锥上空瞬间浮起无数彩色星灯。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        0,
+        0,
+        3,
+        8,
+        14,
+        19,
+        22,
+        22,
+        19,
+        14,
+        8,
+        3
+      ],
+      "rain": [
+        24,
+        35,
+        46,
+        54,
+        57,
+        54,
+        46,
+        35,
+        24,
+        16,
+        13,
+        16
+      ]
+    },
+    "lore": {
+      "geology": "数百万年前埃尔吉耶斯火山喷发覆盖厚层柔软凝灰岩与顶部坚硬玄武岩盖层，经风雨差异侵蚀雕出宛如童话蘑菇般的“精灵烟囱”奇峰。",
+      "architecture": "先民顺应易于开凿且保温隔热的火山凝灰岩，在山谷岩壁间掏挖出层叠洞穴居所、鸽舍与幽深地下城，构成人岩共生的独特聚落。",
+      "travelNote": "清晨登上格雷梅山脊露台，一杯滚烫红茶配着满天冉冉升起的热气球，是最梦幻的时刻。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/cappadocia_watercolor.webp"
+    },
+    "cardNo": 12,
+    "totalCards": 100
+  },
+  {
+    "id": "banff",
+    "name": "加拿大梦莲湖十峰",
+    "enName": "Moraine Lake Banff",
+    "country": "加拿大 · 艾伯塔",
+    "continent": "北美洲",
+    "lat": 51.3217,
+    "lng": -116.186,
+    "elevation": 1884,
+    "rarity": "SR",
+    "biome": "forest",
+    "audioType": "river",
+    "bestMonths": "6月下旬—9月",
+    "tags": [
+      "冰川翡翠湖",
+      "十峰雪岭",
+      "云杉松香"
+    ],
+    "tagline": "十座落基雪峰列阵天际，冰川岩粉点染一池绝美松石蓝",
+    "defaultNote": "湖水清澈得像融化的翡翠宝石，清晨暖阳先一步唤醒十座雪峰的岩脊，湖岸松风微凉。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        -10,
+        -10,
+        -6,
+        -1,
+        5,
+        11,
+        14,
+        14,
+        10,
+        5,
+        -1,
+        -7
+      ],
+      "rain": [
+        24,
+        34,
+        46,
+        59,
+        68,
+        71,
+        68,
+        59,
+        46,
+        34,
+        24,
+        21
+      ]
+    },
+    "lore": {
+      "geology": "由第四纪山谷冰川终碛堤堰塞而成，冰川磨蚀基岩产生的微细岩粉悬浮于融雪湖水中，强烈散射蓝绿短波阳光，造就令人惊叹的松石蓝色泽。",
+      "architecture": "湖畔保留着克制低调的北美国家公园原木栈道与红杉木屋，以自然风化漂木护岸，将视野毫无遮挡地留给冰川群峰。",
+      "travelNote": "六月底湖冰初融、水位丰盈时色泽最艳丽，沿着岩堆小径登高便可将十峰谷尽收眼底。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/banff_watercolor.webp"
+    },
+    "cardNo": 13,
+    "totalCards": 100
+  },
+  {
+    "id": "grandcanyon",
+    "name": "美国科罗拉多大峡谷",
+    "enName": "Grand Canyon Arizona",
+    "country": "美国 · 亚利桑那",
+    "continent": "北美洲",
+    "lat": 36.0544,
+    "lng": -112.1401,
+    "elevation": 2070,
+    "rarity": "SR",
+    "biome": "desert",
+    "audioType": "wind",
+    "bestMonths": "4月—5月 · 9月—10月",
+    "tags": [
+      "地质年轮",
+      "红岩深谷",
+      "落日金瀑"
+    ],
+    "tagline": "二十亿年岩层如巨书摊开，夕阳把整座深谷镀成赤金与紫烟",
+    "defaultNote": "站在南缘悬崖风口，云影在千沟万壑间缓缓移步，时间忽然有了看得见的厚度。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        -2,
+        -2,
+        1,
+        6,
+        12,
+        17,
+        20,
+        20,
+        17,
+        12,
+        6,
+        1
+      ],
+      "rain": [
+        15,
+        12,
+        15,
+        22,
+        32,
+        42,
+        49,
+        52,
+        49,
+        42,
+        32,
+        22
+      ]
+    },
+    "lore": {
+      "geology": "科罗拉多高原抬升与科罗拉多河持续下切数百万年，切出深逾一千六百米的壮阔峡谷，完整裸露出跨越二十亿年的水平沉积岩地质剖面。",
+      "architecture": "南缘观景亭与瞭望塔（Desert View Watchtower）由建筑师玛丽·科尔特就地取材红砂岩与原木建造，致敬古普韦布洛印第安石塔形制。",
+      "travelNote": "日落前一小时斜射光最能凸显赭红、鹅黄与淡紫岩层的立体阴影层次。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/grandcanyon_watercolor.webp"
+    },
+    "cardNo": 14,
+    "totalCards": 100
+  },
+  {
+    "id": "lofoten",
+    "name": "挪威罗弗敦群岛",
+    "enName": "Lofoten Reine Norway",
+    "country": "挪威 · 诺尔兰",
+    "continent": "欧洲",
+    "lat": 67.9325,
+    "lng": 13.0886,
+    "elevation": 12,
+    "rarity": "SR",
+    "biome": "polar",
+    "audioType": "ocean",
+    "bestMonths": "6月—8月 · 2月—3月",
+    "tags": [
+      "红木渔屋",
+      "锯齿雪峰",
+      "北极峡湾"
+    ],
+    "tagline": "锐利花岗雪峰直插北极海面，一排绯红渔屋守望静谧峡湾",
+    "defaultNote": "海面像一面冰蓝色的镜子，红色木屋映在雪山脚下，连冷冽海风都带着温暖的人间味。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        -3,
+        -3,
+        -1,
+        2,
+        6,
+        9,
+        11,
+        11,
+        9,
+        6,
+        2,
+        -1
+      ],
+      "rain": [
+        110,
+        82,
+        62,
+        55,
+        62,
+        83,
+        110,
+        138,
+        158,
+        165,
+        158,
+        138
+      ]
+    },
+    "lore": {
+      "geology": "古老前寒武纪花岗岩经历冰川剧烈掘蚀，形成从海平面拔地而起的刀刃状角峰群；北大西洋暖流流经此处，使其在北极圈内仍保持不冻港气候。",
+      "architecture": "经典红墙白窗的架空渔民木屋（Rorbuer）以木桩直立于礁石海面，传统赭红鱼油涂料既耐盐雾腐蚀，又在冰雪与阴云中格外醒目温暖。",
+      "travelNote": "站在雷讷跨海石桥回望，海湾、渔屋与奥尔斯廷山尖构成了挪威最经典的明信片视角。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/lofoten_watercolor.webp"
+    },
+    "cardNo": 15,
+    "totalCards": 100
+  },
+  {
+    "id": "montsaintmichel",
+    "name": "法国圣米歇尔山",
+    "enName": "Mont-Saint-Michel",
+    "country": "法国 · 诺曼底",
+    "continent": "欧洲",
+    "lat": 48.6361,
+    "lng": -1.5115,
+    "elevation": 92,
+    "rarity": "SR",
+    "biome": "coast",
+    "audioType": "ocean",
+    "bestMonths": "5月—9月",
+    "tags": [
+      "潮汐孤岛",
+      "哥特尖塔",
+      "金沙镜海"
+    ],
+    "tagline": "大潮涨落之间，中世纪尖塔修道院宛若浮于海天交界的城堡",
+    "defaultNote": "退潮后的湿润滩涂像一面流动的银镜，暮光洒在哥特飞扶壁上，像极了古老童话插画。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        5,
+        5,
+        7,
+        10,
+        13,
+        15,
+        17,
+        17,
+        15,
+        12,
+        9,
+        7
+      ],
+      "rain": [
+        79,
+        68,
+        57,
+        49,
+        46,
+        49,
+        57,
+        68,
+        79,
+        87,
+        90,
+        87
+      ]
+    },
+    "lore": {
+      "geology": "一座矗立于圣马洛湾宽阔淤泥潮滩中央的孤立花岗岩穹丘，受英吉利海峡漏斗地形放大，此地拥有欧洲落差最大的周期性潮汐奇观。",
+      "architecture": "自公元8世纪起依花岗岩山势层层叠筑的石构奇观：山下环绕城墙与半木结构民居，山巅耸立集罗曼与哥特风格于一身的本笃会修道院尖塔。",
+      "travelNote": "傍晚沿堤道漫步回望，看潮水漫过浅滩，修道院在霞光中渐渐亮起柔和暖灯。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/montsaintmichel_watercolor.webp"
+    },
+    "cardNo": 16,
+    "totalCards": 100
+  },
+  {
+    "id": "hallstatt",
+    "name": "奥地利哈尔施塔特",
+    "enName": "Hallstatt Austria",
+    "country": "奥地利 · 上奥地利",
+    "continent": "欧洲",
+    "lat": 47.5622,
+    "lng": 13.6493,
+    "elevation": 511,
+    "rarity": "SR",
+    "biome": "forest",
+    "audioType": "river",
+    "bestMonths": "5月—10月",
+    "tags": [
+      "阿尔卑斯湖城",
+      "尖顶教堂",
+      "天鹅晨雾"
+    ],
+    "tagline": "雪山怀抱里的彩色木屋小镇，教堂尖顶轻点翡翠湖面",
+    "defaultNote": "清晨湖雾尚未散去，白天鹅轻轻划开水纹，阳台上垂落的鲜花把木屋装点得像绘本一样。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        -2,
+        -2,
+        1,
+        6,
+        11,
+        15,
+        18,
+        18,
+        15,
+        10,
+        5,
+        1
+      ],
+      "rain": [
+        70,
+        77,
+        98,
+        125,
+        153,
+        173,
+        180,
+        173,
+        153,
+        125,
+        98,
+        77
+      ]
+    },
+    "lore": {
+      "geology": "达赫施泰因石灰岩山体陡直落入冰川深切而成的哈尔施塔特湖，山腹内蕴藏着开采历史逾七千年的远古岩盐矿床。",
+      "architecture": "因湖岸平地极窄，木石混构的巴洛克与阿尔卑斯民居顺峭壁错落紧贴，陡坡屋顶与纤细新哥特湖畔教堂尖塔构成标志性轮廓。",
+      "travelNote": "早晨八点前乘第一班木船横渡湖面，薄雾缭绕的湖岸山村宁静得仿佛时间停驻。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/hallstatt_watercolor.webp"
+    },
+    "cardNo": 17,
+    "totalCards": 100
+  },
+  {
+    "id": "zhangjiajie",
+    "name": "张家界天子峰林",
+    "enName": "Zhangjiajie Tianzi Peaks",
+    "country": "中国 · 湖南",
+    "continent": "亚洲",
+    "lat": 29.3833,
+    "lng": 110.4667,
+    "elevation": 1180,
+    "rarity": "SR",
+    "biome": "karst",
+    "audioType": "wind",
+    "bestMonths": "4月—5月 · 9月—11月",
+    "tags": [
+      "石英砂岩峰柱",
+      "云海仙山",
+      "绝壁古松"
+    ],
+    "tagline": "三千奇峰破云而出，青松悬于石柱之巅恍若悬浮仙境",
+    "defaultNote": "雨后初晴，白色云瀑在笔直石峰间缓缓流淌，每一座孤峰都像一幅立体的青绿山水。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        4,
+        4,
+        7,
+        12,
+        18,
+        23,
+        26,
+        26,
+        23,
+        18,
+        12,
+        7
+      ],
+      "rain": [
+        41,
+        73,
+        115,
+        158,
+        189,
+        200,
+        189,
+        158,
+        115,
+        73,
+        41,
+        30
+      ]
+    },
+    "lore": {
+      "geology": "厚层泥盆纪石英砂岩经地壳间歇抬升与垂直节理崩塌溶蚀，雕琢出全球罕见的砂岩峰林峡谷地貌，千百座独立石柱拔地凌空。",
+      "architecture": "山间观景廊亭与湘西土家吊脚楼采用青瓦坡顶与杉木穿斗结构，轻巧隐匿在翠竹松涛之间，呼应险峻山势。",
+      "travelNote": "雨停后两小时最易遇见翻涌云海，石柱在云浪中若隐若现宛如水墨长卷。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/zhangjiajie_watercolor.webp"
+    },
+    "cardNo": 18,
+    "totalCards": 100
+  },
+  {
+    "id": "milfordsound",
+    "name": "新西兰米尔福德峡湾",
+    "enName": "Milford Sound Fiordland",
+    "country": "新西兰 · 南岛",
+    "continent": "大洋洲",
+    "lat": -44.6716,
+    "lng": 167.9267,
+    "elevation": 5,
+    "rarity": "SR",
+    "biome": "coast",
+    "audioType": "ocean",
+    "bestMonths": "11月—4月",
+    "tags": [
+      "冰川峡湾",
+      "教冠峰",
+      "悬崖银瀑"
+    ],
+    "tagline": "教冠峰锐影直刺云天，百道银瀑垂挂苍翠雨林绝壁",
+    "defaultNote": "细雨过后的峡湾最动人，深墨绿悬崖上同时挂起数十道白色飞瀑，水汽扑面清冽。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        15,
+        15,
+        13,
+        11,
+        9,
+        6,
+        5,
+        5,
+        7,
+        9,
+        11,
+        14
+      ],
+      "rain": [
+        580,
+        520,
+        460,
+        416,
+        400,
+        416,
+        460,
+        520,
+        580,
+        624,
+        640,
+        624
+      ]
+    },
+    "lore": {
+      "geology": "更新世巨型冰川深切入南阿尔卑斯硬质片麻岩后被塔斯曼海水倒灌淹没，形成垂直落差逾一千六百米的壮丽海蚀冰川峡湾。",
+      "architecture": "极度克制的低冲击木质游船码头与透明水下观测站安静栖息于幽暗海湾一隅，将整片原始温带雨林与岩壁完整留给自然。",
+      "travelNote": "不必介怀阴雨，正是充沛山雨才让峡湾岩壁瞬间苏醒出千条临时瀑布。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/milfordsound_watercolor.webp"
+    },
+    "cardNo": 19,
+    "totalCards": 100
+  },
+  {
+    "id": "antarctica_lemaire",
+    "name": "南极勒梅尔冰峡",
+    "enName": "Lemaire Channel Antarctica",
+    "country": "南极洲 · 南极半岛",
+    "continent": "南极洲",
+    "lat": -65.0764,
+    "lng": -63.9511,
+    "elevation": 0,
+    "rarity": "SR",
+    "biome": "polar",
+    "audioType": "ocean",
+    "bestMonths": "12月—2月",
+    "tags": [
+      "极地冰镜",
+      "蓝冰峭壁",
+      "企鹅浮冰"
+    ],
+    "tagline": "千米雪崖夹峙静谧冰道，幽蓝浮冰在极昼暮光中缓缓漂流",
+    "defaultNote": "四周静得只能听见浮冰轻碰的脆响，千年冰川折射出纯净的孔雀蓝，令人心生敬畏。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        1,
+        1,
+        -1,
+        -4,
+        -7,
+        -9,
+        -11,
+        -11,
+        -9,
+        -6,
+        -3,
+        -1
+      ],
+      "rain": [
+        49,
+        56,
+        58,
+        56,
+        49,
+        40,
+        31,
+        24,
+        22,
+        24,
+        31,
+        40
+      ]
+    },
+    "lore": {
+      "geology": "夹于布斯岛与南极半岛之间长达十一公里的狭窄深水冰川水道，两侧雪峰绝壁阻挡了外海狂风，常使狭长海面平静得宛若光学暗镜。",
+      "architecture": "这片地球最后的纯净荒原没有常住城镇，唯有一座座历经万年风雪雕琢的天然蓝冰穹顶、桌状冰山与偶现的科考木屋点缀天际。",
+      "travelNote": "南半球仲夏极昼黄昏持续数小时，柔粉色天光铺满冰峰与海面，美得超越言语。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/antarctica_lemaire_watercolor.webp"
+    },
+    "cardNo": 20,
+    "totalCards": 100
+  },
+  {
+    "id": "burano",
+    "name": "威尼斯布拉诺岛",
+    "enName": "Venice Burano",
+    "country": "意大利 · 威尼托",
+    "continent": "欧洲",
+    "lat": 45.4854,
+    "lng": 12.4167,
+    "elevation": 2,
+    "packId": "global",
+    "rarity": "R",
+    "biome": "coast",
+    "audioType": "ocean",
+    "bestMonths": "4月—6月 · 9月—10月",
+    "tags": [
+      "马卡龙彩屋",
+      "泻湖运河",
+      "石拱小桥"
+    ],
+    "tagline": "泻湖晨雾散去后，整座小岛打翻了水粉调色盘",
+    "defaultNote": "每栋小屋都被涂成柔暖的奶油黄、薄荷绿和陶土粉，倒映在平静运河里摇曳生姿。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        4,
+        5,
+        9,
+        13,
+        18,
+        22,
+        24,
+        24,
+        20,
+        15,
+        9,
+        5
+      ],
+      "rain": [
+        48,
+        46,
+        56,
+        68,
+        72,
+        76,
+        62,
+        66,
+        70,
+        76,
+        78,
+        54
+      ]
+    },
+    "lore": {
+      "geology": "位于亚得里亚海北端浅水泻湖中的泥沙冲积岛群，沙洲屏障削弱了外海巨浪，塑造出宁静如镜的内陆水上水道体系。",
+      "architecture": "相传昔日出海捕鱼的居民为在浓雾中迅速辨认自家门户，在紧密相连的砖木联排二层小屋立面刷涂饱和而柔和的色彩；市政至今仍规范居民只能从指定柔彩色卡中选择涂装色。",
+      "travelNote": "坐在石拱桥边晒太阳看彩船缓缓划过，能感受到威尼斯本岛难得的松弛生活气息。"
+    },
+    "artworks": {
+      "diorama": "/artworks/burano_diorama.webp",
+      "watercolor": "/artworks/burano_watercolor.webp",
+      "film": "/artworks/burano_film.webp"
+    },
+    "hasMultiStyle": true,
+    "cardNo": 21,
+    "totalCards": 100
+  },
+  {
+    "id": "morocco",
+    "name": "摩洛哥舍夫沙万",
+    "enName": "Chefchaouen Morocco",
+    "country": "摩洛哥 · 里夫山脉",
+    "continent": "非洲",
+    "lat": 35.1688,
+    "lng": -5.2636,
+    "elevation": 580,
+    "packId": "global",
+    "rarity": "R",
+    "biome": "desert",
+    "audioType": "wind",
+    "bestMonths": "3月—5月 · 9月—11月",
+    "tags": [
+      "天蓝阶梯巷",
+      "马蹄拱门",
+      "沙海山麓"
+    ],
+    "tagline": "里夫山坡上的蓝色迷宫，连台阶都浸着温柔天光",
+    "defaultNote": "转角处一盆红陶花盆静静倚在天蓝色墙根下，阳光晒暖了整座安静的北非山城。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        10,
+        11,
+        13,
+        15,
+        19,
+        23,
+        27,
+        27,
+        24,
+        19,
+        14,
+        11
+      ],
+      "rain": [
+        115,
+        102,
+        84,
+        66,
+        38,
+        12,
+        2,
+        4,
+        20,
+        62,
+        108,
+        125
+      ]
+    },
+    "lore": {
+      "geology": "嵌套在北非里夫山脉双峰之间的石灰岩山谷斜坡上，南侧与壮阔的阿特拉斯山麓和沙海相望，拥有丰沛山泉与地中海向荒漠过渡的独特气候。",
+      "architecture": "老城麦地那顺应陡峭山坡层层叠筑，窄巷曲折以遮挡夏日烈日；安达卢西亚与摩尔风格融合的马蹄形拱门和阶梯墙壁年年涂刷深浅不一的天蓝、粉蓝与松石蓝矿物质涂料。",
+      "travelNote": "不要跟着导航走，顺着阶梯向上攀至西班牙清真寺山顶平台，看整座蓝城与金色山影沐浴在暮色里。"
+    },
+    "artworks": {
+      "diorama": "/artworks/morocco_diorama.webp",
+      "watercolor": "/artworks/morocco_watercolor.webp",
+      "film": "/artworks/morocco_film.webp"
+    },
+    "hasMultiStyle": true,
+    "cardNo": 22,
+    "totalCards": 100
+  },
+  {
+    "id": "reef",
+    "name": "澳大利亚心形大堡礁",
+    "enName": "Heart Reef Whitsunday",
+    "country": "澳大利亚 · 昆士兰",
+    "continent": "大洋洲",
+    "lat": -19.7783,
+    "lng": 149.2455,
+    "elevation": 4,
+    "packId": "global",
+    "rarity": "R",
+    "biome": "ocean",
+    "audioType": "ocean",
+    "bestMonths": "6月—10月",
+    "tags": [
+      "翡翠珊瑚礁",
+      "白沙拖尾",
+      "浅海泻湖"
+    ],
+    "tagline": "太平洋暖流与珊瑚虫共同编织的一枚翡翠心印",
+    "defaultNote": "深蓝海沟与翡翠浅滩之间隔着一道柔软白沙线，海水清透得能看清海底的光影。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        28,
+        28,
+        27,
+        25,
+        23,
+        21,
+        20,
+        21,
+        23,
+        25,
+        27,
+        28
+      ],
+      "rain": [
+        235,
+        255,
+        195,
+        115,
+        72,
+        48,
+        36,
+        28,
+        26,
+        42,
+        78,
+        155
+      ]
+    },
+    "lore": {
+      "geology": "亿万珊瑚虫在热带暖流与浅海大陆架上历经数千年沉积钙化生长，潮汐与海浪自然雕琢出这片心形珊瑚环礁，外围环绕着纯净石英白沙洲与渐变翡翠泻湖。",
+      "architecture": "保护区周边多采用架空生态木栈道、轻盈白顶观景灯塔与低干预水上木屋，最大限度避开海底珊瑚群落，建筑线条融入宽阔的海天边界。",
+      "travelNote": "旱季七八月海水能见度最高，柔和南风吹拂下，整片环礁宛如一颗嵌在蓝色绒布上的宝石。"
+    },
+    "artworks": {
+      "diorama": "/artworks/reef_diorama.webp",
+      "watercolor": "/artworks/reef_watercolor.webp",
+      "film": "/artworks/reef_film.webp"
+    },
+    "hasMultiStyle": true,
+    "cardNo": 23,
+    "totalCards": 100
+  },
+  {
+    "id": "jiuzhaigou",
+    "name": "九寨沟五花海",
+    "enName": "Jiuzhaigou Five Flower Lake",
+    "country": "中国 · 四川",
+    "continent": "亚洲",
+    "lat": 33.1623,
+    "lng": 103.8825,
+    "elevation": 2472,
+    "rarity": "R",
+    "biome": "forest",
+    "audioType": "river",
+    "bestMonths": "10月（彩林）· 7月—8月",
+    "tags": [
+      "钙华彩池",
+      "水下枯木",
+      "金秋红叶"
+    ],
+    "tagline": "一湖熔尽孔雀蓝与翡翠绿，沉木与彩林在水波中共舞",
+    "defaultNote": "阳光照透清冽湖水，水底钙化古木与漫山红枫交织出一整池流动的宝石光彩。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        -2,
+        -2,
+        1,
+        6,
+        11,
+        15,
+        18,
+        18,
+        15,
+        10,
+        5,
+        1
+      ],
+      "rain": [
+        10,
+        17,
+        35,
+        60,
+        85,
+        103,
+        110,
+        103,
+        85,
+        60,
+        35,
+        17
+      ]
+    },
+    "lore": {
+      "geology": "喀斯特富含碳酸钙的山泉在冰川堰塞湖底沉积形成洁白钙华层，加之水生藻类与不同水深对光的散射，呈现出五彩斑斓的透明色阶。",
+      "architecture": "沿池蜿蜒的原木栈道架空于湿润林地与湖岸之上，与沟内传统藏族石木碉房、彩绘经幡和谐相伴。",
+      "travelNote": "深秋十月中下旬站在老虎嘴俯瞰，整片五花海如同一只停栖于彩林中的开屏孔雀。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/jiuzhaigou_watercolor.webp"
+    },
+    "cardNo": 24,
+    "totalCards": 100
+  },
+  {
+    "id": "dunhuang",
+    "name": "敦煌鸣沙山月牙泉",
+    "enName": "Dunhuang Crescent Spring",
+    "country": "中国 · 甘肃",
+    "continent": "亚洲",
+    "lat": 40.0875,
+    "lng": 94.6694,
+    "elevation": 1140,
+    "rarity": "R",
+    "biome": "desert",
+    "audioType": "wind",
+    "bestMonths": "5月—6月 · 9月—10月",
+    "tags": [
+      "丝路沙丘",
+      "大漠新月",
+      "飞檐楼阁"
+    ],
+    "tagline": "流沙环抱一弯翡翠新月，飞檐画阁守望大漠千年不竭",
+    "defaultNote": "傍晚赤脚踩在温热的金色沙脊上，看下方一弯清泉亮起灯火，驼铃仿佛穿越丝路而来。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        -5,
+        -4,
+        0,
+        6,
+        14,
+        21,
+        25,
+        24,
+        20,
+        14,
+        6,
+        -1
+      ],
+      "rain": [
+        2,
+        2,
+        2,
+        4,
+        7,
+        8,
+        9,
+        8,
+        7,
+        4,
+        2,
+        2
+      ]
+    },
+    "lore": {
+      "geology": "党河古河道残留的低洼风蚀盆地承接祁连山潜流地下水，而环绕四周的沙丘气流回旋将流沙向上卷起，造就了沙水共生千年不淤的奇迹。",
+      "architecture": "泉畔澄明澄澈的传统汉唐风木构楼阁翘角飞檐、雕梁画栋，与流畅冷峻的金色沙山弧线形成绝妙的刚柔呼应。",
+      "travelNote": "日落前爬上西侧沙山脊线，一侧是绵延金浪，一侧是泉畔古阁灯影。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/dunhuang_watercolor.webp"
+    },
+    "cardNo": 25,
+    "totalCards": 100
+  },
+  {
+    "id": "lijiang",
+    "name": "丽江束河古镇",
+    "enName": "Lijiang Shuhe Town",
+    "country": "中国 · 云南",
+    "continent": "亚洲",
+    "lat": 26.9212,
+    "lng": 100.2036,
+    "elevation": 2440,
+    "rarity": "R",
+    "biome": "heritage",
+    "audioType": "river",
+    "bestMonths": "3月—5月 · 9月—11月",
+    "tags": [
+      "青龙石桥",
+      "雪山清溪",
+      "纳西木院"
+    ],
+    "tagline": "玉龙雪水穿巷而过，青瓦花影里藏着茶马古道的慢午后",
+    "defaultNote": "石桥下冰凉雪水叮咚流淌，抬头便能望见云端玉龙雪峰，晒着高原暖阳舍不得离开。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        7,
+        7,
+        9,
+        12,
+        15,
+        17,
+        19,
+        19,
+        17,
+        14,
+        11,
+        9
+      ],
+      "rain": [
+        2,
+        2,
+        2,
+        33,
+        80,
+        128,
+        162,
+        175,
+        162,
+        128,
+        80,
+        33
+      ]
+    },
+    "lore": {
+      "geology": "地处横断山脉玉龙雪山南麓冲积扇缘，丰沛的雪山融水自九鼎龙潭涌出，顺天然缓坡分流成纵横全镇的活水渠网。",
+      "architecture": "保存完好的纳西族“三坊一照壁”土木院落，青石板路面经数百年马帮蹄印磨出温润包浆，古朴石拱青龙桥横跨清溪。",
+      "travelNote": "清晨走在九鼎龙潭与青龙桥边，看垂柳拂水与炊烟袅袅，最能体味古镇本真。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/lijiang_watercolor.webp"
+    },
+    "cardNo": 26,
+    "totalCards": 100
+  },
+  {
+    "id": "huangshan",
+    "name": "黄山云海迎客松",
+    "enName": "Mount Huangshan Clouds",
+    "country": "中国 · 安徽",
+    "continent": "亚洲",
+    "lat": 30.1375,
+    "lng": 118.1667,
+    "elevation": 1680,
+    "rarity": "R",
+    "biome": "forest",
+    "audioType": "wind",
+    "bestMonths": "4月—5月 · 10月—11月",
+    "tags": [
+      "花岗奇峰",
+      "古松立崖",
+      "泼墨云涛"
+    ],
+    "tagline": "苍翠古松探出千仞花岗崖，脚下云海翻涌如宣纸泼墨",
+    "defaultNote": "山风拨开浓雾的一瞬，朝霞把无边云涛染成淡金，绝壁孤松静立其间气象万千。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        -2,
+        -2,
+        1,
+        6,
+        11,
+        15,
+        18,
+        18,
+        15,
+        10,
+        5,
+        1
+      ],
+      "rain": [
+        95,
+        138,
+        195,
+        253,
+        295,
+        310,
+        295,
+        253,
+        195,
+        138,
+        95,
+        80
+      ]
+    },
+    "lore": {
+      "geology": "中生代燕山期花岗岩侵入体经地壳剧烈隆升与长期球状风化、冰川刨蚀，雕出七十二座嶙峋峭壁、怪石与深壑。",
+      "architecture": "顺峭壁凿石而建的盘山石阶、清雅石亭与白墙黛瓦徽派山馆点缀峰巅，处处体现天人合一的东方园林意境。",
+      "travelNote": "秋冬雨雪初霁云海概率最高，在始信峰或光明顶守候日出定会终生难忘。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/huangshan_watercolor.webp"
+    },
+    "cardNo": 27,
+    "totalCards": 100
+  },
+  {
+    "id": "kanas",
+    "name": "新疆喀纳斯秋林",
+    "enName": "Kanas Lake Xinjiang",
+    "country": "中国 · 新疆",
+    "continent": "亚洲",
+    "lat": 48.7167,
+    "lng": 87.0167,
+    "elevation": 1374,
+    "rarity": "R",
+    "biome": "forest",
+    "audioType": "river",
+    "bestMonths": "9月中旬—10月初",
+    "tags": [
+      "月亮湾碧水",
+      "西伯利亚金桦",
+      "图瓦木屋"
+    ],
+    "tagline": "翡翠河湾宛如月牙轻弯，漫山金黄落叶松在晨雾中闪光",
+    "defaultNote": "九月的风吹黄了整片白桦林，乳碧色冰川河面腾起薄雾，仿佛走进一幅北欧油画。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        -14,
+        -13,
+        -10,
+        -3,
+        4,
+        10,
+        14,
+        13,
+        10,
+        3,
+        -4,
+        -10
+      ],
+      "rain": [
+        26,
+        29,
+        37,
+        48,
+        59,
+        67,
+        70,
+        67,
+        59,
+        48,
+        37,
+        29
+      ]
+    },
+    "lore": {
+      "geology": "阿尔泰山冰川退缩留下的深水冰碛堰塞湖与蛇曲河谷，冰川融水挟带细微矿物质令河水随光照在翡翠绿与奶蓝色间切换。",
+      "architecture": "河谷林间散落着图瓦人以粗大红松原木卯榫叠砌的尖顶小木屋（木刻楞），炊烟升起时宛如遗世童话村落。",
+      "travelNote": "清晨沿着神仙湾至月亮湾木栈道缓行，晨雾散开的一瞬光影绝美。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/kanas_watercolor.webp"
+    },
+    "cardNo": 28,
+    "totalCards": 100
+  },
+  {
+    "id": "potala",
+    "name": "拉萨布达拉宫",
+    "enName": "Potala Palace Lhasa",
+    "country": "中国 · 西藏",
+    "continent": "亚洲",
+    "lat": 29.6555,
+    "lng": 91.1185,
+    "elevation": 3700,
+    "rarity": "R",
+    "biome": "heritage",
+    "audioType": "wind",
+    "bestMonths": "5月—10月",
+    "tags": [
+      "红白圣殿",
+      "高原晴空",
+      "鎏金宝顶"
+    ],
+    "tagline": "红白巍峨宫堡雄踞玛布日山，金顶在澄澈高原日光下熠熠生辉",
+    "defaultNote": "高原的天蓝得近乎透明，白墙与赭红宫殿在日光下庄严炽烈，风里满是安宁与澄明。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        0,
+        0,
+        2,
+        6,
+        10,
+        14,
+        16,
+        16,
+        14,
+        10,
+        6,
+        2
+      ],
+      "rain": [
+        2,
+        2,
+        2,
+        10,
+        36,
+        62,
+        81,
+        88,
+        81,
+        62,
+        36,
+        10
+      ]
+    },
+    "lore": {
+      "geology": "依托拉萨河谷冲积平原中央孤立隆起的玛布日花岗岩山丘而建，三千七百米海拔赋予此地清澈稀薄的阳光与通透云天。",
+      "architecture": "藏式石木堡垒建筑最高杰作：外墙下宽上收呈梯形稳固结构，白宫与红宫层层叠升十三层，顶部覆盖耀眼鎏金铜瓦歇山屋顶。",
+      "travelNote": "清晨在药王山观景台或宗角禄康水池边远眺，能拍到红白宫殿最沉静舒展的倒影。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/potala_watercolor.webp"
+    },
+    "cardNo": 29,
+    "totalCards": 100
+  },
+  {
+    "id": "wuzhen",
+    "name": "乌镇西栅水乡",
+    "enName": "Wuzhen Water Town",
+    "country": "中国 · 浙江",
+    "continent": "亚洲",
+    "lat": 30.7458,
+    "lng": 120.4839,
+    "elevation": 6,
+    "rarity": "R",
+    "biome": "heritage",
+    "audioType": "river",
+    "bestMonths": "3月—5月 · 9月—11月",
+    "tags": [
+      "摇橹乌篷",
+      "枕水粉墙",
+      "烟雨石桥"
+    ],
+    "tagline": "一橹轻摇剪开碧绿江南水，粉墙黛瓦倒映细雨微澜",
+    "defaultNote": "清早石板街刚被细雨洗净，木窗咿呀推开，摇橹船缓缓穿过石桥洞荡起一圈圈涟漪。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        5,
+        5,
+        8,
+        13,
+        19,
+        24,
+        27,
+        27,
+        24,
+        19,
+        13,
+        8
+      ],
+      "rain": [
+        52,
+        76,
+        108,
+        141,
+        164,
+        173,
+        164,
+        141,
+        108,
+        76,
+        52,
+        43
+      ]
+    },
+    "lore": {
+      "geology": "坐落于杭嘉湖平原太湖水系下游冲积河网中心，京杭大运河支流纵横穿镇，造就了密如蛛网的平缓水道与丰润湿暖气候。",
+      "architecture": "明清江南枕水民居以青砖马头墙隔火，临河架设木质水阁与美人靠，数十座形式各异的石拱桥串起蜿蜒水巷。",
+      "travelNote": "清晨七点游人未至时独步水边长廊，江南水墨的静雅韵味全在那一刻苏醒。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/wuzhen_watercolor.webp"
+    },
+    "cardNo": 30,
+    "totalCards": 100
+  },
+  {
+    "id": "changbaishan",
+    "name": "长白山天池",
+    "enName": "Changbai Heaven Lake",
+    "country": "中国 · 吉林",
+    "continent": "亚洲",
+    "lat": 42.0056,
+    "lng": 128.0556,
+    "elevation": 2189,
+    "rarity": "R",
+    "biome": "polar",
+    "audioType": "wind",
+    "bestMonths": "7月—9月",
+    "tags": [
+      "火山口湖",
+      "十六雪峰",
+      "澄澈钴蓝"
+    ],
+    "tagline": "十六座火山群峰环抱一镜湛蓝，云影掠过如苍穹落入人间",
+    "defaultNote": "山风吹散最后一缕云纱，深邃如蓝宝石的天池骤然现身，清冽气息令人神清气爽。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        -17,
+        -16,
+        -13,
+        -6,
+        1,
+        7,
+        11,
+        10,
+        7,
+        0,
+        -7,
+        -13
+      ],
+      "rain": [
+        25,
+        36,
+        68,
+        110,
+        153,
+        184,
+        195,
+        184,
+        153,
+        110,
+        68,
+        36
+      ]
+    },
+    "lore": {
+      "geology": "休眠复合火山巨型破火山口积水而成的高山火口湖，水深逾三百七十米，四周由灰白浮岩与玄武岩十六峰环抱。",
+      "architecture": "山坡沿自然山脊修筑木石观景步道与抗风避寒驿站，克制融入高山苔原与岳桦林垂直生态带。",
+      "travelNote": "盛夏晴日清晨能见度最佳，山坡盛开的金黄色牛皮杜鹃与蓝湖相映成趣。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/changbaishan_watercolor.webp"
+    },
+    "cardNo": 31,
+    "totalCards": 100
+  },
+  {
+    "id": "chaka",
+    "name": "青海茶卡盐湖",
+    "enName": "Chaka Salt Lake Qinghai",
+    "country": "中国 · 青海",
+    "continent": "亚洲",
+    "lat": 36.7014,
+    "lng": 99.0836,
+    "elevation": 3059,
+    "rarity": "R",
+    "biome": "desert",
+    "audioType": "wind",
+    "bestMonths": "6月—9月",
+    "tags": [
+      "盐湖铁轨",
+      "雪山镜天",
+      "净白结晶"
+    ],
+    "tagline": "一条旧木铁轨伸向云天深处，洁白盐湖把整片高原揽入怀中",
+    "defaultNote": "踩在浅浅盐水里望向远方，雪山和白云同时在头顶与脚下舒展，风吹过心都静了。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        -8,
+        -8,
+        -4,
+        1,
+        7,
+        13,
+        16,
+        16,
+        12,
+        7,
+        1,
+        -5
+      ],
+      "rain": [
+        2,
+        2,
+        7,
+        18,
+        29,
+        37,
+        40,
+        37,
+        29,
+        18,
+        7,
+        2
+      ]
+    },
+    "lore": {
+      "geology": "柴达木盆地东缘封闭断陷盐湖，湖底沉积着厚达数米的洁白石盐结晶层，晴朗无风时浅层卤水形成高反射度天然镜面。",
+      "architecture": "始建于上世纪的运盐窄轨铁道笔直伸向湖心，木枕与锈红钢轨在纯白盐晶中勾勒出极简的几何纵深感。",
+      "travelNote": "清晨或傍晚低角度阳光最适合观赏镜影，风停之时湖面宛若静止水晶。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/chaka_watercolor.webp"
+    },
+    "cardNo": 32,
+    "totalCards": 100
+  },
+  {
+    "id": "pingyao",
+    "name": "平遥古城暮色",
+    "enName": "Pingyao Ancient City",
+    "country": "中国 · 山西",
+    "continent": "亚洲",
+    "lat": 37.2022,
+    "lng": 112.1764,
+    "elevation": 745,
+    "rarity": "R",
+    "biome": "heritage",
+    "audioType": "windbell",
+    "bestMonths": "4月—5月 · 9月—10月",
+    "tags": [
+      "明清城垣",
+      "市楼灯影",
+      "青砖票号"
+    ],
+    "tagline": "青砖古城墙映着橘红暮霭，南大街红灯笼次第点亮晋商旧梦",
+    "defaultNote": "夕阳沉落城堞后，青石长街一盏盏暖红灯笼亮起，仿佛听见百年前镖局与算盘的回响。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        -4,
+        -3,
+        0,
+        7,
+        14,
+        20,
+        24,
+        23,
+        20,
+        13,
+        6,
+        0
+      ],
+      "rain": [
+        2,
+        2,
+        2,
+        12,
+        36,
+        60,
+        78,
+        84,
+        78,
+        60,
+        36,
+        12
+      ]
+    },
+    "lore": {
+      "geology": "位居汾河冲积盆地东缘黄土台地之上，宽阔平坦的地形与晋中交通要道滋养了明清时期繁盛的商业与金融聚落。",
+      "architecture": "完整保留明代夯土包砖城墙与“龟城”街巷格局，轴线分明的晋商四合院、彩绘木雕市楼与窑洞砖券门窗展现深厚北方建筑功底。",
+      "travelNote": "黄昏登上南门城墙俯瞰整片灰瓦连绵与渐次亮起的灯河，气氛沉静迷人。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/pingyao_watercolor.webp"
+    },
+    "cardNo": 33,
+    "totalCards": 100
+  },
+  {
+    "id": "shirakawa",
+    "name": "日本白川乡合掌村",
+    "enName": "Shirakawa-go Gifu",
+    "country": "日本 · 岐阜县",
+    "continent": "亚洲",
+    "lat": 36.2578,
+    "lng": 136.9064,
+    "elevation": 495,
+    "rarity": "R",
+    "biome": "polar",
+    "audioType": "wind",
+    "bestMonths": "1月—2月（冬雪）· 10月",
+    "tags": [
+      "茅草人字顶",
+      "冬雪灯火",
+      "山谷秘村"
+    ],
+    "tagline": "厚雪覆满陡峭茅草合掌屋，暮蓝山谷中透出融融暖黄窗灯",
+    "defaultNote": "鹅毛雪静悄悄落满屋檐，窗棂透出的琥珀灯火像是山谷递给旅人的一杯热茶。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        -2,
+        -2,
+        2,
+        7,
+        13,
+        19,
+        22,
+        22,
+        18,
+        13,
+        7,
+        1
+      ],
+      "rain": [
+        130,
+        139,
+        163,
+        195,
+        228,
+        251,
+        260,
+        251,
+        228,
+        195,
+        163,
+        139
+      ]
+    },
+    "lore": {
+      "geology": "深藏于日本飞驒高山脉豪雪谷地之中，冬季日本海湿冷季风遇山抬升带来逾两米厚积雪，塑造了与世隔绝的静谧山村生态。",
+      "architecture": "无需一颗铁钉的“合掌造”木构农舍以六十度陡峭茅草人字顶迅速滑落暴雪，宽敞阁楼昔日用于养蚕，体现了顺应严冬的匠心智慧。",
+      "travelNote": "傍晚蓝调时刻在城山展望台远眺，白雪覆盖的茅草屋群亮起灯火宛如童话绘本。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/shirakawa_watercolor.webp"
+    },
+    "cardNo": 34,
+    "totalCards": 100
+  },
+  {
+    "id": "kamakura",
+    "name": "镰仓湘南海岸电车",
+    "enName": "Kamakura Enoden Coast",
+    "country": "日本 · 神奈川",
+    "continent": "亚洲",
+    "lat": 35.3067,
+    "lng": 139.5008,
+    "elevation": 10,
+    "rarity": "R",
+    "biome": "coast",
+    "audioType": "ocean",
+    "bestMonths": "5月—6月 · 9月—10月",
+    "tags": [
+      "复古绿电车",
+      "海滨道口",
+      "湘南微风"
+    ],
+    "tagline": "叮当声里复古绿电车擦海而过，道口尽头是闪闪发光的太平洋",
+    "defaultNote": "夏风吹动道口栏杆，绿色电车缓缓驶出画面的一瞬，整片波光粼粼的海面铺满视野。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        7,
+        7,
+        10,
+        14,
+        18,
+        22,
+        25,
+        25,
+        22,
+        18,
+        14,
+        10
+      ],
+      "rain": [
+        103,
+        77,
+        68,
+        77,
+        103,
+        138,
+        173,
+        199,
+        208,
+        199,
+        173,
+        138
+      ]
+    },
+    "lore": {
+      "geology": "相模湾弧形砂质海滩与海蚀丘陵紧邻相接，开阔向南的海湾常年迎来清澈海浪与远方富士山的清晰视野。",
+      "architecture": "百年江之电单轨电车紧贴民居屋檐与海岸防波堤穿行，低矮木质车站与昭和风海滨咖啡馆交织出轻盈怀旧的日常美学。",
+      "travelNote": "午后四点阳光斜洒海面碎金闪烁，乘着电车沿海岸慢摇是最治愈的片刻。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/kamakura_watercolor.webp"
+    },
+    "cardNo": 35,
+    "totalCards": 100
+  },
+  {
+    "id": "nara",
+    "name": "奈良若草山鹿林",
+    "enName": "Nara Park Autumn",
+    "country": "日本 · 奈良",
+    "continent": "亚洲",
+    "lat": 34.6851,
+    "lng": 135.843,
+    "elevation": 105,
+    "rarity": "R",
+    "biome": "heritage",
+    "audioType": "windbell",
+    "bestMonths": "4月 · 11月",
+    "tags": [
+      "红叶银杏",
+      "石灯青苔",
+      "林间梅花鹿"
+    ],
+    "tagline": "青苔石灯笼伴着红枫银杏，温柔梅花鹿踏过满地金色秋叶",
+    "defaultNote": "斑驳阳光穿过高大杉木与枫叶落在鹿背上，微风摇落几片银杏，古都静谧得像首俳句。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        4,
+        4,
+        7,
+        12,
+        18,
+        23,
+        26,
+        26,
+        23,
+        18,
+        12,
+        7
+      ],
+      "rain": [
+        56,
+        80,
+        112,
+        145,
+        168,
+        177,
+        168,
+        145,
+        112,
+        80,
+        56,
+        47
+      ]
+    },
+    "lore": {
+      "geology": "春日山原始常绿阔叶林与柔缓的若草山草坡相接，千年禁伐保护让古树与湿润青苔微生态得以绵延至今。",
+      "architecture": "沿参道排列的两千余座风化花岗岩石灯笼与朱红木构社殿错落林间，展现飞鸟至天平时代的典雅木构比例。",
+      "travelNote": "清早走进春日大社林荫参道，光线柔和、林间安宁，梅花鹿会在晨光里静静驻足。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/nara_watercolor.webp"
+    },
+    "cardNo": 36,
+    "totalCards": 100
+  },
+  {
+    "id": "hokkaido_biei",
+    "name": "北海道美瑛青池",
+    "enName": "Biei Shirogane Blue Pond",
+    "country": "日本 · 北海道",
+    "continent": "亚洲",
+    "lat": 43.4934,
+    "lng": 142.614,
+    "elevation": 495,
+    "rarity": "R",
+    "biome": "forest",
+    "audioType": "river",
+    "bestMonths": "5月—6月 · 10月",
+    "tags": [
+      "梦幻乳蓝",
+      "银白枯桦",
+      "北国静林"
+    ],
+    "tagline": "银白桦木静立乳蓝色秘池，仿佛大地深处凝结的晴空碎片",
+    "defaultNote": "池水呈现出难以置信的牛奶蔚蓝色，笔直白桦倒映在无风水面，宁静得像一场白日梦。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        -8,
+        -7,
+        -4,
+        3,
+        10,
+        16,
+        20,
+        19,
+        16,
+        9,
+        2,
+        -4
+      ],
+      "rain": [
+        64,
+        60,
+        64,
+        76,
+        92,
+        108,
+        120,
+        124,
+        120,
+        108,
+        92,
+        76
+      ]
+    },
+    "lore": {
+      "geology": "十胜岳火山含氢氧化铝的温泉水汇入美瑛川后在防砂堰蓄积成池，微细胶体颗粒强烈散射蓝光，造就随天色变幻的梦幻乳蓝。",
+      "architecture": "环池仅设简朴碎石小径与木护栏，让被池水浸润成银白色的枯立日本落叶松成为天然雕塑主角。",
+      "travelNote": "晴朗无风的早晨池水蔚蓝度最高，枝叶倒影清晰得宛若水彩晕染。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/hokkaido_biei_watercolor.webp"
+    },
+    "cardNo": 37,
+    "totalCards": 100
+  },
+  {
+    "id": "jeju",
+    "name": "韩国济州城山日出峰",
+    "enName": "Jeju Seongsan Ilchulbong",
+    "country": "韩国 · 济州道",
+    "continent": "亚洲",
+    "lat": 33.4581,
+    "lng": 126.9425,
+    "elevation": 182,
+    "rarity": "R",
+    "biome": "coast",
+    "audioType": "ocean",
+    "bestMonths": "3月—5月 · 9月—10月",
+    "tags": [
+      "火山凝灰锥",
+      "油菜花海",
+      "蔚蓝海崖"
+    ],
+    "tagline": "翠绿火山皇冠探入湛蓝大海，春风吹开山脚漫野金黄花海",
+    "defaultNote": "咸润海风夹着油菜花清香吹过绿坡，站在火山口边缘望海，一整片东海都在脚下闪光。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        7,
+        7,
+        10,
+        14,
+        18,
+        22,
+        25,
+        25,
+        22,
+        18,
+        14,
+        10
+      ],
+      "rain": [
+        56,
+        45,
+        56,
+        88,
+        130,
+        173,
+        204,
+        215,
+        204,
+        173,
+        130,
+        88
+      ]
+    },
+    "lore": {
+      "geology": "约五千年前海底火山喷发形成的标准水成火山凝灰岩锥，海浪侵蚀外缘切出壮观陡崖，顶部保留碗状翠绿草原火山口。",
+      "architecture": "周边海女村落延续以多孔玄武岩干砌矮墙（石垣）防风的传统，低矮彩顶渔屋静守在蔚蓝海湾旁。",
+      "travelNote": "春天三四月山脚油菜花盛放，明黄花田、翠绿火山与深蓝大海撞出绝美色块。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/jeju_watercolor.webp"
+    },
+    "cardNo": 38,
+    "totalCards": 100
+  },
+  {
+    "id": "jiufen",
+    "name": "中国台湾九份山城",
+    "enName": "Jiufen Hillside Taiwan",
+    "country": "中国 · 台湾",
+    "continent": "亚洲",
+    "lat": 25.1099,
+    "lng": 121.8452,
+    "elevation": 310,
+    "rarity": "R",
+    "biome": "coast",
+    "audioType": "windbell",
+    "bestMonths": "10月—4月",
+    "tags": [
+      "石阶红灯",
+      "山海薄雾",
+      "老茶楼"
+    ],
+    "tagline": "湿润石阶顺山盘旋而上，满街暖红灯笼点亮太平洋暮雾",
+    "defaultNote": "暮色漫过基隆山与海湾，茶楼檐下一串串红灯笼次第亮起，端一盏热茶看山海迷蒙。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        15,
+        15,
+        17,
+        20,
+        23,
+        25,
+        27,
+        27,
+        25,
+        22,
+        19,
+        17
+      ],
+      "rain": [
+        315,
+        260,
+        205,
+        165,
+        150,
+        165,
+        205,
+        260,
+        315,
+        355,
+        370,
+        355
+      ]
+    },
+    "lore": {
+      "geology": "依傍基隆山陡峭火山安山岩山坡而建，面向东北季风迎风面，常年云雾缭绕、细雨轻洒，赋予山城朦胧诗意。",
+      "architecture": "顺应陡坡地形层叠搭建的“穿屋巷”石阶与黑油毛毡屋顶木造茶楼，悬挑观海木窗构成极具电影感的立体街景。",
+      "travelNote": "日落前半小时站在竖崎路阶梯转角，深蓝海天与炽暖灯火的对比最为动人。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/jiufen_watercolor.webp"
+    },
+    "cardNo": 39,
+    "totalCards": 100
+  },
+  {
+    "id": "halongbay",
+    "name": "越南下龙湾帆影",
+    "enName": "Ha Long Bay Vietnam",
+    "country": "越南 · 广宁省",
+    "continent": "亚洲",
+    "lat": 20.9101,
+    "lng": 107.1839,
+    "elevation": 5,
+    "rarity": "R",
+    "biome": "karst",
+    "audioType": "ocean",
+    "bestMonths": "10月—4月",
+    "tags": [
+      "海上桂林",
+      "翡翠峰岛",
+      "赭红古帆"
+    ],
+    "tagline": "千座翠绿石灰岩岛静浮碧海，一叶赭帆缓缓划过晨雾",
+    "defaultNote": "海面平静得像绿色丝绸，远近石岛在淡雾里层层叠叠，仿佛航行在一幅东方水墨画里。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        17,
+        17,
+        19,
+        22,
+        25,
+        27,
+        29,
+        29,
+        27,
+        24,
+        21,
+        19
+      ],
+      "rain": [
+        29,
+        10,
+        29,
+        80,
+        150,
+        220,
+        271,
+        290,
+        271,
+        220,
+        150,
+        80
+      ]
+    },
+    "lore": {
+      "geology": "古老喀斯特石灰岩峰林在第四纪海平面上升后被北部湾海水浸没，形成逾千座形态万千的海上孤峰与溶洞奇观。",
+      "architecture": "穿梭其间的传统木质红帆平底帆船（Junk）采用竹骨折扇帆面与柚木船舱，与陡峭绿岛构成和谐隽永的航海画卷。",
+      "travelNote": "清早推开木船舱窗，薄雾缭绕的峰影在碧波间缓缓后退，宁静至极。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/halongbay_watercolor.webp"
+    },
+    "cardNo": 40,
+    "totalCards": 100
+  },
+  {
+    "id": "hoian",
+    "name": "越南会安灯笼古镇",
+    "enName": "Hoi An Lantern Town",
+    "country": "越南 · 广南省",
+    "continent": "亚洲",
+    "lat": 15.8801,
+    "lng": 108.338,
+    "elevation": 4,
+    "rarity": "R",
+    "biome": "heritage",
+    "audioType": "river",
+    "bestMonths": "2月—5月",
+    "tags": [
+      "姜黄老墙",
+      "丝绸彩灯",
+      "秋盆河烛船"
+    ],
+    "tagline": "姜黄老宅垂落绯红三角梅，万千丝绸彩灯把河面染成星河",
+    "defaultNote": "入夜时微风轻摇檐下彩灯，一盏盏纸灯顺着秋盆河漂远，满城都是温暖柔软的烟火气。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        22,
+        22,
+        23,
+        25,
+        27,
+        29,
+        30,
+        30,
+        29,
+        27,
+        25,
+        23
+      ],
+      "rain": [
+        170,
+        75,
+        5,
+        2,
+        5,
+        75,
+        170,
+        265,
+        335,
+        360,
+        335,
+        265
+      ]
+    },
+    "lore": {
+      "geology": "坐落于秋盆河入海口冲积三角洲上，昔日避风深水河港使其成为16至18世纪东南亚最重要的海上丝绸之路商埠之一。",
+      "architecture": "完好融合闽南会馆、法式百叶窗与日本廊桥特色的姜黄色灰泥商屋，木构骑楼与缤纷手工竹骨丝灯赋予古镇无与伦比的柔暖色调。",
+      "travelNote": "黄昏沿秋盆河堤漫步，看暖黄色老墙与亮起的七彩灯笼一同映入水波。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/hoian_watercolor.webp"
+    },
+    "cardNo": 41,
+    "totalCards": 100
+  },
+  {
+    "id": "bagan",
+    "name": "缅甸蒲甘万塔日出",
+    "enName": "Bagan Temples Sunrise",
+    "country": "缅甸 · 曼德勒",
+    "continent": "亚洲",
+    "lat": 21.1717,
+    "lng": 94.8585,
+    "elevation": 112,
+    "rarity": "R",
+    "biome": "desert",
+    "audioType": "windbell",
+    "bestMonths": "11月—2月",
+    "tags": [
+      "红砖千塔",
+      "金色晨霭",
+      "伊洛瓦底原野"
+    ],
+    "tagline": "两千余座红砖佛塔浮出金色晨雾，时光在旷野上静静停驻",
+    "defaultNote": "朝霞像薄纱轻轻覆在红砖塔尖与相思树林间，远处传来微弱铃声，天地辽阔又温柔。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        23,
+        23,
+        24,
+        26,
+        28,
+        30,
+        31,
+        31,
+        30,
+        28,
+        26,
+        24
+      ],
+      "rain": [
+        19,
+        2,
+        2,
+        2,
+        20,
+        52,
+        85,
+        108,
+        117,
+        108,
+        85,
+        52
+      ]
+    },
+    "lore": {
+      "geology": "地处伊洛瓦底江中游干燥雨影平原，开阔微起伏的沙质旷野与低湿度清晨逆温层极易在日出时分铺展一层金色薄雾。",
+      "architecture": "11至13世纪蒲甘王朝建造的两千余座砖砌佛塔与灰泥尖顶寺院星罗棋布，展现早期东南亚拱券与钟形塔刹艺术巅峰。",
+      "travelNote": "黎明前寻一处缓丘守望，看晨光从橘红渐变为蜜金，整片塔林缓缓苏醒。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/bagan_watercolor.webp"
+    },
+    "cardNo": 42,
+    "totalCards": 100
+  },
+  {
+    "id": "ubud",
+    "name": "巴厘岛乌布梯田",
+    "enName": "Ubud Rice Terraces Bali",
+    "country": "印度尼西亚 · 巴厘岛",
+    "continent": "亚洲",
+    "lat": -8.4312,
+    "lng": 115.2793,
+    "elevation": 580,
+    "rarity": "R",
+    "biome": "forest",
+    "audioType": "river",
+    "bestMonths": "4月—10月",
+    "tags": [
+      "翡翠稻梯",
+      "椰林晨光",
+      "苏巴克水渠"
+    ],
+    "tagline": "层层新绿稻梯顺谷舒展如浪，晨光穿过修长椰影洒满露珠",
+    "defaultNote": "山谷晨雾里飘着稻叶与鸡蛋花的清香，金光斜切过翠绿梯田，每一级水田都在闪亮。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        26,
+        26,
+        26,
+        25,
+        25,
+        24,
+        24,
+        24,
+        24,
+        25,
+        25,
+        26
+      ],
+      "rain": [
+        290,
+        275,
+        233,
+        175,
+        118,
+        75,
+        60,
+        75,
+        117,
+        175,
+        233,
+        275
+      ]
+    },
+    "lore": {
+      "geology": "巴厘岛中部肥沃火山灰丘陵经河流切出幽深绿谷，充沛热带降雨与多孔火山岩造就了终年苍翠的立体农耕地貌。",
+      "architecture": "沿袭千年的“苏巴克”（Subak）协作水利梯田系统顺等高线精妙修筑水渠与水神小祠，茅草凉亭轻巧立于田埂之间。",
+      "travelNote": "清晨七点前阳光斜射山谷，林间丁达尔光束落满嫩绿稻田，清爽而宁静。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/ubud_watercolor.webp"
+    },
+    "cardNo": 43,
+    "totalCards": 100
+  },
+  {
+    "id": "bromo",
+    "name": "印尼布罗莫火山云海",
+    "enName": "Mount Bromo Java",
+    "country": "印度尼西亚 · 东爪哇",
+    "continent": "亚洲",
+    "lat": -7.9425,
+    "lng": 112.953,
+    "elevation": 2329,
+    "rarity": "R",
+    "biome": "desert",
+    "audioType": "wind",
+    "bestMonths": "5月—9月",
+    "tags": [
+      "活火山口",
+      "沙海云涛",
+      "破晓紫霞"
+    ],
+    "tagline": "袅袅火山白烟升自广袤云海，破晓橘光勾勒远古大地轮廓",
+    "defaultNote": "高寒清晨里静候第一束日光照亮皱褶山脊，苍茫沙海与飘渺烟云宛如创世初景。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        16,
+        16,
+        15,
+        14,
+        13,
+        13,
+        12,
+        12,
+        13,
+        14,
+        15,
+        15
+      ],
+      "rain": [
+        305,
+        286,
+        233,
+        160,
+        88,
+        34,
+        15,
+        34,
+        87,
+        160,
+        233,
+        286
+      ]
+    },
+    "lore": {
+      "geology": "位于直径十公里的腾格尔古破火山口“沙海”中央，活跃火山锥布罗莫与深沟纵横的巴托克锥体共同展现环太平洋火山带的壮阔伟力。",
+      "architecture": "火山灰荒原中央孤立着一座石砌印度教普拉卢胡尔神庙（Pura Luhur Poten），寄托当地腾格尔人对火山自然的敬畏。",
+      "travelNote": "拂晓立于佩南加坎观景脊，看深蓝夜色渐化为淡橘与玫红，云海在火山脚下缓缓流动。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/bromo_watercolor.webp"
+    },
+    "cardNo": 44,
+    "totalCards": 100
+  },
+  {
+    "id": "chiangmai",
+    "name": "泰国清迈素贴山寺",
+    "enName": "Doi Suthep Chiang Mai",
+    "country": "泰国 · 清迈",
+    "continent": "亚洲",
+    "lat": 18.8049,
+    "lng": 98.9216,
+    "elevation": 1073,
+    "rarity": "R",
+    "biome": "heritage",
+    "audioType": "windbell",
+    "bestMonths": "11月—2月",
+    "tags": [
+      "金塔云谷",
+      "兰纳飞檐",
+      "缅栀花香"
+    ],
+    "tagline": "鎏金舍利塔在翠山晨光中闪烁，檐角铜铃和着山风轻吟",
+    "defaultNote": "山间凉风吹落几朵白色鸡蛋花，金塔在蓝天下耀眼而不张扬，俯瞰整座清迈古城缓缓苏醒。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        20,
+        20,
+        21,
+        23,
+        25,
+        27,
+        28,
+        28,
+        27,
+        25,
+        23,
+        21
+      ],
+      "rain": [
+        45,
+        5,
+        2,
+        5,
+        45,
+        100,
+        155,
+        195,
+        210,
+        195,
+        155,
+        100
+      ]
+    },
+    "lore": {
+      "geology": "素贴山花岗岩山体耸立于清迈盆地西侧，千米海拔带来比山下清凉湿润的山地常绿林微气候，常现低谷晨雾。",
+      "architecture": "14世纪兰纳王朝典范寺院，贴满纯金箔的钟形佛塔居中巍立，四周环绕多层叠落彩琉璃瓦飞檐与长龙盘护的纳迦石阶。",
+      "travelNote": "清早避开人群登临观景台，听着风铃声与远山鸟鸣，内心一片澄澈安静。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/chiangmai_watercolor.webp"
+    },
+    "cardNo": 45,
+    "totalCards": 100
+  },
+  {
+    "id": "maldives",
+    "name": "马尔代夫珊瑚水屋",
+    "enName": "Maldives Atoll Lagoon",
+    "country": "马尔代夫 · 北马累环礁",
+    "continent": "亚洲",
+    "lat": 4.3025,
+    "lng": 73.5142,
+    "elevation": 1,
+    "rarity": "R",
+    "biome": "ocean",
+    "audioType": "ocean",
+    "bestMonths": "11月—4月",
+    "tags": [
+      "果冻泻湖",
+      "木栈水屋",
+      "印度洋微风"
+    ],
+    "tagline": "一湾透明薄荷绿珊瑚泻湖，茅顶木屋漂浮在无垠印度洋上",
+    "defaultNote": "从木栈道望下去，海水清澈得像液态蓝宝石，白沙与柔和浪声治愈了一整年的疲惫。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        27,
+        27,
+        27,
+        28,
+        28,
+        29,
+        29,
+        29,
+        29,
+        28,
+        28,
+        27
+      ],
+      "rain": [
+        117,
+        83,
+        70,
+        83,
+        118,
+        165,
+        213,
+        247,
+        260,
+        247,
+        213,
+        165
+      ]
+    },
+    "lore": {
+      "geology": "海底火山沉降后珊瑚礁持续向上生长形成的环状珊瑚环礁，外圈礁盘阻隔巨浪，内部孕育出浅平温润、由薄荷绿渐变为宝蓝的泻湖。",
+      "architecture": "架空立于珊瑚沙洲上的热带木质水屋采用天然棕榈茅草斜顶与大面积通透木窗，轻盈顺应海风对流。",
+      "travelNote": "清晨阳光斜射入水时泻湖透明度最高，光影在白沙海底织出闪亮网纹。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/maldives_watercolor.webp"
+    },
+    "cardNo": 46,
+    "totalCards": 100
+  },
+  {
+    "id": "jaipur",
+    "name": "印度斋浦尔风之宫",
+    "enName": "Hawa Mahal Jaipur",
+    "country": "印度 · 拉贾斯坦",
+    "continent": "亚洲",
+    "lat": 26.9239,
+    "lng": 75.8267,
+    "elevation": 431,
+    "rarity": "R",
+    "biome": "heritage",
+    "audioType": "wind",
+    "bestMonths": "10月—3月",
+    "tags": [
+      "粉红砂岩",
+      "九百花窗",
+      "拉贾斯坦日光"
+    ],
+    "tagline": "九百余扇雕花小窗织出粉红蜂巢，沙漠晨风轻拂百年宫墙",
+    "defaultNote": "清晨斜阳打在陶粉色砂岩立面上，细密白边拱窗宛如一件巨大的蕾丝珠宝盒。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        17,
+        17,
+        19,
+        23,
+        27,
+        31,
+        33,
+        33,
+        31,
+        27,
+        23,
+        19
+      ],
+      "rain": [
+        2,
+        2,
+        2,
+        5,
+        52,
+        100,
+        134,
+        147,
+        134,
+        100,
+        52,
+        5
+      ]
+    },
+    "lore": {
+      "geology": "坐落于塔尔沙漠东缘阿拉瓦利丘陵盆地，周边丰富的红粉砂岩与干燥明媚的日光共同造就了“粉红之城”独一无二的色彩基因。",
+      "architecture": "1799年建成的五层弧形砂岩立面拥有九百五十三扇细密镂空凸窗（Jharokha），巧妙利用文丘里效应将微风加速引入室内自然降温。",
+      "travelNote": "日出后一小时正面朝阳光线最柔和，对面露台咖啡馆正好可平视整座华美立面。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/jaipur_watercolor.webp"
+    },
+    "cardNo": 47,
+    "totalCards": 100
+  },
+  {
+    "id": "sigiriya",
+    "name": "斯里兰卡狮子岩",
+    "enName": "Sigiriya Lion Rock",
+    "country": "斯里兰卡 · 中央省",
+    "continent": "亚洲",
+    "lat": 7.957,
+    "lng": 80.7603,
+    "elevation": 349,
+    "rarity": "R",
+    "biome": "forest",
+    "audioType": "wind",
+    "bestMonths": "1月—4月 · 7月—9月",
+    "tags": [
+      "巨岩空中宫",
+      "热带林海",
+      "古水花园"
+    ],
+    "tagline": "赤铜巨岩拔起无边翡翠林海，昔日云端王宫俯瞰热带苍穹",
+    "defaultNote": "攀至岩顶四顾，无边绿浪铺展至天际，温暖的季风掠过古老红砖水池遗迹。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        25,
+        25,
+        26,
+        27,
+        28,
+        28,
+        29,
+        29,
+        28,
+        27,
+        26,
+        26
+      ],
+      "rain": [
+        183,
+        130,
+        77,
+        39,
+        25,
+        39,
+        78,
+        130,
+        183,
+        221,
+        235,
+        221
+      ]
+    },
+    "lore": {
+      "geology": "远古火山通道内冷却凝固的坚硬岩浆柱在周边柔软岩层风化剥蚀后孑然耸立，形成垂直拔高近两百米的孤立红色巨岩。",
+      "architecture": "公元5世纪迦叶波国王依托巨岩修筑空中宫殿、绝壁镜墙与对称喷泉水花园，至今仍能感受千年水利与园林巧思。",
+      "travelNote": "清晨攀登既凉爽又能在薄雾散开时望见层叠林海与远方佛塔。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/sigiriya_watercolor.webp"
+    },
+    "cardNo": 48,
+    "totalCards": 100
+  },
+  {
+    "id": "pokhara",
+    "name": "尼泊尔博卡拉费瓦湖",
+    "enName": "Phewa Lake Pokhara",
+    "country": "尼泊尔 · 甘达基",
+    "continent": "亚洲",
+    "lat": 28.2096,
+    "lng": 83.9595,
+    "elevation": 822,
+    "rarity": "R",
+    "biome": "forest",
+    "audioType": "river",
+    "bestMonths": "10月—12月 · 2月—4月",
+    "tags": [
+      "鱼尾雪峰",
+      "彩绘木舟",
+      "喜马拉雅倒影"
+    ],
+    "tagline": "彩色木船泊于静谧费瓦湖畔，雪白鱼尾峰在晨曦里染成玫瑰金",
+    "defaultNote": "坐在湖边手捧一杯香料奶茶，看鱼尾峰顶的雪光稳稳映进水面，心也跟着明朗起来。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        14,
+        14,
+        16,
+        19,
+        22,
+        24,
+        26,
+        26,
+        24,
+        21,
+        18,
+        16
+      ],
+      "rain": [
+        2,
+        2,
+        100,
+        260,
+        420,
+        537,
+        580,
+        537,
+        420,
+        260,
+        100,
+        2
+      ]
+    },
+    "lore": {
+      "geology": "喜马拉雅山脉南麓构造湖盆，距海拔近七千米的安纳普尔纳与鱼尾峰仅数十公里，垂直落差超过六千米造就壮丽雪山倒影。",
+      "architecture": "岸边停泊着涂成湖蓝、鹅黄与朱红的传统手工独木彩舟，湖心小岛静立着精致的砖木塔式巴拉希神庙。",
+      "travelNote": "日出时划一小舟漂在湖心，雪山倒影在轻微桨声里摇曳生姿。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/pokhara_watercolor.webp"
+    },
+    "cardNo": 49,
+    "totalCards": 100
+  },
+  {
+    "id": "samarkand",
+    "name": "撒马尔罕雷吉斯坦",
+    "enName": "Registan Samarkand",
+    "country": "乌兹别克斯坦 · 撒马尔罕",
+    "continent": "亚洲",
+    "lat": 39.6542,
+    "lng": 66.9757,
+    "elevation": 705,
+    "rarity": "R",
+    "biome": "heritage",
+    "audioType": "wind",
+    "bestMonths": "4月—5月 · 9月—10月",
+    "tags": [
+      "琉璃穹顶",
+      "丝路明珠",
+      "钴蓝马赛克"
+    ],
+    "tagline": "钴蓝与松石琉璃镶满丝路巨门，中亚日光下绽放千年星辉",
+    "defaultNote": "站在三座宏伟经学院中央抬头仰望，阳光照得釉面蓝砖熠熠生辉，像走入一千零一夜。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        1,
+        1,
+        5,
+        11,
+        17,
+        23,
+        27,
+        27,
+        23,
+        17,
+        11,
+        5
+      ],
+      "rain": [
+        46,
+        58,
+        62,
+        58,
+        46,
+        30,
+        14,
+        2,
+        2,
+        2,
+        14,
+        30
+      ]
+    },
+    "lore": {
+      "geology": "坐落于泽拉夫尚河滋养的肥沃绿洲盆地，周围干燥少雨的阳光气候让露天釉面琉璃砖彩历经六百年依旧明艳如新。",
+      "architecture": "帖木儿帝国建筑瑰宝：三座高耸尖拱大门（Iwan）围合广场，细密繁复的松石蓝釉砖几何纹样、金箔穹顶与斜塔堪称伊斯兰美学典范。",
+      "travelNote": "清晨广场游人稀少，斜射日光把蓝色琉璃穹顶的瓜棱线条雕刻得格外立体。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/samarkand_watercolor.webp"
+    },
+    "cardNo": 50,
+    "totalCards": 100
+  },
+  {
+    "id": "wadirum",
+    "name": "约旦瓦迪拉姆红沙",
+    "enName": "Wadi Rum Red Desert",
+    "country": "约旦 · 亚喀巴",
+    "continent": "亚洲",
+    "lat": 29.5765,
+    "lng": 35.4194,
+    "elevation": 950,
+    "rarity": "R",
+    "biome": "desert",
+    "audioType": "wind",
+    "bestMonths": "3月—5月 · 10月—11月",
+    "tags": [
+      "赤红火星地貌",
+      "天然石桥",
+      "沙海星穹"
+    ],
+    "tagline": "赤红岩峰拔立无垠杏色沙海，风痕与石拱诉说荒漠苍茫之美",
+    "defaultNote": "夕阳沉进红岩峡谷时，整片沙漠暖得像燃烧的红茶，头顶即将铺开满天璀璨银河。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        8,
+        8,
+        11,
+        16,
+        21,
+        25,
+        28,
+        28,
+        25,
+        20,
+        15,
+        11
+      ],
+      "rain": [
+        13,
+        14,
+        13,
+        10,
+        6,
+        2,
+        2,
+        2,
+        2,
+        2,
+        6,
+        10
+      ]
+    },
+    "lore": {
+      "geology": "坚硬花岗岩基底之上覆盖富含氧化铁的红色砂岩，历经千万年干谷洪水冲刷与强风磨蚀，雕琢出孤峰峭壁与凌空天然石桥。",
+      "architecture": "贝都因游牧民以黑山羊毛编织的透气低矮帐篷安栖于背风红崖之下，围炉煮茶迎送远方旅人。",
+      "travelNote": "日落前后一小时沙丘色彩从金橙变为深绯红，荒漠寂静令人难忘。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/wadirum_watercolor.webp"
+    },
+    "cardNo": 51,
+    "totalCards": 100
+  },
+  {
+    "id": "amalfi",
+    "name": "意大利阿马尔菲海岸",
+    "enName": "Positano Amalfi Coast",
+    "country": "意大利 · 坎帕尼亚",
+    "continent": "欧洲",
+    "lat": 40.6281,
+    "lng": 14.485,
+    "elevation": 62,
+    "rarity": "R",
+    "biome": "coast",
+    "audioType": "ocean",
+    "bestMonths": "5月—6月 · 9月",
+    "tags": [
+      "崖壁彩屋",
+      "柠檬花香",
+      "蔚蓝海湾"
+    ],
+    "tagline": "鹅黄蜜桃色小屋层层泻落悬崖，满山柠檬清香飘进地中海",
+    "defaultNote": "海风带着成熟柠檬的酸甜味掠过露台，粉彩小屋像一串珍珠挂在翠绿山坡与蓝海之间。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        10,
+        10,
+        12,
+        15,
+        19,
+        22,
+        24,
+        24,
+        22,
+        19,
+        15,
+        12
+      ],
+      "rain": [
+        106,
+        78,
+        50,
+        30,
+        23,
+        30,
+        51,
+        78,
+        106,
+        126,
+        133,
+        126
+      ]
+    },
+    "lore": {
+      "geology": "拉塔里石灰岩山脉陡直俯冲入第勒尼安海，形成蜿蜒险峻的悬崖岬角与避风卵石小湾，受温暖地中海气候眷顾终年花木葱茏。",
+      "architecture": "波西塔诺依崖而建的垂直村落以明快鹅黄、珊瑚粉和奶白色灰泥立面与彩陶圆顶教堂著称，蜿蜒石阶串联起每一户观海阳台。",
+      "travelNote": "午后从西侧盘山路回望整片彩屋山坡，阳光、碧海与彩墙共同构成夏日理想画卷。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/amalfi_watercolor.webp"
+    },
+    "cardNo": 52,
+    "totalCards": 100
+  },
+  {
+    "id": "cinqueterre",
+    "name": "意大利五渔村马纳罗拉",
+    "enName": "Manarola Cinque Terre",
+    "country": "意大利 · 利古里亚",
+    "continent": "欧洲",
+    "lat": 44.107,
+    "lng": 9.7285,
+    "elevation": 38,
+    "rarity": "R",
+    "biome": "coast",
+    "audioType": "ocean",
+    "bestMonths": "4月—6月 · 9月—10月",
+    "tags": [
+      "悬崖彩城",
+      "葡萄梯田",
+      "地中海落日"
+    ],
+    "tagline": "彩色高瘦石屋紧拥墨色海岬，暮色灯光映亮浪花与山坡葡园",
+    "defaultNote": "坐在海崖小径上看落日沉入大海，一格格彩屋窗户次第亮起暖灯，像悬在海上的积木城。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        8,
+        8,
+        10,
+        13,
+        17,
+        20,
+        22,
+        22,
+        20,
+        17,
+        13,
+        10
+      ],
+      "rain": [
+        88,
+        62,
+        43,
+        36,
+        43,
+        62,
+        88,
+        114,
+        133,
+        140,
+        133,
+        114
+      ]
+    },
+    "lore": {
+      "geology": "陡峭深色板岩海岸在海浪拍击下形成凸出海面的天然岩岬，村后陡坡被历代渔民与农夫用干砌石墙开辟为层叠阳光葡萄梯田。",
+      "architecture": "利古里亚标志性的高窄塔式联排彩屋（Case Torri）以赭黄、陶红、柔粉与薄荷绿涂装，在蔚蓝海浪衬托下格外明艳。",
+      "travelNote": "傍晚走上北侧悬崖步道，同时拥抱金红夕阳、渐变蓝调海面与满村温柔灯光。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/cinqueterre_watercolor.webp"
+    },
+    "cardNo": 53,
+    "totalCards": 100
+  },
+  {
+    "id": "tuscany",
+    "name": "托斯卡纳丝柏丘陵",
+    "enName": "Val dOrcia Tuscany",
+    "country": "意大利 · 托斯卡纳",
+    "continent": "欧洲",
+    "lat": 43.0628,
+    "lng": 11.6225,
+    "elevation": 420,
+    "rarity": "R",
+    "biome": "forest",
+    "audioType": "wind",
+    "bestMonths": "4月—6月 · 9月—10月",
+    "tags": [
+      "丝柏小径",
+      "丝绒丘陵",
+      "文艺复兴田园"
+    ],
+    "tagline": "修长丝柏勾勒蜿蜒白石小路，晨雾轻漫麦浪起伏的金色丘陵",
+    "defaultNote": "清晨柔光像蜂蜜一样流淌在起伏绿丘上，孤零零的石砌农庄在丝柏树影间安稳呼吸。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        5,
+        5,
+        8,
+        12,
+        16,
+        20,
+        23,
+        23,
+        20,
+        16,
+        12,
+        8
+      ],
+      "rain": [
+        80,
+        64,
+        48,
+        36,
+        32,
+        36,
+        48,
+        64,
+        80,
+        92,
+        96,
+        92
+      ]
+    },
+    "lore": {
+      "geology": "奥尔恰谷柔和起伏的黏土与砂岩丘陵地貌经雨水温和塑形，呈现出宛如古典油画般舒缓优雅的S形天际曲线。",
+      "architecture": "文艺复兴时期锡耶纳城邦推崇“理想田园景观”，红瓦蜂蜜石农庄与沿山脊列队种植的意式丝柏树构成了人类与自然共绘的大地艺术。",
+      "travelNote": "春天新麦碧绿、夏初麦浪金黄，日出前后山谷常浮现轻柔如纱的乳白晨雾。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/tuscany_watercolor.webp"
+    },
+    "cardNo": 54,
+    "totalCards": 100
+  },
+  {
+    "id": "dolomites",
+    "name": "多洛米蒂富纳斯山谷",
+    "enName": "Val di Funes Dolomites",
+    "country": "意大利 · 南蒂罗尔",
+    "continent": "欧洲",
+    "lat": 46.6391,
+    "lng": 11.7167,
+    "elevation": 1340,
+    "rarity": "R",
+    "biome": "forest",
+    "audioType": "wind",
+    "bestMonths": "6月—10月",
+    "tags": [
+      "锯齿白云岩",
+      "牧场孤教堂",
+      "阿尔卑斯霞光"
+    ],
+    "tagline": "苍白锯齿峰在余晖中绽放玫瑰光，小小尖顶教堂守候绿草坡",
+    "defaultNote": "风吹过开满野花的绿牧场，远方奥德勒群峰在落日余晖里泛起著名的阿尔卑斯玫瑰红。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        -3,
+        -3,
+        0,
+        5,
+        10,
+        14,
+        17,
+        17,
+        14,
+        9,
+        4,
+        0
+      ],
+      "rain": [
+        34,
+        40,
+        58,
+        82,
+        106,
+        124,
+        130,
+        124,
+        106,
+        82,
+        58,
+        40
+      ]
+    },
+    "lore": {
+      "geology": "两亿多年前古特提斯海珊瑚礁沉积形成的白云岩山脉，富含碳酸镁使其在日出日落低角度光线下呈现迷人的淡粉与玫红“阿尔卑斯辉光”。",
+      "architecture": "白墙木瓦与洋葱小尖顶的圣乔瓦尼小教堂（San Giovanni）独自栖息在开阔草甸中央，尺度克制却极具童话诗意。",
+      "travelNote": "十月草甸尚绿而山林渐金，黄昏在圣玛格达莱娜山坡静候群峰染霞最为动人。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/dolomites_watercolor.webp"
+    },
+    "cardNo": 55,
+    "totalCards": 100
+  },
+  {
+    "id": "colmar",
+    "name": "法国科尔马小威尼斯",
+    "enName": "Colmar Little Venice",
+    "country": "法国 · 阿尔萨斯",
+    "continent": "欧洲",
+    "lat": 48.0744,
+    "lng": 7.3596,
+    "elevation": 197,
+    "rarity": "R",
+    "biome": "heritage",
+    "audioType": "river",
+    "bestMonths": "5月—9月 · 12月",
+    "tags": [
+      "彩绘木筋屋",
+      "鲜花运河",
+      "童话街角"
+    ],
+    "tagline": "奶油黄与柔粉色木筋屋临水相依，鲜花桥畔流淌阿尔萨斯柔风",
+    "defaultNote": "每一扇木窗台都开满热烈天竺葵，彩色倒影在细长运河里轻晃，宛如宫崎骏笔下小镇。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        2,
+        2,
+        5,
+        9,
+        13,
+        17,
+        20,
+        20,
+        17,
+        13,
+        9,
+        5
+      ],
+      "rain": [
+        33,
+        41,
+        52,
+        63,
+        71,
+        74,
+        71,
+        63,
+        52,
+        41,
+        33,
+        30
+      ]
+    },
+    "lore": {
+      "geology": "位处孚日山脉东麓雨影盆地，温和晴朗的微气候使其成为法国日照最充沛的葡萄酒乡之一，劳赫河静静流经老城。",
+      "architecture": "中世纪至文艺复兴时期法德交融的半木结构建筑（Colombage），外露深色橡木骨架搭配明快粉彩泥墙与陡坡红陶瓦顶。",
+      "travelNote": "清晨走在圣皮埃尔石桥上，平静河面宛如画布完整印出两岸鲜花与彩屋。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/colmar_watercolor.webp"
+    },
+    "cardNo": 56,
+    "totalCards": 100
+  },
+  {
+    "id": "provence",
+    "name": "普罗旺斯薰衣草田",
+    "enName": "Valensole Lavender",
+    "country": "法国 · 普罗旺斯",
+    "continent": "欧洲",
+    "lat": 43.8375,
+    "lng": 5.9844,
+    "elevation": 590,
+    "rarity": "R",
+    "biome": "forest",
+    "audioType": "wind",
+    "bestMonths": "6月下旬—7月中旬",
+    "tags": [
+      "紫色花浪",
+      "孤树石屋",
+      "夏日暖风"
+    ],
+    "tagline": "无垠紫浪顺着高原丘陵向朝霞延展，风里尽是清甜薰衣草香",
+    "defaultNote": "清晨微风掠过一垄垄深紫色花田，蜜蜂嗡嗡轻响，金粉色天空把整片高原映得像梦一样。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        4,
+        4,
+        7,
+        11,
+        15,
+        19,
+        22,
+        22,
+        19,
+        15,
+        11,
+        7
+      ],
+      "rain": [
+        58,
+        44,
+        34,
+        30,
+        34,
+        44,
+        58,
+        72,
+        82,
+        86,
+        82,
+        72
+      ]
+    },
+    "lore": {
+      "geology": "瓦朗索勒石灰岩砾石高原排水极佳、日照充足且昼夜温差显著，为高海拔薰衣草孕育出浓郁芳香的理想水土。",
+      "architecture": "花海深处点缀着以普罗旺斯淡金石灰石干砌而成的古老牧羊石屋（Cabanon），搭配一棵百年孤橡树勾勒出经典南法构图。",
+      "travelNote": "六月底至七月初花色最饱满，日出时分光线柔和，紫浪与蜜金晨光交织最美。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/provence_watercolor.webp"
+    },
+    "cardNo": 57,
+    "totalCards": 100
+  },
+  {
+    "id": "annecy",
+    "name": "法国安纳西翡翠湖城",
+    "enName": "Annecy Old Town",
+    "country": "法国 · 上萨瓦",
+    "continent": "欧洲",
+    "lat": 45.8992,
+    "lng": 6.1294,
+    "elevation": 448,
+    "rarity": "R",
+    "biome": "heritage",
+    "audioType": "river",
+    "bestMonths": "5月—9月",
+    "tags": [
+      "船形石堡",
+      "阿尔卑斯碧水",
+      "鲜花拱廊"
+    ],
+    "tagline": "船形古堡劈开澄澈翡翠运河，拱廊鲜花与雪山同框入画",
+    "defaultNote": "提乌运河清澈见底，柔和阳光照在粉橙色拱廊墙面上，慢步小桥间满心都是松弛与欢喜。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        2,
+        2,
+        5,
+        9,
+        13,
+        17,
+        20,
+        20,
+        17,
+        13,
+        9,
+        5
+      ],
+      "rain": [
+        102,
+        90,
+        81,
+        78,
+        81,
+        90,
+        102,
+        114,
+        123,
+        126,
+        123,
+        114
+      ]
+    },
+    "lore": {
+      "geology": "由阿尔卑斯冰川融水汇成的安纳西湖被誉为欧洲最纯净的高山湖泊之一，清冽湖水借由提乌运河穿过古城中心。",
+      "architecture": "始建于12世纪的三角船形水上石堡（岛宫）屹立河心分叉处，两岸分布着萨瓦风格连续石拱廊与彩墙百叶窗老屋。",
+      "travelNote": "清早立于佩里埃石桥端详岛宫倒影，再去安纳西湖畔喂天鹅看远方雪岭。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/annecy_watercolor.webp"
+    },
+    "cardNo": 58,
+    "totalCards": 100
+  },
+  {
+    "id": "neuschwanstein",
+    "name": "德国新天鹅堡",
+    "enName": "Neuschwanstein Castle",
+    "country": "德国 · 巴伐利亚",
+    "continent": "欧洲",
+    "lat": 47.5576,
+    "lng": 10.7498,
+    "elevation": 965,
+    "rarity": "R",
+    "biome": "forest",
+    "audioType": "wind",
+    "bestMonths": "5月—10月",
+    "tags": [
+      "雪白尖塔",
+      "童话山堡",
+      "秋林雪岭"
+    ],
+    "tagline": "象牙白童话城堡凌空栖于翠崖，深秋红枫与远雪簇拥尖塔",
+    "defaultNote": "站在玛丽安桥上远望，白色石堡如梦境般浮在金红山林之上，风吹松涛仿佛骑士乐章。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        -3,
+        -3,
+        0,
+        5,
+        10,
+        14,
+        17,
+        17,
+        14,
+        9,
+        4,
+        0
+      ],
+      "rain": [
+        63,
+        70,
+        91,
+        118,
+        146,
+        166,
+        173,
+        166,
+        146,
+        118,
+        91,
+        70
+      ]
+    },
+    "lore": {
+      "geology": "筑于巴伐利亚阿尔卑斯北缘险峻的石灰岩峭壁山脊之上，下临幽深波拉特峡谷与澄明阿尔卑斯冰川湖泊。",
+      "architecture": "19世纪巴伐利亚国王路德维希二世倾注浪漫主义幻想修建的理想骑士城堡，融合拜占庭拱廊、罗曼厚壁与修长青灰板岩尖塔。",
+      "travelNote": "十月中旬秋叶流金之际，白色城堡与红黄林海及皑皑雪峰色彩层次最为丰沛。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/neuschwanstein_watercolor.webp"
+    },
+    "cardNo": 59,
+    "totalCards": 100
+  },
+  {
+    "id": "rothenburg",
+    "name": "德国罗滕堡童话镇",
+    "enName": "Rothenburg Plonlein",
+    "country": "德国 · 巴伐利亚",
+    "continent": "欧洲",
+    "lat": 49.3752,
+    "lng": 10.1806,
+    "elevation": 425,
+    "rarity": "R",
+    "biome": "heritage",
+    "audioType": "windbell",
+    "bestMonths": "4月—10月 · 12月",
+    "tags": [
+      "岔路木屋",
+      "中世纪钟塔",
+      "鹅卵石街"
+    ],
+    "tagline": "明黄木筋小屋分出双叉石街，两座中世纪城门钟塔定格旧时光",
+    "defaultNote": "踏着清早微凉的鹅卵石坡路走到普伦莱因街角，仿佛一脚跨进了格林童话的插画页里。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        0,
+        0,
+        3,
+        7,
+        11,
+        15,
+        18,
+        18,
+        15,
+        11,
+        7,
+        3
+      ],
+      "rain": [
+        38,
+        41,
+        50,
+        62,
+        74,
+        83,
+        86,
+        83,
+        74,
+        62,
+        50,
+        41
+      ]
+    },
+    "lore": {
+      "geology": "坐落于陶伯河谷高耸的石灰岩台地之上，易守难攻的台地边缘与缓坡葡萄园守护了小城数百年宁静风貌。",
+      "architecture": "完整保存中世纪城墙、鹅卵石岔道与弗兰肯风格陡坡半木建筑，标志性窄长明黄木屋居中分割出高低错落的街巷纵深。",
+      "travelNote": "清晨八点前走过普伦莱因广场，温暖晨光与静谧石街交织出最纯粹的中世纪氛围。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/rothenburg_watercolor.webp"
+    },
+    "cardNo": 60,
+    "totalCards": 100
+  },
+  {
+    "id": "zermatt",
+    "name": "瑞士采尔马特马特洪峰",
+    "enName": "Matterhorn Zermatt",
+    "country": "瑞士 · 瓦莱州",
+    "continent": "欧洲",
+    "lat": 45.9766,
+    "lng": 7.6586,
+    "elevation": 2757,
+    "rarity": "R",
+    "biome": "polar",
+    "audioType": "wind",
+    "bestMonths": "6月—9月 · 12月—3月",
+    "tags": [
+      "金字塔雪峰",
+      "利菲尔镜湖",
+      "阿尔卑斯朝霞"
+    ],
+    "tagline": "孤傲棱锥雪峰直指晴空，高山明镜完整映出第一缕玫瑰晨光",
+    "defaultNote": "无风的清晨里，马特洪峰尖被太阳点亮成灼热的金红色，连湖面倒影都在微微发烫。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        -6,
+        -6,
+        -3,
+        1,
+        5,
+        9,
+        12,
+        12,
+        9,
+        5,
+        1,
+        -3
+      ],
+      "rain": [
+        42,
+        40,
+        42,
+        49,
+        58,
+        67,
+        74,
+        76,
+        74,
+        67,
+        58,
+        49
+      ]
+    },
+    "lore": {
+      "geology": "非洲板块与欧亚板块剧烈碰撞推覆出的古老变质岩山峰，历经四面冰斗冰川同步侵蚀，雕琢出全球最具辨识度的四面棱锥角峰。",
+      "architecture": "山脚无车环保小镇采尔马特保留着黑褐色日晒落叶松木屋与高脚防鼠石板粮仓（Stadel），与凌厉雪山相映成趣。",
+      "travelNote": "乘首班戈尔内格拉特齿轨火车抵达利菲尔湖，清晨水面无风最易邂逅完整双峰倒影。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/zermatt_watercolor.webp"
+    },
+    "cardNo": 61,
+    "totalCards": 100
+  },
+  {
+    "id": "prague",
+    "name": "布拉格查理大桥晨雾",
+    "enName": "Charles Bridge Prague",
+    "country": "捷克 · 布拉格",
+    "continent": "欧洲",
+    "lat": 50.0865,
+    "lng": 14.4114,
+    "elevation": 195,
+    "rarity": "R",
+    "biome": "heritage",
+    "audioType": "river",
+    "bestMonths": "4月—6月 · 9月—10月",
+    "tags": [
+      "哥特石桥",
+      "百塔金光",
+      "伏尔塔瓦晨霭"
+    ],
+    "tagline": "晨雾漫过伏尔塔瓦河与巴洛克雕像，老城百座红顶尖塔渐次苏醒",
+    "defaultNote": "黎明六点的石桥几乎空无一人，柔金朝霞穿过桥塔拱门洒在石板上，整座城像一首慢板奏鸣曲。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        -1,
+        -1,
+        2,
+        7,
+        12,
+        16,
+        19,
+        19,
+        16,
+        11,
+        6,
+        2
+      ],
+      "rain": [
+        16,
+        20,
+        30,
+        44,
+        58,
+        68,
+        72,
+        68,
+        58,
+        44,
+        30,
+        20
+      ]
+    },
+    "lore": {
+      "geology": "伏尔塔瓦河蜿蜒切出波希米亚盆地宽阔河湾，两岸温和阶地与城堡山坡造就了富有戏剧张力的城市天际线。",
+      "architecture": "14世纪波希米亚砂岩砌筑的十六孔哥特石桥，桥栏两侧林立三十尊巴洛克圣像，东端老城桥塔堪称欧洲中世纪防御建筑明珠。",
+      "travelNote": "赶在日出前步上石桥，看薄雾里天鹅滑水、古桥路灯逐盏熄灭。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/prague_watercolor.webp"
+    },
+    "cardNo": 62,
+    "totalCards": 100
+  },
+  {
+    "id": "edinburgh",
+    "name": "爱丁堡老城石阶",
+    "enName": "Edinburgh Victoria Street",
+    "country": "英国 · 苏格兰",
+    "continent": "欧洲",
+    "lat": 55.9486,
+    "lng": -3.1936,
+    "elevation": 95,
+    "rarity": "R",
+    "biome": "heritage",
+    "audioType": "wind",
+    "bestMonths": "5月—9月",
+    "tags": [
+      "弧形彩街",
+      "玄武岩古堡",
+      "高地微雨"
+    ],
+    "tagline": "弧形彩色维多利亚老街拾级而上，古堡尖塔隐现于苏格兰云影中",
+    "defaultNote": "细雨打湿深灰石板路，两侧蓝红明黄小店橱窗透出暖光，连空气里都浮动着书香与魔法感。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        3,
+        3,
+        5,
+        8,
+        11,
+        13,
+        15,
+        15,
+        13,
+        10,
+        7,
+        5
+      ],
+      "rain": [
+        58,
+        50,
+        44,
+        42,
+        44,
+        50,
+        58,
+        66,
+        72,
+        74,
+        72,
+        66
+      ]
+    },
+    "lore": {
+      "geology": "死火山玄武岩颈塞形成的城堡岩巍然拔起，第四纪冰川从西向东刨蚀出独特的“崖尾地形”（Crag and Tail），塑造了高低起伏的老城肌理。",
+      "architecture": "深蜜色砂岩砌筑的哥特尖顶、陡峭窄巷（Close）与双层弧形彩漆店面维多利亚街共同演绎苏格兰古典立体都市美学。",
+      "travelNote": "雨后微晴时沿着维多利亚街缓步向上，石板反光与彩色门面相映格外迷人。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/edinburgh_watercolor.webp"
+    },
+    "cardNo": 63,
+    "totalCards": 100
+  },
+  {
+    "id": "skye",
+    "name": "苏格兰天空岛老人峰",
+    "enName": "Old Man of Storr Skye",
+    "country": "英国 · 苏格兰",
+    "continent": "欧洲",
+    "lat": 57.5067,
+    "lng": -6.1834,
+    "elevation": 520,
+    "rarity": "R",
+    "biome": "polar",
+    "audioType": "wind",
+    "bestMonths": "5月—9月",
+    "tags": [
+      "玄武岩巨柱",
+      "翡翠荒原",
+      "海雾高地"
+    ],
+    "tagline": "黑色玄武石塔刺破高地流云，翠绿苔原俯瞰苍茫北大西洋",
+    "defaultNote": "高地山风把云雾推过草坡，奇诡石峰在骤然破云的日光下闪耀，宛如远古史诗片场。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        3,
+        3,
+        5,
+        7,
+        9,
+        12,
+        13,
+        13,
+        11,
+        9,
+        7,
+        4
+      ],
+      "rain": [
+        173,
+        145,
+        117,
+        97,
+        90,
+        97,
+        118,
+        145,
+        173,
+        193,
+        200,
+        193
+      ]
+    },
+    "lore": {
+      "geology": "古近纪厚层玄武岩熔岩流发生巨型山体滑坡后，经数万年冰冻与海风剥蚀留下高逾五十米的孤立黑岩尖柱“老人峰”。",
+      "architecture": "周边海湾点缀着纯白粉刷石屋与石砌羊圈，极简质朴地依偎在旷阔的高地荒原与峡湾之间。",
+      "travelNote": "清晨登临观景坡脊，常能同时遇见飘渺云纱、破云金光与蔚蓝拉赛海峡。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/skye_watercolor.webp"
+    },
+    "cardNo": 64,
+    "totalCards": 100
+  },
+  {
+    "id": "cotswolds",
+    "name": "英格兰科茨沃尔德石村",
+    "enName": "Bibury Cotswolds England",
+    "country": "英国 · 格洛斯特郡",
+    "continent": "欧洲",
+    "lat": 51.758,
+    "lng": -1.8342,
+    "elevation": 112,
+    "rarity": "R",
+    "biome": "forest",
+    "audioType": "river",
+    "bestMonths": "5月—9月",
+    "tags": [
+      "蜂蜜石屋",
+      "清澈溪畔",
+      "英伦田园"
+    ],
+    "tagline": "蜂蜜色石灰石小屋排立清溪畔，攀墙玫瑰伴着鸭群轻漾水波",
+    "defaultNote": "阳光照在长满柔苔的石片斜顶上，小溪清澈得看得见水草摆动，整座村子像被温柔保存的旧时光。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        3,
+        3,
+        5,
+        8,
+        12,
+        15,
+        17,
+        17,
+        15,
+        12,
+        8,
+        5
+      ],
+      "rain": [
+        74,
+        65,
+        56,
+        49,
+        47,
+        49,
+        56,
+        65,
+        74,
+        81,
+        83,
+        81
+      ]
+    },
+    "lore": {
+      "geology": "侏罗纪鲕粒石灰岩丘陵蕴藏色泽温润如蜂蜜的优质石材，泉水穿透石灰岩层汇成清澈缓流的科恩溪。",
+      "architecture": "14世纪始建的阿灵顿排屋（Arlington Row）以本地蜂蜜石墙与陡坡石板瓦砌成，昔日为羊毛织工工坊，被威廉·莫里斯誉为“英格兰最美村庄”。",
+      "travelNote": "清晨站在溪畔小木桥边，看玫瑰花枝拂过石墙，体会最宁静的英式乡村牧歌。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/cotswolds_watercolor.webp"
+    },
+    "cardNo": 65,
+    "totalCards": 100
+  },
+  {
+    "id": "alhambra",
+    "name": "西班牙阿尔罕布拉宫",
+    "enName": "Alhambra Granada Spain",
+    "country": "西班牙 · 安达卢西亚",
+    "continent": "欧洲",
+    "lat": 37.1761,
+    "lng": -3.5881,
+    "elevation": 780,
+    "rarity": "R",
+    "biome": "heritage",
+    "audioType": "river",
+    "bestMonths": "4月—6月 · 9月—10月",
+    "tags": [
+      "摩尔雕花拱",
+      "桃金娘镜池",
+      "雪山红堡"
+    ],
+    "tagline": "精致石膏蕾丝拱廊倒映碧绿水池，潺潺雪水奏响安达卢西亚诗篇",
+    "defaultNote": "水声在安静庭院里轻轻回响，纤细大理石柱撑起一片镂空光影，连时间也放慢了呼吸。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        6,
+        6,
+        9,
+        13,
+        17,
+        21,
+        24,
+        24,
+        21,
+        17,
+        13,
+        9
+      ],
+      "rain": [
+        53,
+        44,
+        32,
+        20,
+        11,
+        8,
+        11,
+        20,
+        32,
+        44,
+        53,
+        56
+      ]
+    },
+    "lore": {
+      "geology": "盘踞于达罗河谷陡峭赤铁红土山冈之上，引流远方内华达雪山融水入园，赋予干燥南欧山丘清凉灵动的水景生命力。",
+      "architecture": "纳斯里德王朝摩尔建筑艺术巅峰：以钟乳石状蜂窝穹顶（Muqarnas）、阿拉伯书法灰泥浮雕与克制对称的桃金娘镜池闻名于世。",
+      "travelNote": "午后斜阳穿过镂空窗棂在地面投下星辰般光斑，静坐庭院最能领略水的建筑美学。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/alhambra_watercolor.webp"
+    },
+    "cardNo": 66,
+    "totalCards": 100
+  },
+  {
+    "id": "sintra",
+    "name": "葡萄牙辛特拉佩纳宫",
+    "enName": "Pena Palace Sintra",
+    "country": "葡萄牙 · 里斯本区",
+    "continent": "欧洲",
+    "lat": 38.7876,
+    "lng": -9.3906,
+    "elevation": 495,
+    "rarity": "R",
+    "biome": "forest",
+    "audioType": "wind",
+    "bestMonths": "4月—10月",
+    "tags": [
+      "明黄绯红宫堡",
+      "迷雾仙林",
+      "大西洋山巅"
+    ],
+    "tagline": "明黄与绯红塔楼绽放翠绿云巅，仿佛童话骑士筑于大西洋岸的梦境",
+    "defaultNote": "海雾从大西洋飘上松林山顶，撞见明黄与砖红相间的彩瓷城堡，亮得让人瞬间展颜。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        11,
+        11,
+        13,
+        15,
+        17,
+        20,
+        21,
+        21,
+        19,
+        17,
+        15,
+        12
+      ],
+      "rain": [
+        86,
+        62,
+        38,
+        20,
+        14,
+        20,
+        38,
+        62,
+        86,
+        104,
+        110,
+        104
+      ]
+    },
+    "lore": {
+      "geology": "花岗岩组成的辛特拉山丘直面大西洋湿润海风，拦截水汽形成常年雾霭轻笼、蕨类与古树葱郁的独特清凉山林微气候。",
+      "architecture": "19世纪浪漫主义折衷建筑杰作，将曼努埃尔航海石雕、摩尔圆顶、哥特垛口与明艳柠檬黄、赭红釉砖外墙大胆融于一巅。",
+      "travelNote": "清早入园光线澄净，站在皇后露台可同时眺望彩塔、森林与闪光的大西洋海平线。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/sintra_watercolor.webp"
+    },
+    "cardNo": 67,
+    "totalCards": 100
+  },
+  {
+    "id": "giethoorn",
+    "name": "荷兰羊角村芦苇屋",
+    "enName": "Giethoorn Village",
+    "country": "荷兰 · 上艾瑟尔",
+    "continent": "欧洲",
+    "lat": 52.7401,
+    "lng": 6.078,
+    "elevation": 1,
+    "rarity": "R",
+    "biome": "forest",
+    "audioType": "river",
+    "bestMonths": "5月—9月",
+    "tags": [
+      "无车水巷",
+      "圆润芦苇顶",
+      "绣球木桥"
+    ],
+    "tagline": "一百余座木拱小桥轻跨静谧水道，芦苇屋畔开满蓝色绣球花",
+    "defaultNote": "没有汽车喧嚣，只有电动平底小船滑过水面的轻响，每一户花园都打理得像明信片。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        3,
+        3,
+        5,
+        8,
+        12,
+        15,
+        17,
+        17,
+        15,
+        12,
+        8,
+        5
+      ],
+      "rain": [
+        54,
+        52,
+        54,
+        60,
+        68,
+        76,
+        82,
+        84,
+        82,
+        76,
+        68,
+        60
+      ]
+    },
+    "lore": {
+      "geology": "昔日低地泥炭沼泽历经数百年人工采掘泥炭，留下一条条交错水道与小巧人工绿岛，构成浑然天成的湿地水网。",
+      "architecture": "童话般圆润敦实的传统荷兰芦苇屋顶冬暖夏凉，红砖木窗农舍前家家建有高拱木桥以供船只悠然穿梭。",
+      "travelNote": "租一叶小舟沿着水巷慢摇，清晨薄光下倒影与野鸭共同绘出极致松弛的画面。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/giethoorn_watercolor.webp"
+    },
+    "cardNo": 68,
+    "totalCards": 100
+  },
+  {
+    "id": "geiranger",
+    "name": "挪威盖朗厄尔峡湾",
+    "enName": "Geirangerfjord Norway",
+    "country": "挪威 · 默勒-鲁姆斯达尔",
+    "continent": "欧洲",
+    "lat": 62.1008,
+    "lng": 7.0941,
+    "elevation": 20,
+    "rarity": "R",
+    "biome": "coast",
+    "audioType": "river",
+    "bestMonths": "6月—9月",
+    "tags": [
+      "S形深峡",
+      "七姐妹飞瀑",
+      "峭壁农庄"
+    ],
+    "tagline": "七道银纱瀑布垂落深蓝S形峡湾，苍翠绝壁间浮起如梦云影",
+    "defaultNote": "站在鹰之路发卡弯俯瞰，邮轮在墨蓝色峡湾里小如纸船，对岸七姐妹瀑布银雾纷飞。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        -2,
+        -2,
+        0,
+        4,
+        8,
+        12,
+        14,
+        14,
+        12,
+        8,
+        4,
+        0
+      ],
+      "rain": [
+        118,
+        97,
+        82,
+        76,
+        82,
+        97,
+        118,
+        139,
+        154,
+        160,
+        154,
+        139
+      ]
+    },
+    "lore": {
+      "geology": "冰川时代厚重冰盖沿构造裂隙刨蚀出的深邃S形U谷，两岸垂直片麻岩山壁高达八百米，高悬侧谷融雪汇成多股银瀑直泻入海。",
+      "architecture": "高踞半山悬崖平缓草坡上的古老木质农庄（Skagefla）曾需靠木梯攀登，见证了北欧先民坚韧诗意的山地生存史。",
+      "travelNote": "初夏六月融雪丰沛，七姐妹瀑布水量最为丰盈，阳光照入水雾常现秀丽彩虹。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/geiranger_watercolor.webp"
+    },
+    "cardNo": 69,
+    "totalCards": 100
+  },
+  {
+    "id": "lapland",
+    "name": "芬兰拉普兰极光雪林",
+    "enName": "Lapland Aurora Forest",
+    "country": "芬兰 · 拉普兰",
+    "continent": "欧洲",
+    "lat": 66.5039,
+    "lng": 25.7294,
+    "elevation": 185,
+    "rarity": "R",
+    "biome": "polar",
+    "audioType": "wind",
+    "bestMonths": "12月—3月",
+    "tags": [
+      "翠绿极光",
+      "雾凇雪松",
+      "暖灯木屋"
+    ],
+    "tagline": "翡翠极光丝带漫舞北极星空，厚雪云杉林中亮起一盏温暖木屋",
+    "defaultNote": "零下二十度的澄澈星夜里，一道翡翠与淡紫极光骤然掠过雪树穹顶，静谧得震撼灵魂。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        -12,
+        -12,
+        -8,
+        -2,
+        4,
+        10,
+        14,
+        14,
+        10,
+        4,
+        -2,
+        -8
+      ],
+      "rain": [
+        24,
+        27,
+        35,
+        46,
+        57,
+        65,
+        68,
+        65,
+        57,
+        46,
+        35,
+        27
+      ]
+    },
+    "lore": {
+      "geology": "位于北极圈高纬极光椭圆带核心，太阳风带电粒子沿地球磁力线注入高层大气激发氧氮原子发光，同时干冷气候将寒松凝塑成洁白雪雕。",
+      "architecture": "圆木榫接保温木屋与全景穹顶玻璃屋在无边纯白森林中散发温暖琥珀灯光，兼具抗严寒机能与北欧极简温馨。",
+      "travelNote": "严冬晴夜远离灯火静候天幕，极光如丝绸舒卷的那一刻足以铭记一生。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/lapland_watercolor.webp"
+    },
+    "cardNo": 70,
+    "totalCards": 100
+  },
+  {
+    "id": "dubrovnik",
+    "name": "克罗地亚杜布罗夫尼克",
+    "enName": "Dubrovnik Old Town",
+    "country": "克罗地亚 · 达尔马提亚",
+    "continent": "欧洲",
+    "lat": 42.6407,
+    "lng": 18.1083,
+    "elevation": 28,
+    "rarity": "R",
+    "biome": "coast",
+    "audioType": "ocean",
+    "bestMonths": "5月—6月 · 9月—10月",
+    "tags": [
+      "亚得里亚明珠",
+      "橘红瓦海",
+      "白石城垣"
+    ],
+    "tagline": "洁白石城环抱绵延橘红瓦海，探入澄澈如蓝宝的亚得里亚海",
+    "defaultNote": "漫步古老海崖城墙，左手是热烈明快的红瓦钟楼，右手是闪着银光的无垠深蓝大海。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        10,
+        10,
+        12,
+        15,
+        19,
+        22,
+        24,
+        24,
+        22,
+        19,
+        15,
+        12
+      ],
+      "rain": [
+        120,
+        92,
+        64,
+        44,
+        37,
+        44,
+        65,
+        92,
+        120,
+        140,
+        147,
+        140
+      ]
+    },
+    "lore": {
+      "geology": "达尔马提亚石灰岩海岸与清澈低泥沙海盆赋予亚得里亚海极高透明度，老城巍然坐落于一处伸入海中的坚固石灰岩岬角上。",
+      "architecture": "始建于中世纪的近两公里完整白石环城城墙与统一陶红筒瓦屋顶构成极其协调的城市肌理，内部大理石主街被脚步打磨得温润发亮。",
+      "travelNote": "日落前一小时登上城墙或缆车山顶，金光洒满红瓦与海面的画面壮丽又温柔。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/dubrovnik_watercolor.webp"
+    },
+    "cardNo": 71,
+    "totalCards": 100
+  },
+  {
+    "id": "plitvice",
+    "name": "克罗地亚十六湖翠瀑",
+    "enName": "Plitvice Lakes Croatia",
+    "country": "克罗地亚 · 利卡",
+    "continent": "欧洲",
+    "lat": 44.8654,
+    "lng": 15.582,
+    "elevation": 540,
+    "rarity": "R",
+    "biome": "forest",
+    "audioType": "river",
+    "bestMonths": "5月—6月 · 9月—10月",
+    "tags": [
+      "阶梯碧湖",
+      "苔藓飞瀑",
+      "水上木道"
+    ],
+    "tagline": "十六面松石碧湖层叠倾泻，无数银链瀑布编织流动森林交响",
+    "defaultNote": "踏着贴近水面的原木栈道穿行林间，脚下鱼影清透，四周满是清凉瀑布与水雾鸟鸣。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        -1,
+        -1,
+        2,
+        7,
+        12,
+        16,
+        19,
+        19,
+        16,
+        11,
+        6,
+        2
+      ],
+      "rain": [
+        125,
+        107,
+        95,
+        90,
+        95,
+        108,
+        125,
+        143,
+        155,
+        160,
+        155,
+        143
+      ]
+    },
+    "lore": {
+      "geology": "喀斯特山泉在苔藓与藻类参与下不断沉积多孔钙华堤坝，天然筑起高低错落的十六级梯田湖群，湖水在松石蓝、翡翠绿与天蓝间渐变。",
+      "architecture": "全园采用未漆原木圆条架设贴水栈道，轻盈悬浮在奔流细瀑之上，丝毫不惊扰自然生长的钙华石堤。",
+      "travelNote": "清晨入园避开人流，深秋枫叶染黄湖畔时与湛蓝湖水形成迷人撞色。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/plitvice_watercolor.webp"
+    },
+    "cardNo": 72,
+    "totalCards": 100
+  },
+  {
+    "id": "yosemite",
+    "name": "优胜美地半穹顶",
+    "enName": "Yosemite Half Dome",
+    "country": "美国 · 加利福尼亚",
+    "continent": "北美洲",
+    "lat": 37.7459,
+    "lng": -119.5332,
+    "elevation": 1210,
+    "rarity": "R",
+    "biome": "forest",
+    "audioType": "river",
+    "bestMonths": "5月—6月 · 9月—10月",
+    "tags": [
+      "花岗巨壁",
+      "松林溪谷",
+      "落日玫金"
+    ],
+    "tagline": "巍峨花岗半穹顶沐浴玫瑰夕阳，清冽河水映出千年红杉林影",
+    "defaultNote": "站在谷地草甸抬头仰望，整面近千米高的花岗绝壁在黄昏燃起温润玫红，令人久久失语。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        2,
+        2,
+        5,
+        10,
+        15,
+        19,
+        22,
+        22,
+        19,
+        14,
+        9,
+        5
+      ],
+      "rain": [
+        132,
+        141,
+        132,
+        109,
+        76,
+        44,
+        20,
+        11,
+        20,
+        43,
+        76,
+        109
+      ]
+    },
+    "lore": {
+      "geology": "内华达山脉白垩纪花岗岩体经历多次冰川巨犁削蚀，切出宽广平坦的U形冰川峡谷与标志性一侧垂直如刀削的半穹顶巨岩。",
+      "architecture": "阿瓦尼大酒店等经典国家公园建筑采用花岗毛石与巨型原木梁柱，庄严朴实地融入巍峨山林尺度。",
+      "travelNote": "五六月瀑布水量最沛、十月谷地金叶满林，日落时分在哨兵桥静赏半穹顶余晖。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/yosemite_watercolor.webp"
+    },
+    "cardNo": 73,
+    "totalCards": 100
+  },
+  {
+    "id": "antelope",
+    "name": "美国羚羊谷光束",
+    "enName": "Antelope Canyon Arizona",
+    "country": "美国 · 亚利桑那",
+    "continent": "北美洲",
+    "lat": 36.8619,
+    "lng": -111.3743,
+    "elevation": 1120,
+    "rarity": "R",
+    "biome": "desert",
+    "audioType": "wind",
+    "bestMonths": "4月—9月",
+    "tags": [
+      "红砂岩流波",
+      "天堂光柱",
+      "峡缝奇观"
+    ],
+    "tagline": "亿年洪水雕出丝绸般砂岩波浪，一束天光直落谷底金沙",
+    "defaultNote": "置身幽静狭缝中抬头望天，阳光经层层红砂岩壁反复折射，化作紫红、橙金与暖琥珀的丝绸。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        2,
+        2,
+        6,
+        11,
+        17,
+        23,
+        26,
+        26,
+        22,
+        17,
+        11,
+        5
+      ],
+      "rain": [
+        5,
+        4,
+        5,
+        9,
+        14,
+        19,
+        23,
+        24,
+        23,
+        19,
+        14,
+        9
+      ]
+    },
+    "lore": {
+      "geology": "季节性沙漠山洪携沙高速冲刷纳瓦霍柔软砂岩裂隙，历经百万年打磨出如水波丝绸般柔滑蜿蜒的狭缝型峡谷（Slot Canyon）。",
+      "architecture": "这片纳瓦霍族圣地无需任何人工建筑修饰，大自然本身便是最高明的光影雕塑大师与空间建筑师。",
+      "travelNote": "夏半年正午十一点至一点阳光近乎垂直射入谷缝，最易邂逅穿透尘埃的璀璨天堂光束。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/antelope_watercolor.webp"
+    },
+    "cardNo": 74,
+    "totalCards": 100
+  },
+  {
+    "id": "yellowstone",
+    "name": "黄石大棱镜彩泉",
+    "enName": "Grand Prismatic Spring",
+    "country": "美国 · 怀俄明",
+    "continent": "北美洲",
+    "lat": 44.525,
+    "lng": -110.8382,
+    "elevation": 2215,
+    "rarity": "R",
+    "biome": "forest",
+    "audioType": "wind",
+    "bestMonths": "6月—9月",
+    "tags": [
+      "地热虹环",
+      "湛蓝泉眼",
+      "袅袅蒸雾"
+    ],
+    "tagline": "地球炽热瞳孔绽开七彩光环，蓝宝石泉眼蒸腾起如梦轻烟",
+    "defaultNote": "站在山坡俯瞰，炽烈橘金、翠绿与深蓝一圈圈向外晕染，风吹热雾仿佛凝视星球的脉搏。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        -9,
+        -9,
+        -5,
+        0,
+        6,
+        12,
+        15,
+        15,
+        11,
+        6,
+        0,
+        -6
+      ],
+      "rain": [
+        33,
+        42,
+        51,
+        58,
+        60,
+        58,
+        51,
+        42,
+        33,
+        26,
+        24,
+        26
+      ]
+    },
+    "lore": {
+      "geology": "坐落于黄石超级火山地热盆地核心，深层炙热泉水自中心涌出向边缘逐渐降温，不同温区栖息着色彩迥异的嗜热微生物群落，绘出天然虹环。",
+      "architecture": "轻盈低矮的灰白木栈道浮架于脆弱硅华热泉台地之上，引导旅人安全近距离感受大地呼吸。",
+      "travelNote": "盛夏晴朗午后空气温暖水汽较薄，登上西侧观景山坡色彩饱和度最惊艳。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/yellowstone_watercolor.webp"
+    },
+    "cardNo": 75,
+    "totalCards": 100
+  },
+  {
+    "id": "monumentvalley",
+    "name": "美国纪念碑谷赤岩",
+    "enName": "Monument Valley Utah",
+    "country": "美国 · 犹他/亚利桑那",
+    "continent": "北美洲",
+    "lat": 36.998,
+    "lng": -110.0985,
+    "elevation": 1696,
+    "rarity": "R",
+    "biome": "desert",
+    "audioType": "wind",
+    "bestMonths": "4月—5月 · 9月—10月",
+    "tags": [
+      "孤立红岩台",
+      "西部旷野",
+      "苍茫破晓"
+    ],
+    "tagline": "三座赤红巨岩孤傲矗立大漠旷野，晨光铺展无尽西部苍茫",
+    "defaultNote": "黎明风沙初息，红砂岩孤峰被朝霞点燃，旷野辽阔得让人觉得世界只剩下天地与自由。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        -1,
+        -1,
+        3,
+        9,
+        15,
+        21,
+        25,
+        25,
+        21,
+        15,
+        9,
+        3
+      ],
+      "rain": [
+        8,
+        6,
+        8,
+        12,
+        18,
+        24,
+        28,
+        30,
+        28,
+        24,
+        18,
+        12
+      ]
+    },
+    "lore": {
+      "geology": "科罗拉多高原古老水平红砂岩与页岩地层历经数千万年剥蚀夷平，仅余坚硬帽岩保护下的巨型孤立平顶孤峰（Butte）与方山。",
+      "architecture": "广袤纳瓦霍原住民保留地内零星散落着传统八角圆顶泥木屋（Hogan），入口一律面向东方以迎接每日初升朝阳。",
+      "travelNote": "日出时分坐在景台远眺左右手套岩，长长红岩剪影在金色荒原上缓缓收缩。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/monumentvalley_watercolor.webp"
+    },
+    "cardNo": 76,
+    "totalCards": 100
+  },
+  {
+    "id": "bigsur",
+    "name": "加州一号公路大苏尔",
+    "enName": "Bixby Bridge Big Sur",
+    "country": "美国 · 加利福尼亚",
+    "continent": "北美洲",
+    "lat": 36.3714,
+    "lng": -121.9017,
+    "elevation": 82,
+    "rarity": "R",
+    "biome": "coast",
+    "audioType": "ocean",
+    "bestMonths": "4月—10月",
+    "tags": [
+      "跨海拱桥",
+      "悬崖公路",
+      "太平洋云涛"
+    ],
+    "tagline": "洁白单拱石桥轻跃幽深海崖，太平洋雪浪在金色雾霭下翻涌",
+    "defaultNote": "把车停在崖边迎着凉爽海风深呼吸，白拱桥、翠绿山坡与浩瀚太平洋连成最自由的远方。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        10,
+        10,
+        11,
+        13,
+        15,
+        17,
+        18,
+        18,
+        17,
+        15,
+        13,
+        11
+      ],
+      "rain": [
+        100,
+        93,
+        74,
+        48,
+        22,
+        3,
+        2,
+        3,
+        22,
+        48,
+        74,
+        93
+      ]
+    },
+    "lore": {
+      "geology": "圣露西亚海岸山脉紧贴太平洋断层带剧烈抬升，形成近乎垂直坠入深海的粗犷花岗岩悬崖与终年翻涌的冷流海雾带。",
+      "architecture": "1932年落成的比克斯比溪大桥采用纤细优雅的开源式混凝土单跨圆拱设计，宛如一根白色琴弦轻柔连接两岸苍翠峡谷。",
+      "travelNote": "午后四五点西晒金光打亮桥拱与翻腾海雾，是加州海岸公路最令人心动的瞬间。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/bigsur_watercolor.webp"
+    },
+    "cardNo": 77,
+    "totalCards": 100
+  },
+  {
+    "id": "quebec",
+    "name": "加拿大魁北克老城雪街",
+    "enName": "Old Quebec Winter Street",
+    "country": "加拿大 · 魁北克",
+    "continent": "北美洲",
+    "lat": 46.8123,
+    "lng": -71.2045,
+    "elevation": 56,
+    "rarity": "R",
+    "biome": "polar",
+    "audioType": "wind",
+    "bestMonths": "12月—2月（雪季）· 9月—10月",
+    "tags": [
+      "法式雪巷",
+      "青铜古堡顶",
+      "橱窗暖灯"
+    ],
+    "tagline": "细雪轻落小香普兰鹅卵石街，铜绿古堡尖顶守望满巷法式暖灯",
+    "defaultNote": "推开温热的面包店木门，雪花正飘过挂满灯串的法式老巷，抬头就是如童话般的古堡塔楼。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        -10,
+        -9,
+        -6,
+        1,
+        8,
+        14,
+        18,
+        17,
+        14,
+        7,
+        0,
+        -6
+      ],
+      "rain": [
+        79,
+        76,
+        79,
+        87,
+        98,
+        109,
+        117,
+        120,
+        117,
+        109,
+        98,
+        87
+      ]
+    },
+    "lore": {
+      "geology": "雄踞圣劳伦斯河骤然收窄的钻石岬角峭壁之上，冷湿北美冬季为老城披上厚实洁白的雪毯。",
+      "architecture": "北美唯一完整保留古城墙的法语历史名城，17世纪石砌窄街小香普兰与山顶铜绿陡顶芳堤娜城堡交织出浓郁欧陆浪漫。",
+      "travelNote": "冬日暮蓝时分在鹅卵石街慢走，雪光、红墙与橘色路灯温柔得像圣诞贺卡。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/quebec_watercolor.webp"
+    },
+    "cardNo": 78,
+    "totalCards": 100
+  },
+  {
+    "id": "guanajuato",
+    "name": "墨西哥瓜纳华托彩城",
+    "enName": "Guanajuato Mexico",
+    "country": "墨西哥 · 瓜纳华托",
+    "continent": "北美洲",
+    "lat": 21.019,
+    "lng": -101.2574,
+    "elevation": 2010,
+    "rarity": "R",
+    "biome": "heritage",
+    "audioType": "windbell",
+    "bestMonths": "10月—4月",
+    "tags": [
+      "满山糖果屋",
+      "巴洛克黄教堂",
+      "暮色山谷"
+    ],
+    "tagline": "万千珊瑚明黄彩屋层层铺满山谷，宛若打翻的热烈拉美调色盘",
+    "defaultNote": "登上皮皮拉山顶俯瞰，整座山谷像用彩糖搭成的奇妙迷宫，街头吉他声顺着晚风飘上山坡。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        13,
+        13,
+        15,
+        17,
+        19,
+        22,
+        23,
+        23,
+        21,
+        19,
+        17,
+        14
+      ],
+      "rain": [
+        2,
+        2,
+        22,
+        56,
+        90,
+        115,
+        124,
+        115,
+        90,
+        56,
+        22,
+        2
+      ]
+    },
+    "lore": {
+      "geology": "嵌套于墨西哥中部高原盛产白银的陡峭狭长山谷之中，昔日因矿脉聚集形成的聚落顺谷壁层层向上生长。",
+      "architecture": "西班牙巴洛克大教堂、石拱地下隧道街与涂成珊瑚红、金盏黄、青柠绿与松石蓝的殖民风阶梯民居绘就举世无双的色彩山城。",
+      "travelNote": "黄昏时分在山巅观景台静看夕阳为彩屋镀金，随后万家灯火渐次点亮整座山谷。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/guanajuato_watercolor.webp"
+    },
+    "cardNo": 79,
+    "totalCards": 100
+  },
+  {
+    "id": "chichenitza",
+    "name": "墨西哥奇琴伊察金字塔",
+    "enName": "Chichen Itza Yucatan",
+    "country": "墨西哥 · 尤卡坦",
+    "continent": "北美洲",
+    "lat": 20.6843,
+    "lng": -88.5678,
+    "elevation": 32,
+    "rarity": "R",
+    "biome": "forest",
+    "audioType": "wind",
+    "bestMonths": "11月—4月",
+    "tags": [
+      "玛雅石塔",
+      "光影羽蛇",
+      "热带丛林"
+    ],
+    "tagline": "九层石灰岩阶梯指向玛雅星历，春分斜阳唤醒沉睡百年的羽蛇光影",
+    "defaultNote": "清晨草坪上露水未干，苍老白石金字塔在无边热带绿林前安静巍立，透着神秘的几何秩序。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        23,
+        23,
+        24,
+        25,
+        27,
+        28,
+        29,
+        29,
+        28,
+        27,
+        25,
+        24
+      ],
+      "rain": [
+        60,
+        33,
+        23,
+        33,
+        61,
+        98,
+        136,
+        163,
+        173,
+        163,
+        136,
+        98
+      ]
+    },
+    "lore": {
+      "geology": "坐落于尤卡坦半岛低平喀斯特石灰岩平原之上，地下隐伏天然溶洞天坑（Cenote）为古代玛雅大城提供了珍贵淡水命脉。",
+      "architecture": "库库尔坎金字塔四面共三百六十五级石阶精准暗合太阳历法，春分秋分日落时阶梯投影与蛇首石雕相连，堪称天文建筑奇迹。",
+      "travelNote": "早晨八点刚开园时游人寥寥，柔和金光斜照石阶，最能体会古城庄严寂静。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/chichenitza_watercolor.webp"
+    },
+    "cardNo": 80,
+    "totalCards": 100
+  },
+  {
+    "id": "havana",
+    "name": "古巴哈瓦那复古海滨",
+    "enName": "Old Havana Cuba",
+    "country": "古巴 · 哈瓦那",
+    "continent": "北美洲",
+    "lat": 23.1367,
+    "lng": -82.3589,
+    "elevation": 15,
+    "rarity": "R",
+    "biome": "coast",
+    "audioType": "ocean",
+    "bestMonths": "11月—4月",
+    "tags": [
+      "糖果老爷车",
+      "加勒比海堤",
+      "殖民彩廊"
+    ],
+    "tagline": "薄荷绿与粉蓝拱廊映着加勒比海风，复古彩车驶过慢拍旧时光",
+    "defaultNote": "海浪轻轻拍打马雷贡长堤，街角飘来慵懒萨尔萨鼓点，暖风里每栋老楼都带着温柔沧桑。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        22,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        28,
+        27,
+        26,
+        24,
+        23
+      ],
+      "rain": [
+        63,
+        40,
+        31,
+        40,
+        64,
+        96,
+        129,
+        152,
+        161,
+        152,
+        129,
+        96
+      ]
+    },
+    "lore": {
+      "geology": "坐落于墨西哥湾与大西洋交汇处的天然深水避风港湾，温暖信风与蔚蓝加勒比海流造就明媚热烈的海岛风情。",
+      "architecture": "西班牙殖民新古典柱廊、铁艺阳台与斑驳却明快的粉蓝、薄荷绿、鹅黄灰泥立面，与50年代老爷车共同凝结成活态复古剧场。",
+      "travelNote": "黄昏沿马雷贡海滨长堤漫步，看金色余晖洒在古旧彩墙与海浪之间。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/havana_watercolor.webp"
+    },
+    "cardNo": 81,
+    "totalCards": 100
+  },
+  {
+    "id": "patagonia",
+    "name": "智利百内三塔雪峰",
+    "enName": "Torres del Paine",
+    "country": "智利 · 麦哲伦",
+    "continent": "南美洲",
+    "lat": -50.9423,
+    "lng": -73.4068,
+    "elevation": 880,
+    "rarity": "R",
+    "biome": "polar",
+    "audioType": "wind",
+    "bestMonths": "11月—3月",
+    "tags": [
+      "花岗三尖塔",
+      "冰川碧潭",
+      "世界尽头"
+    ],
+    "tagline": "三根花岗石峰刺向巴塔哥尼亚晴空，破晓朝霞燃透冰川碧潭",
+    "defaultNote": "顶着清冽晨风守候在冰湖边，第一束朝阳骤然把三座花岗岩尖塔点燃成耀眼的玫瑰绯红。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        12,
+        12,
+        10,
+        7,
+        4,
+        2,
+        0,
+        0,
+        2,
+        5,
+        8,
+        10
+      ],
+      "rain": [
+        62,
+        71,
+        78,
+        80,
+        78,
+        71,
+        62,
+        53,
+        46,
+        44,
+        46,
+        53
+      ]
+    },
+    "lore": {
+      "geology": "安第斯山南端花岗岩侵入体突破深色沉积岩盖层，经巴塔哥尼亚巨型冰原强力刨蚀，留出三座垂直拔地逾两千米的险峻石塔。",
+      "architecture": "旷野间仅设低矮耐强风的木石徒步避难所（Refugio），屋顶线条谦逊贴合草坡以抵御咆哮西风带狂风。",
+      "travelNote": "南半球夏末清晨日出最壮阔，冰湖如镜将炽红三塔完整拥入怀中。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/patagonia_watercolor.webp"
+    },
+    "cardNo": 82,
+    "totalCards": 100
+  },
+  {
+    "id": "atacama",
+    "name": "智利阿塔卡马月亮谷",
+    "enName": "Atacama Moon Valley",
+    "country": "智利 · 安托法加斯塔",
+    "continent": "南美洲",
+    "lat": -22.9225,
+    "lng": -68.2886,
+    "elevation": 2550,
+    "rarity": "R",
+    "biome": "desert",
+    "audioType": "wind",
+    "bestMonths": "3月—5月 · 9月—11月",
+    "tags": [
+      "盐霜沙脊",
+      "粉紫暮天",
+      "高原星域"
+    ],
+    "tagline": "风雕盐晶沙脊宛如异星月面，高海拔暮天流淌粉紫渐变霓霞",
+    "defaultNote": "四周干燥纯粹得听不见一丝杂音，安第斯余晖把盐白与赭红山丘晕染成梦幻淡紫。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        19,
+        19,
+        17,
+        15,
+        13,
+        10,
+        9,
+        9,
+        11,
+        13,
+        15,
+        18
+      ],
+      "rain": [
+        6,
+        7,
+        6,
+        5,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        5
+      ]
+    },
+    "lore": {
+      "geology": "夹于安第斯山脉与秘鲁寒流之间的地球最干旱非极地荒漠，风力雕琢古湖床岩盐与红砂层，形成锯齿状月面奇观。",
+      "architecture": "周边绿洲小镇圣佩德罗保留着质朴的日晒土坯平顶屋与仙人掌木梁小教堂，安静栖居于无垠沙原。",
+      "travelNote": "黄昏赏完粉紫魔幻霞光后，待夜幕降临抬头便是肉眼清晰可见的南半球璀璨星河。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/atacama_watercolor.webp"
+    },
+    "cardNo": 83,
+    "totalCards": 100
+  },
+  {
+    "id": "easterisland",
+    "name": "复活节岛摩艾日落",
+    "enName": "Easter Island Moai",
+    "country": "智利 · 瓦尔帕莱索",
+    "continent": "大洋洲",
+    "lat": -27.1258,
+    "lng": -109.277,
+    "elevation": 18,
+    "rarity": "R",
+    "biome": "coast",
+    "audioType": "ocean",
+    "bestMonths": "10月—4月",
+    "tags": [
+      "神秘石像",
+      "太平洋海崖",
+      "远古星霞"
+    ],
+    "tagline": "十五尊远古摩艾石像静立碧海之崖，默默守望太平洋千年朝霞",
+    "defaultNote": "海浪日复一日拍打黑色火山岩岸，巨大石像在橘红霞光中拉出悠长剪影，神秘又平静。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        24,
+        24,
+        23,
+        22,
+        20,
+        19,
+        18,
+        18,
+        19,
+        20,
+        22,
+        23
+      ],
+      "rain": [
+        79,
+        95,
+        111,
+        123,
+        127,
+        123,
+        111,
+        95,
+        79,
+        67,
+        63,
+        67
+      ]
+    },
+    "lore": {
+      "geology": "孤悬于东南太平洋深处的火山三角形海岛，拉诺拉拉库火山口致密而易于雕凿的火山凝灰岩为先民提供了雕刻巨像的天然石材。",
+      "architecture": "公元12至16世纪拉帕努伊原住民雕琢并竖立在沿海石台（Ahu）上的巨型摩艾祖灵石像，展现惊人的古代巨石运输与祭祀文化。",
+      "travelNote": "黎明站在阿胡汤加里基草坡前，朝阳恰好从十五尊石像肩后缓缓升起。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/easterisland_watercolor.webp"
+    },
+    "cardNo": 84,
+    "totalCards": 100
+  },
+  {
+    "id": "iguazu",
+    "name": "伊瓜苏魔鬼咽喉瀑布",
+    "enName": "Iguazu Falls",
+    "country": "阿根廷/巴西 · 米西奥内斯",
+    "continent": "南美洲",
+    "lat": -25.6953,
+    "lng": -54.4367,
+    "elevation": 195,
+    "rarity": "R",
+    "biome": "forest",
+    "audioType": "river",
+    "bestMonths": "4月—5月 · 8月—10月",
+    "tags": [
+      "弧形水幕",
+      "雨林霓虹",
+      "雷鸣银瀑"
+    ],
+    "tagline": "两百余股奔雷银瀑齐坠幽深玄武峡谷，万千水雾织出晶莹长虹",
+    "defaultNote": "站在栈桥尽头被清凉水雾温柔包裹，眼前百米水幕如白练倾天而下，彩虹就在伸手可及处。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        27,
+        27,
+        25,
+        23,
+        21,
+        18,
+        17,
+        17,
+        19,
+        21,
+        23,
+        26
+      ],
+      "rain": [
+        160,
+        139,
+        124,
+        118,
+        124,
+        139,
+        160,
+        181,
+        196,
+        202,
+        196,
+        181
+      ]
+    },
+    "lore": {
+      "geology": "伊瓜苏河流经巴拉那高原玄武岩阶梯断层时骤然跌落八十米，形成宽达近三公里的马蹄形巨型瀑布群与丰茂亚热带雨林生态。",
+      "architecture": "横跨激流的轻型耐蚀钢木观景栈桥直抵“魔鬼咽喉”瀑布边缘，令人得以安全直面大自然最磅礴的水流剧场。",
+      "travelNote": "上午晴朗光线斜入峡谷，漫天飞溅的水珠里几乎随时都能邂逅双道澄澈彩虹。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/iguazu_watercolor.webp"
+    },
+    "cardNo": 85,
+    "totalCards": 100
+  },
+  {
+    "id": "rio",
+    "name": "里约甜面包山海湾",
+    "enName": "Sugarloaf Bay Rio",
+    "country": "巴西 · 里约热内卢",
+    "continent": "南美洲",
+    "lat": -22.9489,
+    "lng": -43.1566,
+    "elevation": 396,
+    "rarity": "R",
+    "biome": "coast",
+    "audioType": "ocean",
+    "bestMonths": "5月—9月",
+    "tags": [
+      "花岗圆峰",
+      "月牙白滩",
+      "金红海湾"
+    ],
+    "tagline": "浑圆花岗奇峰拔起瓜纳巴拉碧湾，千点白帆滑过玫瑰金暮海",
+    "defaultNote": "晚风吹过山顶观景台，月牙形金色沙滩与层叠绿丘在落日余晖里泛起热带独有的热情光辉。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        27,
+        27,
+        26,
+        25,
+        23,
+        22,
+        21,
+        21,
+        22,
+        23,
+        25,
+        26
+      ],
+      "rain": [
+        160,
+        152,
+        129,
+        98,
+        67,
+        44,
+        36,
+        44,
+        67,
+        98,
+        129,
+        152
+      ]
+    },
+    "lore": {
+      "geology": "古老花岗片麻岩经热带湿热球状风化剥蚀，形成一座座圆润陡峭的“糖面包”独峰与绵延新月沙湾相嵌的绝世港湾地貌。",
+      "architecture": "沿海岸舒展的黑白波浪马赛克滨海步道、现代曲线建筑与攀山缆车亭共同勾勒出活力奔放的热带海滨都会轮廓。",
+      "travelNote": "黄昏乘缆车登上甜面包山顶，看落日沉入基督山背脊，整片海湾渐次亮起璀璨星灯。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/rio_watercolor.webp"
+    },
+    "cardNo": 86,
+    "totalCards": 100
+  },
+  {
+    "id": "galapagos",
+    "name": "加拉帕戈斯熔岩海湾",
+    "enName": "Galapagos Bartolome",
+    "country": "厄瓜多尔 · 加拉帕戈斯",
+    "continent": "南美洲",
+    "lat": -0.2817,
+    "lng": -90.5476,
+    "elevation": 114,
+    "rarity": "R",
+    "biome": "ocean",
+    "audioType": "ocean",
+    "bestMonths": "1月—5月 · 6月—11月",
+    "tags": [
+      "赤道火山尖",
+      "双月沙湾",
+      "翡翠原始海"
+    ],
+    "tagline": "黑色玄武尖岩劈开双弯翡翠海湾，赤道原始生灵在此安然栖居",
+    "defaultNote": "踏上木栈道俯瞰巴托洛梅双湾，墨黑熔岩与澄澈薄荷绿海水相拥，仿佛时间停在创世纪。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        27,
+        27,
+        26,
+        25,
+        23,
+        22,
+        21,
+        21,
+        22,
+        23,
+        25,
+        26
+      ],
+      "rain": [
+        70,
+        88,
+        95,
+        88,
+        70,
+        45,
+        20,
+        2,
+        2,
+        2,
+        20,
+        45
+      ]
+    },
+    "lore": {
+      "geology": "东太平洋海底热点火山群造就的年轻玄武岩海岛，秘鲁寒流与赤道暖流在此交汇，催生出启迪达尔文进化论的独特海洋与陆地生境。",
+      "architecture": "全岛严格遵循零干扰保护准则，仅以简朴架空木阶引领旅人步上火山丘顶，将每一寸熔岩与沙滩归还自然生灵。",
+      "travelNote": "清晨阳光清澈通透，双湾海水呈现出令人惊叹的渐层薄荷绿与深钴蓝。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/galapagos_watercolor.webp"
+    },
+    "cardNo": 87,
+    "totalCards": 100
+  },
+  {
+    "id": "giza",
+    "name": "埃及吉萨金字塔暮光",
+    "enName": "Pyramids of Giza Egypt",
+    "country": "埃及 · 开罗",
+    "continent": "非洲",
+    "lat": 29.9792,
+    "lng": 31.1342,
+    "elevation": 65,
+    "rarity": "R",
+    "biome": "desert",
+    "audioType": "wind",
+    "bestMonths": "10月—4月",
+    "tags": [
+      "千年巨石锥",
+      "撒哈拉金沙",
+      "尼罗暮霭"
+    ],
+    "tagline": "三座蜂蜜色巨石棱锥矗立撒哈拉边缘，历经四千五百载风沙不改庄严",
+    "defaultNote": "夕阳沉进沙漠地平线时，金字塔一面亮如蜂蜜暖金、一面沉入柔紫阴影，寂静中震撼人心。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        15,
+        15,
+        17,
+        20,
+        24,
+        27,
+        29,
+        29,
+        27,
+        24,
+        20,
+        17
+      ],
+      "rain": [
+        7,
+        6,
+        5,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        5,
+        6
+      ]
+    },
+    "lore": {
+      "geology": "坐落于尼罗河西岸坚固的始新世石灰岩吉萨高原之上，既避开尼罗河季节性洪泛，又为数百万吨巨石提供了稳固基岩。",
+      "architecture": "古埃及第四王朝以逾两百万块精密切割石灰岩块筑成的胡夫、卡夫拉与门卡乌拉三座金字塔，精准对齐正东西南北四方位。",
+      "travelNote": "日落前半小时前往西南侧全景沙丘，三座金字塔并列剪影在玫瑰暮天中壮丽非凡。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/giza_watercolor.webp"
+    },
+    "cardNo": 88,
+    "totalCards": 100
+  },
+  {
+    "id": "luxor",
+    "name": "埃及卢克索尼罗河帆船",
+    "enName": "Luxor Nile Felucca",
+    "country": "埃及 · 卢克索",
+    "continent": "非洲",
+    "lat": 25.6872,
+    "lng": 32.6396,
+    "elevation": 80,
+    "rarity": "R",
+    "biome": "desert",
+    "audioType": "river",
+    "bestMonths": "10月—3月",
+    "tags": [
+      "尼罗白帆",
+      "椰枣绿岸",
+      "底比斯余晖"
+    ],
+    "tagline": "三角白帆乘晚风轻滑尼罗碧水，两岸棕榈与西岸赤丘共沐金霞",
+    "defaultNote": "风吹鼓雪白三角帆，船舷轻轻拍碎金色夕阳倒影，东岸神庙石柱在远方安静闪光。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        16,
+        16,
+        19,
+        23,
+        27,
+        31,
+        34,
+        34,
+        31,
+        27,
+        23,
+        19
+      ],
+      "rain": [
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "lore": {
+      "geology": "滚滚尼罗河穿越极度干旱的撒哈拉沙漠，用每年沉积的肥沃黑泥在河岸两侧织出一道绿意盎然的椰枣绿洲生命带。",
+      "architecture": "无引擎纯靠风力航行的传统木质三桅帆船（Felucca）几千年来未曾改变优雅弧线，与岸边巨型纸莎草石柱神庙遥相呼应。",
+      "travelNote": "傍晚登上一艘白帆船随水漂流一小时，看西岸帝王谷群山渐渐染成温暖蜜橘色。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/luxor_watercolor.webp"
+    },
+    "cardNo": 89,
+    "totalCards": 100
+  },
+  {
+    "id": "sossusvlei",
+    "name": "纳米比亚死亡谷红沙丘",
+    "enName": "Deadvlei Sossusvlei",
+    "country": "纳米比亚 · 纳库鲁夫",
+    "continent": "非洲",
+    "lat": -24.759,
+    "lng": 15.2923,
+    "elevation": 620,
+    "rarity": "R",
+    "biome": "desert",
+    "audioType": "wind",
+    "bestMonths": "5月—10月",
+    "tags": [
+      "橘红巨沙丘",
+      "干涸白盐盆",
+      "千年枯树"
+    ],
+    "tagline": "炽烈橘红沙丘如火浪般高耸天际，苍白粘土盆地静立九百年枯木",
+    "defaultNote": "纯白龟裂大地、漆黑枯树枝桠、燃烧的橘红沙山与钴蓝晴空，碰撞出超现实的极致构图。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        26,
+        26,
+        24,
+        21,
+        18,
+        16,
+        14,
+        14,
+        16,
+        19,
+        22,
+        24
+      ],
+      "rain": [
+        7,
+        9,
+        10,
+        9,
+        7,
+        4,
+        2,
+        2,
+        2,
+        2,
+        2,
+        4
+      ]
+    },
+    "lore": {
+      "geology": "地球最古老沙漠纳米布的巨型星形沙丘因富含氧化铁呈炽烈杏红色，数百年前流沙阻断河水使粘土盐盆干涸，极端干燥令骆驼刺古树历经九百年不腐。",
+      "architecture": "荒原深处不著一瓦，唯由风与时间亲手雕塑出如刀锋般锐利的沙脊曲线与雕塑般的枯木剪影。",
+      "travelNote": "日出后不久一半沙丘沐浴亮橙朝阳、一半仍处深蓝阴影中，明暗对比最为震撼。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/sossusvlei_watercolor.webp"
+    },
+    "cardNo": 90,
+    "totalCards": 100
+  },
+  {
+    "id": "serengeti",
+    "name": "坦桑尼亚塞伦盖蒂金合欢",
+    "enName": "Serengeti Acacia Dawn",
+    "country": "坦桑尼亚 · 塞伦盖蒂",
+    "continent": "非洲",
+    "lat": -2.3333,
+    "lng": 34.8333,
+    "elevation": 1500,
+    "rarity": "R",
+    "biome": "desert",
+    "audioType": "wind",
+    "bestMonths": "6月—10月 · 1月—2月",
+    "tags": [
+      "伞形金合欢",
+      "金色稀树原",
+      "东非破晓"
+    ],
+    "tagline": "一轮暖日跃出无边金色草原，孤傲金合欢树影守望大地生生不息",
+    "defaultNote": "清凉晨风掠过齐腰高的金草，几只长颈鹿的优雅剪影从粉橘色朝霞里缓缓走过。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        24,
+        24,
+        23,
+        22,
+        21,
+        21,
+        20,
+        20,
+        21,
+        22,
+        23,
+        23
+      ],
+      "rain": [
+        76,
+        105,
+        126,
+        134,
+        126,
+        105,
+        76,
+        47,
+        26,
+        18,
+        26,
+        47
+      ]
+    },
+    "lore": {
+      "geology": "东非大裂谷西缘辽阔平坦的高原火山灰台地，季节性南北推移的雨季孕育出地球上最壮阔的热带稀树草原与野生动物大迁徙。",
+      "architecture": "点缀草原的帆布帐篷营地轻盈可逆、零混凝土介入，以柔和沙色帆布安静融入无垠原野。",
+      "travelNote": "黎明六点草原微凉，柔和金光铺满无尽草海，每一帧都充满生机与诗意。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/serengeti_watercolor.webp"
+    },
+    "cardNo": 91,
+    "totalCards": 100
+  },
+  {
+    "id": "kilimanjaro",
+    "name": "乞力马扎罗雪冠草原",
+    "enName": "Mount Kilimanjaro Snow",
+    "country": "坦桑尼亚 · 乞力马扎罗",
+    "continent": "非洲",
+    "lat": -3.0674,
+    "lng": 37.3556,
+    "elevation": 5895,
+    "rarity": "R",
+    "biome": "polar",
+    "audioType": "wind",
+    "bestMonths": "1月—3月 · 6月—10月",
+    "tags": [
+      "赤道雪峰",
+      "非洲屋脊",
+      "稀树云海"
+    ],
+    "tagline": "赤道云端高悬皑皑冰川雪冠，俯瞰脚下无垠东非金色原野",
+    "defaultNote": "清晨云层刚巧散开，雪白浑厚的山顶宛如浮在赤道晴空上的洁白云殿，宁静而雄浑。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        19,
+        19,
+        18,
+        17,
+        15,
+        14,
+        13,
+        13,
+        14,
+        15,
+        17,
+        18
+      ],
+      "rain": [
+        72,
+        105,
+        128,
+        137,
+        128,
+        105,
+        72,
+        40,
+        16,
+        7,
+        16,
+        39
+      ]
+    },
+    "lore": {
+      "geology": "东非大裂谷边缘拔地而起的巨型休眠复式火山，也是世界最高独立山峰；从热带稀树草原直攀极地冰川，浓缩了地球全部气候带。",
+      "architecture": "山麓咖啡种植园与查加族质朴木泥草屋隐匿在茂盛香蕉林间，山脊高处仅留简洁木质登山石屋。",
+      "travelNote": "清晨七点前云雾尚未聚拢峰顶，在草原远眺赤道雪峰倒影最清晰澄澈。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/kilimanjaro_watercolor.webp"
+    },
+    "cardNo": 92,
+    "totalCards": 100
+  },
+  {
+    "id": "victoriafalls",
+    "name": "维多利亚大瀑布彩虹",
+    "enName": "Victoria Falls Rainbow",
+    "country": "津巴布韦/赞比亚",
+    "continent": "非洲",
+    "lat": -17.9243,
+    "lng": 25.8572,
+    "elevation": 885,
+    "rarity": "R",
+    "biome": "forest",
+    "audioType": "river",
+    "bestMonths": "2月—5月（丰水）· 8月—10月",
+    "tags": [
+      "雷鸣烟雾",
+      "双道彩虹",
+      "玄武峡谷"
+    ],
+    "tagline": "千米宽大河化作雷鸣烟雾飞坠峡谷，晴阳织出明艳双虹拱门",
+    "defaultNote": "还未靠近便听见低沉水雷声，漫天水雾化作清凉细雨洒满脸颊，一抬头便是双道霓虹。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        27,
+        27,
+        25,
+        23,
+        21,
+        18,
+        17,
+        17,
+        19,
+        21,
+        23,
+        26
+      ],
+      "rain": [
+        140,
+        129,
+        99,
+        58,
+        17,
+        2,
+        2,
+        2,
+        17,
+        58,
+        99,
+        129
+      ]
+    },
+    "lore": {
+      "geology": "赞比西河流经宽阔玄武岩高原时，整条大河垂直倾泻入宽仅数十米的狭窄Z字形断裂峡谷，水雾冲天数百米被当地称为“雷鸣之烟”。",
+      "architecture": "百年历史的维多利亚瀑布单孔钢拱大桥飞架下游幽深峡谷，与周遭原始常绿雨林相映成趣。",
+      "travelNote": "上午九点至十一点日光穿透漫天水雾，几乎每步观景台都能邂逅绚烂全弧彩虹。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/victoriafalls_watercolor.webp"
+    },
+    "cardNo": 93,
+    "totalCards": 100
+  },
+  {
+    "id": "capetown",
+    "name": "南非开普敦桌山云瀑",
+    "enName": "Table Mountain Cape Town",
+    "country": "南非 · 西开普",
+    "continent": "非洲",
+    "lat": -33.9628,
+    "lng": 18.4098,
+    "elevation": 1085,
+    "rarity": "R",
+    "biome": "coast",
+    "audioType": "ocean",
+    "bestMonths": "11月—4月",
+    "tags": [
+      "平顶巨崖",
+      "白色桌布云",
+      "彩虹海滩屋"
+    ],
+    "tagline": "如雪白桌布般的云瀑轻漫平顶巨崖，山脚碧海映出彩虹木屋",
+    "defaultNote": "暖湿海风翻过平直山顶凝结成丝绸般的白色云瀑，山海之间满是明媚清朗的南半球阳光。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        22,
+        22,
+        20,
+        18,
+        16,
+        13,
+        12,
+        12,
+        14,
+        16,
+        18,
+        21
+      ],
+      "rain": [
+        9,
+        24,
+        45,
+        66,
+        81,
+        87,
+        81,
+        66,
+        45,
+        24,
+        9,
+        3
+      ]
+    },
+    "lore": {
+      "geology": "古老奥陶纪水平石英砂岩经数亿年抬升与侵蚀形成长达三公里的刀削平顶山体；东南季风爬坡降温常在山巅铺出轻盈飘逸的“桌布云”。",
+      "architecture": "山脚波卡普彩色街区与圣詹姆斯海滩一字排开的明艳红黄蓝木质更衣小屋，以鲜活色彩点亮蔚蓝大西洋岸线。",
+      "travelNote": "晴朗微风午后在海湾远望桌山挂云，一边是大西洋白浪，一边是巍峨石壁。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/capetown_watercolor.webp"
+    },
+    "cardNo": 94,
+    "totalCards": 100
+  },
+  {
+    "id": "madagascar_baobab",
+    "name": "马达加斯加猴面包树大道",
+    "enName": "Avenue of the Baobabs",
+    "country": "马达加斯加 · 穆龙达瓦",
+    "continent": "非洲",
+    "lat": -20.2509,
+    "lng": 44.4184,
+    "elevation": 28,
+    "rarity": "R",
+    "biome": "desert",
+    "audioType": "wind",
+    "bestMonths": "5月—10月",
+    "tags": [
+      "千年巨干",
+      "玫金晚霞",
+      "异星林道"
+    ],
+    "tagline": "数十株千年猴面包树如巨柱列阵红土道，在玫金黄昏里勾勒奇幻剪影",
+    "defaultNote": "黄昏微风安静得像童话小王子里的星球，粗壮古树举着精致树冠把晚霞揽进水洼倒影里。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        28,
+        28,
+        27,
+        26,
+        24,
+        23,
+        22,
+        22,
+        23,
+        24,
+        26,
+        27
+      ],
+      "rain": [
+        157,
+        144,
+        110,
+        62,
+        15,
+        2,
+        2,
+        2,
+        14,
+        62,
+        110,
+        144
+      ]
+    },
+    "lore": {
+      "geology": "坐落于马达加斯加西部季节性干湿交替红土平原上，这些高达三十米的特有巨型猴面包树能在粗壮木质海绵树干内储藏数万升雨水度过漫长旱季。",
+      "architecture": "大道两侧几乎没有高大建筑，唯有简洁红土小径与低矮棕榈叶棚屋把全部天空留给这片八百年活体森林纪念碑。",
+      "travelNote": "日落前后二十分钟天空由金橘化为玫紫，路边雨季积水能映出双倍奇幻的树影。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/madagascar_baobab_watercolor.webp"
+    },
+    "cardNo": 95,
+    "totalCards": 100
+  },
+  {
+    "id": "uluru",
+    "name": "澳大利亚乌鲁鲁红岩",
+    "enName": "Uluru Red Centre",
+    "country": "澳大利亚 · 北领地",
+    "continent": "大洋洲",
+    "lat": -25.3444,
+    "lng": 131.0369,
+    "elevation": 863,
+    "rarity": "R",
+    "biome": "desert",
+    "audioType": "wind",
+    "bestMonths": "5月—9月",
+    "tags": [
+      "赤红巨石",
+      "荒漠之心",
+      "渐变霞光"
+    ],
+    "tagline": "巨型赭红独石安静卧于澳洲红土中心，随暮光燃出七重绯红",
+    "defaultNote": "夕阳西沉的短短一刻钟里，整块巨岩从明橙、绯红渐变为深紫，荒漠静得能听见心跳。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        30,
+        30,
+        27,
+        23,
+        19,
+        15,
+        12,
+        12,
+        15,
+        19,
+        23,
+        27
+      ],
+      "rain": [
+        46,
+        43,
+        35,
+        24,
+        13,
+        5,
+        2,
+        5,
+        13,
+        24,
+        35,
+        43
+      ]
+    },
+    "lore": {
+      "geology": "露出地面三百四十余米、深埋地下数公里的巨型前寒武纪长石砂岩整体岩块，表面铁矿物氧化使其在阳光下流转出如火焰般的红赭色阶。",
+      "architecture": "阿南古原住民神圣圣地周边不设高层建筑，仅于远处低伏沙丘中藏有轻盈帆布遮阳亭与观星平台，尊重广袤红土天际。",
+      "travelNote": "黄昏站在日落观景沙丘静观巨岩变色，随后仰望南十字星在无污染荒漠夜空升起。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/uluru_watercolor.webp"
+    },
+    "cardNo": 96,
+    "totalCards": 100
+  },
+  {
+    "id": "twelveapostles",
+    "name": "大洋路十二门徒岩",
+    "enName": "Twelve Apostles Australia",
+    "country": "澳大利亚 · 维多利亚",
+    "continent": "大洋洲",
+    "lat": -38.6659,
+    "lng": 143.1051,
+    "elevation": 45,
+    "rarity": "R",
+    "biome": "coast",
+    "audioType": "ocean",
+    "bestMonths": "11月—4月",
+    "tags": [
+      "海蚀巨柱",
+      "南大洋白浪",
+      "金褐崖壁"
+    ],
+    "tagline": "蜜金石灰石柱傲立南大洋雪白狂涛，诉说海与崖千万年的对话",
+    "defaultNote": "海风呼啸着卷起雪白浪花，夕阳给每一座海蚀石柱镶上耀眼金边，壮阔又带着一丝沧桑。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        18,
+        18,
+        17,
+        15,
+        13,
+        11,
+        10,
+        10,
+        11,
+        13,
+        15,
+        17
+      ],
+      "rain": [
+        43,
+        46,
+        56,
+        68,
+        81,
+        90,
+        93,
+        90,
+        81,
+        68,
+        56,
+        46
+      ]
+    },
+    "lore": {
+      "geology": "柔软海洋沉积石灰岩峭壁在南大洋强劲涌浪常年撞击下形成海蚀洞、海蚀拱，拱顶坍塌后便孤立成一座座巍峨矗立海面的石灰岩石柱。",
+      "architecture": "崖顶沿海岸草坡蜿蜒着低矮防风木护栏步道，让每一位自驾旅人都能无遮挡俯瞰壮美南大洋弧线。",
+      "travelNote": "午后斜阳最能点亮崖壁与石柱温润的蜂蜜金色，海雾升腾时更显宏大戏剧感。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/twelveapostles_watercolor.webp"
+    },
+    "cardNo": 97,
+    "totalCards": 100
+  },
+  {
+    "id": "tekapo",
+    "name": "新西兰蒂卡波好牧羊人教堂",
+    "enName": "Lake Tekapo New Zealand",
+    "country": "新西兰 · 坎特伯雷",
+    "continent": "大洋洲",
+    "lat": -44.0033,
+    "lng": 170.4825,
+    "elevation": 710,
+    "rarity": "R",
+    "biome": "forest",
+    "audioType": "wind",
+    "bestMonths": "11月下旬—12月（鲁冰花）· 3月—5月",
+    "tags": [
+      "牛奶蓝冰湖",
+      "石砌小教堂",
+      "紫粉鲁冰花"
+    ],
+    "tagline": "粗犷灰石小教堂静立乳蓝冰湖畔，漫岸紫粉鲁冰花映雪山晴空",
+    "defaultNote": "春末湖岸开满层层叠叠的紫粉鲁冰花，奶蓝色湖水尽头雪山皑皑，夜晚更是暗夜星海圣地。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        16,
+        16,
+        14,
+        11,
+        7,
+        4,
+        2,
+        2,
+        4,
+        7,
+        11,
+        14
+      ],
+      "rain": [
+        44,
+        52,
+        60,
+        66,
+        68,
+        66,
+        60,
+        52,
+        44,
+        38,
+        36,
+        38
+      ]
+    },
+    "lore": {
+      "geology": "南阿尔卑斯冰川融水挟带极细冰川岩粉注入麦肯齐盆地，在阳光散射下呈现柔和的牛奶松石蓝色，且干燥高旷气候成就全球顶级暗夜星空保护区。",
+      "architecture": "1935年就地取材天然冰碛卵石与粗凿灰石砌成的好牧羊人小教堂，祭坛后方正对雪山与蓝湖的大扇景窗将自然直接纳入画框。",
+      "travelNote": "十一月底至十二月中旬鲁冰花海最盛，清晨柔光中花色、奶蓝湖与雪峰交织如画。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/tekapo_watercolor.webp"
+    },
+    "cardNo": 98,
+    "totalCards": 100
+  },
+  {
+    "id": "borabora",
+    "name": "大溪地波拉波拉泻湖",
+    "enName": "Bora Bora Mount Otemanu",
+    "country": "法属波利尼西亚 · 社会群岛",
+    "continent": "大洋洲",
+    "lat": -16.5004,
+    "lng": -151.7415,
+    "elevation": 727,
+    "rarity": "R",
+    "biome": "ocean",
+    "audioType": "ocean",
+    "bestMonths": "5月—10月",
+    "tags": [
+      "碧玉火山峰",
+      "七彩珊瑚海",
+      "南太平洋天堂"
+    ],
+    "tagline": "苍翠奥特马努火山拔起七彩泻湖，白沙椰影温柔拥抱南太平洋",
+    "defaultNote": "阳光照在浅浅珊瑚礁盘上，海水从透明薄荷绿一路渐变到深邃宝石蓝，仿佛失落人间的伊甸。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        29,
+        29,
+        28,
+        27,
+        26,
+        26,
+        25,
+        25,
+        26,
+        27,
+        28,
+        28
+      ],
+      "rain": [
+        247,
+        236,
+        205,
+        162,
+        120,
+        88,
+        77,
+        88,
+        119,
+        162,
+        205,
+        236
+      ]
+    },
+    "lore": {
+      "geology": "熄灭火山锥周缘发育出近乎闭合的环状外堡礁，护卫出一片风平浪静、水深由半米渐落至深蓝海沟的绝世多层次珊瑚泻湖。",
+      "architecture": "波利尼西亚经典棕榈茅草水上屋顺细长沙洲舒展，开放式露台与浅水扶梯让人一推门便投入温暖碧海。",
+      "travelNote": "旱季晴朗上午十点前后阳光充足，泻湖的七重蓝绿色阶展现得最为淋漓尽致。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/borabora_watercolor.webp"
+    },
+    "cardNo": 99,
+    "totalCards": 100
+  },
+  {
+    "id": "ilulissat",
+    "name": "格陵兰伊卢利萨特冰湾",
+    "enName": "Ilulissat Icefjord Greenland",
+    "country": "格陵兰 · 阿万纳塔",
+    "continent": "北美洲",
+    "lat": 69.2198,
+    "lng": -51.0986,
+    "elevation": 24,
+    "rarity": "R",
+    "biome": "polar",
+    "audioType": "ocean",
+    "bestMonths": "6月—9月",
+    "tags": [
+      "巨型冰山群",
+      "极昼金海",
+      "彩木极地镇"
+    ],
+    "tagline": "如白色大教堂般的冰山漂满极昼金海，彩色木屋静守北极圈岸",
+    "defaultNote": "午夜阳光贴着海面滑行，几十米高的万年冰山在柔粉色海波间缓缓移动，壮阔得令人屏息。",
+    "climate": {
+      "months": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "temp": [
+        -15,
+        -15,
+        -12,
+        -7,
+        -1,
+        4,
+        7,
+        7,
+        4,
+        -1,
+        -7,
+        -12
+      ],
+      "rain": [
+        12,
+        10,
+        12,
+        17,
+        24,
+        31,
+        36,
+        38,
+        36,
+        31,
+        24,
+        17
+      ]
+    },
+    "lore": {
+      "geology": "北半球流速最快的雅各布港冰川每日向海湾崩解数千万吨万年冰盖，巨型冰山搁浅在浅水冰碛槛上，形成密如雪白雕塑群的冰山奇景。",
+      "architecture": "因纽特沿海小镇依花岗岩丘陵错落建造明红、姜黄、钴蓝与翠绿尖顶木屋，在冰雪与雾霭中洋溢温暖生命力。",
+      "travelNote": "夏季午夜阳光持续数小时，海面与冰山同时浮现蜜金与淡粉光晕，宛若极地梦境。"
+    },
+    "packId": "global",
+    "hasMultiStyle": false,
+    "artworks": {
+      "watercolor": "/artworks/cards/ilulissat_watercolor.webp"
+    },
+    "cardNo": 100,
+    "totalCards": 100
+  }
+]

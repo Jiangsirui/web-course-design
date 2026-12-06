@@ -342,51 +342,51 @@ export const BIOME_FALLBACKS = {
   ocean: {
     label: '深海大洋 · 洋流海域',
     biomeTitle: '蔚蓝大洋与深海洋流生态',
-    artwork: '/artworks/biomes/ocean.webp',
+    artwork: '/artworks/reef_watercolor.webp',
     audioType: 'ocean',
     tags: ['大洋环流', '深海海盆', '海洋微气候'],
     geology: '这片海域远离大陆架喧嚣，表层暖流与深层冷流在此缓慢交换热量与养分，调节着整颗星球的呼吸节律与季风降水。',
     architecture: '茫茫海面上虽无常住城镇，却承载着远洋科考船与古老航海星图的航迹；洋面波纹在晨昏阳光下呈现出如丝绸般流动的层次。',
-    travelNote: '点击大洋深处同样是一场温柔的探索——试试向附近岛屿滑去，或者在右上角点击「随心飞跃」前往下一处未知秘境。'
+    travelNote: '点击大洋深处同样是一场温柔的探索——试试向附近岛屿滑去，或拨动底部表冠追一场海面日落。'
   },
   polar: {
     label: '极地冰原 · 苔原奇观',
     biomeTitle: '冰川冻土与极光天幕',
-    artwork: '/artworks/biomes/polar.webp',
+    artwork: '/artworks/iceland_watercolor.webp',
     audioType: 'wind',
     tags: ['冰盖苔原', '极昼极夜', '极光穹顶'],
     geology: '高纬度地区漫长的冬季使积雪层层压实成致密冰川，冰川反射了绝大多数太阳辐射，也保存着地球数十万年来最纯净的古气候气泡记忆。',
-    architecture: '极地边缘居民点与科考站通常采用防风抬升架空结构、三层保温木质或彩色铝镁板小屋，以鲜明暖色在银白雪原中标识出温暖港湾。',
+    architecture: '极地边缘居民点与科考站通常采用防风抬升架空结构与暖色小屋，在银白雪原中标识出温暖港湾。',
     travelNote: '在无边冰雪的静谧里，哪怕一盏窗边微光都像灯塔一样给人带来安宁。'
   },
   desert: {
     label: '广袤沙海 · 绿洲戈壁',
     biomeTitle: '风成沙丘与绿洲生境',
-    artwork: '/artworks/biomes/desert.webp',
+    artwork: '/artworks/morocco_watercolor.webp',
     audioType: 'wind',
     tags: ['新月沙丘', '地下暗泉', '夯土拱屋'],
-    geology: '信风日复一日搬运细沙，堆叠出线条宛如雕塑般优美的新月形沙丘与风蚀雅丹；山麓雪水渗入地下砂砾层，在低洼处涌现出一片片生机勃勃的绿洲。',
-    architecture: '干旱区传统建筑多就地取用泥砖、夯土与椰枣木梁，厚重墙体配合内庭院水池与高侧风塔（Badgir），在热浪中营造出阴凉静谧的微气候。',
+    geology: '信风日复一日搬运细沙，堆叠出线条宛如雕塑般优美的新月形沙丘；山麓雪水渗入砂砾层，在低洼处涌现出生机勃勃的绿洲。',
+    architecture: '干旱区传统建筑多就地取用泥砖、夯土与椰枣木梁，厚重墙体配合内庭院水池，在热浪中营造出阴凉静谧的微气候。',
     travelNote: '沙海最美的时刻在日落前半小时，沙脊一侧亮如暖金，另一侧渐渐沉入温柔的紫罗兰阴影。'
   },
   forest: {
     label: '高山林谷 · 苍翠山原',
     biomeTitle: '山地森林与溪谷地貌',
-    artwork: '/artworks/biomes/forest.webp',
+    artwork: '/artworks/lauterbrunnen_watercolor.webp',
     audioType: 'wind',
     tags: ['山地河谷', '云杉林海', '石桥木屋'],
     geology: '板块挤压隆起的褶皱山系与丰沛地形雨共同孕育出层峦叠翠的山地森林，林下厚实腐殖土像天然海绵般蓄养出清冽长流的山间溪涧。',
-    architecture: '山谷聚落常顺等高线错落排布，以原木榫卯屋架与石砌地基抵御山风湿气，烟囱升起的炊烟让整座森林多了一份人间烟火气。',
+    architecture: '山谷聚落顺等高线错落排布，以原木屋架与石砌地基抵御山风湿气，炊烟让整座森林多了一份人间烟火气。',
     travelNote: '深呼吸一口虚拟的山间松林空气，听着风穿过树梢的沙沙声，让思绪慢下来。'
   },
   coast: {
     label: '海岛岸线 · 温暖港湾',
     biomeTitle: '海蚀峭壁与海湾聚落',
-    artwork: '/artworks/biomes/coast.webp',
+    artwork: '/artworks/santorini_watercolor.webp',
     audioType: 'ocean',
     tags: ['海蚀崖壁', '白塔海湾', '渔港微风'],
     geology: '海浪日夜冲刷着海岸基岩，切出曲折的海湾、海蚀洞与月牙形细沙海滩，海陆热力差异造就了昼夜交替吹拂的凉爽海陆风。',
-    architecture: '沿海村镇常围绕避风港湾扇形展开，标志性的纯白航海灯塔、防波堤石阶和朝海露台构成了最经典的滨海人文轮廓。',
+    architecture: '沿海村镇围绕避风港湾扇形展开，标志性的纯白灯塔、防波堤石阶和朝海露台构成了最经典的滨海人文轮廓。',
     travelNote: '海岸线永远是陆地向大海递出的一封温柔情书。'
   }
 }

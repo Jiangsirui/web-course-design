@@ -16,6 +16,9 @@ target/
 *.rar
 hs_err_pid*
 replay_pid*
+*.mv.db
+*.lock.db
+*.trace.db
 
 # ========================
 # Frontend (Vue 3 / Vite / Node.js)

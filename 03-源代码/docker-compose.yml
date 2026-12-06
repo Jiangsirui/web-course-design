@@ -1,0 +1,50 @@
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: wandersphere-mysql
+    environment:
+      MYSQL_DATABASE: wandersphere
+      MYSQL_ROOT_PASSWORD: ${WS_DB_PASS:-root123456}
+      TZ: Asia/Shanghai
+    ports:
+      - "3306:3306"
+    volumes:
+      - ws_mysql_data:/var/lib/mysql
+    command: --character-set-server=utf8mb4 --collation-server=utf8mb4_unicode_ci
+
+  redis:
+    image: redis:7.2-alpine
+    container_name: wandersphere-redis
+    ports:
+      - "6379:6379"
+
+  backend:
+    build: ./wandersphere-backend
+    container_name: wandersphere-backend
+    depends_on:
+      - mysql
+      - redis
+    environment:
+      SPRING_PROFILES_ACTIVE: mysql
+      WS_DB_HOST: mysql
+      WS_DB_PASS: ${WS_DB_PASS:-root123456}
+      WS_REDIS_HOST: redis
+      WS_AI_BASE_URL: ${WS_AI_BASE_URL:-https://api.deepseek.com/v1}
+      WS_AI_API_KEY: ${WS_AI_API_KEY:-}
+      WS_AI_MODEL: ${WS_AI_MODEL:-deepseek-chat}
+    ports:
+      - "8080:8080"
+
+  nginx:
+    image: nginx:1.27-alpine
+    container_name: wandersphere-nginx
+    depends_on:
+      - backend
+    ports:
+      - "80:80"
+    volumes:
+      - ./wandersphere-frontend/dist:/usr/share/nginx/html:ro
+      - ./wandersphere-backend/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+
+volumes:
+  ws_mysql_data:

@@ -1,4 +1,5 @@
 import { BIOME_FALLBACKS, LANDMARKS, classifyOceanOrRegion } from '../data/landmarks'
+import { api } from '../api/client'
 
 const CACHE_KEY = 'wandersphere_geo_cache_v1'
 const memoryCache = new Map()
@@ -198,6 +199,33 @@ export async function resolveCoordinate(lat, lng, explicitLandmark = null) {
   const targetLat = landmark ? landmark.lat : Number(lat.toFixed(4))
   const targetLng = landmark ? landmark.lng : Number(lng.toFixed(4))
   const key = landmark ? `lm:${landmark.id}` : `grid:${gridKey(targetLat, targetLng)}`
+
+  // 1. Prefer Spring Boot 3 backend (/api/explore/resolve -> 5km Redis grid cache + real placeId for SSE/Postcards!)
+  try {
+    const serverPlace = await api.resolveCoordinate({
+      lat: targetLat,
+      lng: targetLng,
+      landmarkCode: landmark?.id || null
+    })
+    if (serverPlace && serverPlace.placeId) {
+      const merged = {
+        ...(landmark || {}),
+        ...serverPlace,
+        id: serverPlace.landmarkCode || landmark?.id || serverPlace.id,
+        placeId: serverPlace.placeId,
+        liveTemp: serverPlace.liveTemp ?? serverPlace.weather?.temp ?? 18,
+        weatherText: serverPlace.weatherText ?? serverPlace.weather?.text ?? '晴间微云',
+        windSpeed: serverPlace.windSpeed ?? serverPlace.weather?.windSpeed ?? 9,
+        localTime: serverPlace.localTime ?? serverPlace.weather?.localTime ?? '--:--',
+        _fetchedAt: Date.now()
+      }
+      memoryCache.set(key, merged)
+      persistCache()
+      return merged
+    }
+  } catch {
+    // Graceful fallback to direct client-side geo resolution if backend is temporarily offline
+  }
 
   const cached = memoryCache.get(key)
   const now = Date.now()

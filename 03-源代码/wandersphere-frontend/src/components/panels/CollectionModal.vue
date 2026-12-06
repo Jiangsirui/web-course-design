@@ -4,17 +4,65 @@
       <div class="collection-modal glass-panel">
         <div class="modal-header">
           <div>
-            <h2>✦ 星球风物图鉴</h2>
+            <h2>✦ 足迹星球与百处图鉴</h2>
             <p class="modal-sub">
-              已解锁 <strong>{{ unlockedFlagshipCount }} / {{ landmarks.length }}</strong>
-              · SSR <strong>{{ unlockedByTier.SSR }} / {{ tierTotals.SSR }}</strong>
-              · SR <strong>{{ unlockedByTier.SR }} / {{ tierTotals.SR }}</strong>
-              · R <strong>{{ unlockedByTier.R }} / {{ tierTotals.R }}</strong>
+              已点亮 <strong>{{ footprints.length }}</strong> 处坐标
+              · 精选收录 <strong>{{ unlockedFlagshipCount }} / {{ landmarks.length }}</strong>
+              · 覆盖 <strong>{{ continentCount }}</strong> 大洲
             </p>
           </div>
-          <button class="close-btn" type="button" @click="emit('close')">✕</button>
+          <div class="mh-right">
+            <div class="mh-seg">
+              <button type="button" class="mh-seg-btn" :class="{ active: modalTab === 'stats' }" @click="modalTab = 'stats'">足迹统计</button>
+              <button type="button" class="mh-seg-btn" :class="{ active: modalTab === 'atlas' }" @click="modalTab = 'atlas'">风物图鉴</button>
+            </div>
+            <button class="close-btn" type="button" @click="emit('close')">✕</button>
+          </div>
         </div>
 
+        <!-- TAB A: Footprints Continent Analytics (ECharts) -->
+        <div v-if="modalTab === 'stats'" class="stats-view soft-scroll">
+          <div class="sv-kpis">
+            <div class="sv-kpi">
+              <span>已点亮总坐标</span>
+              <strong class="mono">{{ footprints.length }}</strong>
+            </div>
+            <div class="sv-kpi">
+              <span>已覆盖大洲</span>
+              <strong class="mono">{{ continentCount }} / 7</strong>
+            </div>
+            <div class="sv-kpi">
+              <span>传世 SSR / 银辉 SR</span>
+              <strong class="mono">{{ unlockedByTier.SSR }} / {{ unlockedByTier.SR }}</strong>
+            </div>
+          </div>
+
+          <div class="sv-chart-card">
+            <div class="sv-card-title">个人足迹大洲分布</div>
+            <div ref="continentChartRef" class="sv-chart"></div>
+          </div>
+
+          <div class="sv-recent">
+            <div class="sv-card-title">已点亮坐标清单（点击直达）</div>
+            <div v-if="footprints.length === 0" class="empty-state">尚未点亮足迹，回到地球点击任意地标即可点亮微光。</div>
+            <div v-else class="sv-chips">
+              <button
+                v-for="fp in footprints"
+                :key="fp.id"
+                type="button"
+                class="sv-place-chip"
+                @click="flyFromFootprint(fp)"
+              >
+                <span class="sv-dot"></span>
+                <span>{{ fp.name }}</span>
+                <small>{{ fp.continent || fp.country }}</small>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB B: Progressive 100-Card Collector Atlas -->
+        <template v-else>
         <div class="filter-toolbar">
           <div class="filter-tabs">
             <button
@@ -45,8 +93,8 @@
           暂无匹配的风物卡牌，试试切换筛选条件或继续开启卡包吧。
         </div>
 
-        <div v-else class="cards-grid soft-scroll">
-          <div v-for="lm in filteredLandmarks" :key="lm.id" class="grid-slot">
+        <div v-else class="cards-grid soft-scroll" @scroll="onGridScroll">
+          <div v-for="lm in displayedLandmarks" :key="lm.id" class="grid-slot">
             <div v-if="isUnlocked(lm.id)" class="unlocked-wrap">
               <HoloRegionCard
                 :place="lm"
@@ -55,8 +103,11 @@
                 :note="notesMap[lm.id] || ''"
                 @card-click="flyFromCollection(lm)"
               />
-              <button class="slot-fly-btn" type="button" @click="flyFromCollection(lm)">
-                飞往此地 ↗
+              <button class="glass-btn btn-sm slot-fly-btn" type="button" @click="flyFromCollection(lm)">
+                <span>飞往此地</span>
+                <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M7 17L17 7M9 7h8v8" />
+                </svg>
               </button>
             </div>
 
@@ -68,19 +119,27 @@
               <div class="locked-icon">{{ lm.rarity === 'SSR' ? '✧' : lm.rarity === 'SR' ? '✦' : '◇' }}</div>
               <div class="locked-name">{{ lm.name }}</div>
               <div class="locked-region">{{ lm.country }}</div>
-              <button class="glass-btn mini-explore-btn" type="button" @click="flyFromCollection(lm)">
-                前往探索
+              <button class="glass-btn btn-sm mini-explore-btn" type="button" @click="flyFromCollection(lm)">
+                <span>探索</span>
               </button>
             </div>
           </div>
+
+          <div v-if="hasMoreCards" class="grid-load-more">
+            <button class="glass-btn btn-sm" type="button" @click="loadMoreCards">
+              <span>加载更多（剩余 {{ filteredLandmarks.length - displayedLandmarks.length }} 张）</span>
+            </button>
+          </div>
         </div>
+        </template>
       </div>
     </div>
   </Transition>
 </template>
 
 <script setup>
-import { computed, ref } from 'vue'
+import { computed, nextTick, onUnmounted, ref, watch } from 'vue'
+import * as echarts from 'echarts'
 import { LANDMARKS } from '../../data/landmarks'
 import HoloRegionCard from '../gacha/HoloRegionCard.vue'
 
@@ -94,8 +153,77 @@ const props = defineProps({
 const emit = defineEmits(['close', 'fly-to-place'])
 
 const landmarks = LANDMARKS
+const modalTab = ref('stats')
 const activeFilter = ref('ALL')
 const searchQuery = ref('')
+const PAGE_STEP = 12
+const visibleLimit = ref(PAGE_STEP)
+const continentChartRef = ref(null)
+let chartInst = null
+
+const CONTINENT_LIST = ['亚洲', '欧洲', '北美洲', '南美洲', '非洲', '大洋洲', '南极洲']
+
+const continentBreakdown = computed(() => {
+  const counts = Object.fromEntries(CONTINENT_LIST.map((c) => [c, 0]))
+  props.footprints.forEach((fp) => {
+    const c = fp.continent || landmarks.find((l) => l.id === fp.id)?.continent || '亚洲'
+    if (counts[c] !== undefined) counts[c]++
+  })
+  return counts
+})
+
+const continentCount = computed(() => Object.values(continentBreakdown.value).filter((v) => v > 0).length)
+
+function renderContinentChart() {
+  if (!continentChartRef.value || !props.visible || modalTab.value !== 'stats') return
+  if (!chartInst) chartInst = echarts.init(continentChartRef.value)
+  const counts = continentBreakdown.value
+  chartInst.setOption({
+    tooltip: { trigger: 'axis', axisPointer: { type: 'shadow' } },
+    grid: { left: 56, right: 24, top: 12, bottom: 24 },
+    xAxis: { type: 'value', minInterval: 1, splitLine: { lineStyle: { type: 'dashed', color: 'rgba(128,120,108,0.16)' } }, axisLabel: { fontSize: 11, color: '#7d786f' } },
+    yAxis: { type: 'category', data: CONTINENT_LIST, axisTick: { show: false }, axisLabel: { fontSize: 12, color: '#524e47' } },
+    series: [
+      {
+        name: '已点亮坐标',
+        type: 'bar',
+        barWidth: '52%',
+        data: CONTINENT_LIST.map((c) => counts[c]),
+        itemStyle: {
+          borderRadius: [0, 8, 8, 0],
+          color: new echarts.graphic.LinearGradient(0, 0, 1, 0, [
+            { offset: 0, color: '#c9933c' },
+            { offset: 1, color: '#ebd08a' }
+          ])
+        }
+      }
+    ]
+  })
+}
+
+watch([() => props.visible, modalTab, () => props.footprints.length], async () => {
+  if (props.visible && modalTab.value === 'stats') {
+    await nextTick()
+    renderContinentChart()
+  } else if (chartInst) {
+    chartInst.dispose()
+    chartInst = null
+  }
+})
+
+function flyFromFootprint(fp) {
+  const lm = landmarks.find((l) => l.id === fp.id)
+  emit('fly-to-place', lm || fp)
+  emit('close')
+}
+
+onUnmounted(() => {
+  chartInst?.dispose()
+})
+
+watch([activeFilter, searchQuery, () => props.visible], () => {
+  visibleLimit.value = PAGE_STEP
+})
 
 const unlockedIds = computed(() => new Set(props.footprints.map((f) => f.id)))
 const unlockedFlagshipCount = computed(() => landmarks.filter((l) => unlockedIds.value.has(l.id)).length)
@@ -138,6 +266,21 @@ const filteredLandmarks = computed(() => {
   })
 })
 
+const displayedLandmarks = computed(() => filteredLandmarks.value.slice(0, visibleLimit.value))
+const hasMoreCards = computed(() => displayedLandmarks.value.length < filteredLandmarks.value.length)
+
+function loadMoreCards() {
+  visibleLimit.value = Math.min(filteredLandmarks.value.length, visibleLimit.value + PAGE_STEP)
+}
+
+function onGridScroll(e) {
+  const el = e.target
+  if (!el || !hasMoreCards.value) return
+  if (el.scrollTop + el.clientHeight >= el.scrollHeight - 220) {
+    loadMoreCards()
+  }
+}
+
 function isUnlocked(id) {
   return unlockedIds.value.has(id)
 }
@@ -170,6 +313,132 @@ function flyFromCollection(lm) {
   display: flex;
   flex-direction: column;
   gap: 14px;
+}
+
+.mh-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.mh-seg {
+  display: flex;
+  padding: 3px;
+  border-radius: 999px;
+  background: rgba(128, 120, 108, 0.12);
+}
+
+.mh-seg-btn {
+  border: none;
+  background: transparent;
+  padding: 5px 13px;
+  border-radius: 999px;
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  cursor: pointer;
+}
+
+.mh-seg-btn.active {
+  background: var(--glass-bg-strong);
+  color: var(--text-primary);
+  font-weight: 600;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.stats-view {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.sv-kpis {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.sv-kpi {
+  padding: 16px 18px;
+  border-radius: 18px;
+  background: var(--glass-bg-strong);
+  border: 1px solid var(--glass-outline);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.sv-kpi span {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.sv-kpi strong {
+  font-size: 24px;
+  color: var(--text-primary);
+}
+
+.sv-chart-card,
+.sv-recent {
+  padding: 16px 18px;
+  border-radius: 18px;
+  background: var(--glass-bg-strong);
+  border: 1px solid var(--glass-outline);
+}
+
+.sv-card-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 10px;
+}
+
+.sv-chart {
+  width: 100%;
+  height: 220px;
+}
+
+.sv-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.sv-place-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--glass-outline);
+  background: var(--glass-bg);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 12.5px;
+  cursor: pointer;
+}
+
+.sv-place-chip:hover {
+  border-color: var(--accent-primary);
+}
+
+.sv-place-chip small {
+  color: var(--text-muted);
+  font-size: 11px;
+}
+
+.sv-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent-primary);
+}
+
+.mono {
+  font-family: var(--font-mono);
 }
 
 .modal-header {
@@ -296,24 +565,26 @@ function flyFromCollection(lm) {
   padding: 4px 6px 8px 2px;
 }
 
+.grid-load-more {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: center;
+  padding: 8px 0 4px;
+}
+
 .unlocked-wrap {
   position: relative;
 }
 
 .slot-fly-btn {
   position: absolute;
-  bottom: 13px;
-  right: 13px;
+  bottom: 12px;
+  right: 12px;
   z-index: 15;
-  border: none;
-  background: rgba(255, 255, 255, 0.90);
-  color: #1f648a;
+  height: 28px;
+  padding: 0 11px;
   font-size: 11px;
-  font-weight: 700;
-  padding: 4px 10px;
-  border-radius: 99px;
-  cursor: pointer;
-  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.16);
+  gap: 4px;
 }
 
 .locked-card {

@@ -1,0 +1,79 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: wandersphere-backend
+  profiles:
+    active: ${SPRING_PROFILES_ACTIVE:dev}
+  jackson:
+    date-format: yyyy-MM-dd HH:mm:ss
+    time-zone: Asia/Shanghai
+  sql:
+    init:
+      mode: always
+      schema-locations: classpath:sql/schema.sql
+      encoding: UTF-8
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+  global-config:
+    db-config:
+      id-type: auto
+
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+
+wandersphere:
+  jwt:
+    secret: ${WS_JWT_SECRET:WanderSphere2026JwtSecretKeyForHmacSha256SigningAtLeast32Bytes!}
+    expire-days: 7
+  cache:
+    mode: ${WS_CACHE_MODE:local}
+  ai:
+    base-url: ${WS_AI_BASE_URL:https://api.deepseek.com/v1}
+    api-key: ${WS_AI_API_KEY:}
+    model: ${WS_AI_MODEL:deepseek-chat}
+    default-daily-quota: 20
+
+---
+# 默认开发联调配置：内嵌 H2（MySQL 兼容模式）+ 本地持久化文件 + 本地缓存，零外部依赖一键启动
+spring:
+  config:
+    activate:
+      on-profile: dev
+  autoconfigure:
+    exclude:
+      - org.springframework.boot.autoconfigure.data.redis.RedisAutoConfiguration
+      - org.springframework.boot.autoconfigure.data.redis.RedisRepositoriesAutoConfiguration
+  datasource:
+    driver-class-name: org.h2.Driver
+    url: jdbc:h2:file:./data/wandersphere_dev;MODE=MySQL;DATABASE_TO_LOWER=TRUE;AUTO_SERVER=TRUE
+    username: sa
+    password:
+
+---
+# 生产/标准数据库配置：连接 MySQL 8.0 + Redis 7.2（可通过 application-local.yml 覆盖本地密码与大模型 Key）
+spring:
+  config:
+    activate:
+      on-profile: mysql
+    import: optional:classpath:application-local.yml
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://${WS_DB_HOST:127.0.0.1}:${WS_DB_PORT:3306}/${WS_DB_NAME:wandersphere}?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&useSSL=false&allowPublicKeyRetrieval=true
+    username: ${WS_DB_USER:root}
+    password: ${WS_DB_PASS:root123456}
+  data:
+    redis:
+      host: ${WS_REDIS_HOST:127.0.0.1}
+      port: ${WS_REDIS_PORT:6379}
+      password: ${WS_REDIS_PASS:}
+
+wandersphere:
+  cache:
+    mode: redis

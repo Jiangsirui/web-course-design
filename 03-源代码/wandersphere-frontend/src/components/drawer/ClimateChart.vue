@@ -21,41 +21,45 @@ function renderChart() {
   }
 
   const isNight = props.theme === 'night'
-  const textColor = isNight ? '#b5c7dc' : '#586a7d'
-  const splitLineColor = isNight ? 'rgba(180,210,245,0.12)' : 'rgba(120,148,175,0.14)'
+  const textColor = isNight ? '#9fb1c8' : '#6f6a60'
+  const splitLineColor = isNight ? 'rgba(180,210,245,0.10)' : 'rgba(60,50,36,0.08)'
 
   const option = {
+    animationDuration: 260,
+    animationEasing: 'cubicOut',
     tooltip: {
       trigger: 'axis',
-      backgroundColor: isNight ? 'rgba(20, 32, 52, 0.92)' : 'rgba(255, 255, 255, 0.94)',
-      borderColor: isNight ? 'rgba(140, 185, 235, 0.28)' : 'rgba(45, 114, 152, 0.18)',
-      textStyle: { color: isNight ? '#eef4fc' : '#1a2430', fontSize: 12 }
+      backgroundColor: isNight ? 'rgba(18, 26, 40, 0.94)' : 'rgba(255, 253, 248, 0.96)',
+      borderColor: isNight ? 'rgba(160, 198, 245, 0.22)' : 'rgba(166, 124, 55, 0.24)',
+      borderWidth: 1,
+      textStyle: { color: isNight ? '#eef4fc' : '#1d1a16', fontSize: 12, fontFamily: 'Nunito, SweiGothicSC, PingFang SC, sans-serif' }
     },
     legend: {
       top: 0,
-      left: 'center',
+      right: 4,
       itemWidth: 10,
-      itemHeight: 10,
-      itemGap: 18,
-      textStyle: { color: textColor, fontSize: 11 }
+      itemHeight: 8,
+      itemGap: 14,
+      textStyle: { color: textColor, fontSize: 11, fontFamily: 'Nunito, SweiGothicSC, sans-serif' }
     },
     grid: {
-      left: 36,
-      right: 38,
-      top: 42,
+      left: 34,
+      right: 36,
+      top: 34,
       bottom: 22
     },
     xAxis: {
       type: 'category',
       data: props.climate.months,
       axisLine: { lineStyle: { color: splitLineColor } },
+      axisTick: { show: false },
       axisLabel: { color: textColor, fontSize: 10, interval: 1 }
     },
     yAxis: [
       {
         type: 'value',
         name: '°C',
-        nameGap: 10,
+        nameGap: 8,
         nameTextStyle: { color: textColor, fontSize: 10, align: 'right' },
         axisLabel: { color: textColor, fontSize: 10 },
         splitLine: { lineStyle: { color: splitLineColor, type: 'dashed' } }
@@ -63,7 +67,7 @@ function renderChart() {
       {
         type: 'value',
         name: 'mm',
-        nameGap: 10,
+        nameGap: 8,
         nameTextStyle: { color: textColor, fontSize: 10, align: 'left' },
         axisLabel: { color: textColor, fontSize: 10 },
         splitLine: { show: false }
@@ -71,28 +75,28 @@ function renderChart() {
     ],
     series: [
       {
-        name: '降水量',
+        name: '降水',
         type: 'bar',
         yAxisIndex: 1,
         barWidth: '46%',
         itemStyle: {
-          color: isNight ? 'rgba(108, 184, 230, 0.34)' : 'rgba(104, 174, 214, 0.32)',
-          borderRadius: [4, 4, 0, 0]
+          color: isNight ? 'rgba(116, 192, 242, 0.44)' : 'rgba(92, 166, 214, 0.40)',
+          borderRadius: [5, 5, 0, 0]
         },
         data: props.climate.rain
       },
       {
-        name: '平均气温',
+        name: '均温',
         type: 'line',
-        smooth: true,
+        smooth: 0.44,
         symbol: 'circle',
-        symbolSize: 5,
-        lineStyle: { width: 2.5, color: '#d48d59' },
-        itemStyle: { color: '#d48d59' },
+        symbolSize: 5.5,
+        lineStyle: { width: 2.6, color: isNight ? '#f0c476' : '#d88936' },
+        itemStyle: { color: isNight ? '#f0c476' : '#d88936' },
         areaStyle: {
           color: new echarts.graphic.LinearGradient(0, 0, 0, 1, [
-            { offset: 0, color: 'rgba(212, 141, 89, 0.28)' },
-            { offset: 1, color: 'rgba(212, 141, 89, 0.02)' }
+            { offset: 0, color: isNight ? 'rgba(240, 196, 118, 0.30)' : 'rgba(216, 137, 54, 0.24)' },
+            { offset: 1, color: 'rgba(216, 137, 54, 0.02)' }
           ])
         },
         data: props.climate.temp
@@ -123,6 +127,6 @@ onUnmounted(() => {
 <style scoped>
 .climate-chart {
   width: 100%;
-  height: 168px;
+  height: 162px;
 }
 </style>
